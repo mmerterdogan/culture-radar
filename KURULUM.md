@@ -7,6 +7,8 @@
 
 Tarama ve site hiçbir ayar istemez. Telegram ve eşitleme için üç adım:
 
+Kolay yol: BotFather'dan token aldıktan sonra `python bot/kur.py` çalıştır; üç adımı sorarak yapar. Elle yapmak istersen:
+
 ### 1. Telegram botu
 1. Telegram'da `@BotFather` → `/newbot` → ad ve kullanıcı adı ver.
 2. Verdiği token'ı GitHub'a secret olarak ekle. Terminalde (token'ı komut satırına yazmadan, sorulunca yapıştır):
