@@ -18,13 +18,13 @@ kaynaklar:
   issanat:          {ad: "İş Sanat", url: "https://issanat.com.tr/", modul: true, katman: 1, erisim: "HTML", kategoriler: [muzik, sahne], siklik: "günde 1"}
   ssm:              {ad: "Sakıp Sabancı Müzesi", url: "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler", modul: true, katman: 1, erisim: "Sayfa içi JSON", kategoriler: [gorsel], siklik: "günde 1"}
   ifturquie:        {ad: "Institut français İstanbul", url: "https://www.ifturquie.org/etkinlik-takvimi/", modul: true, katman: 1, erisim: "HTML", kategoriler: [sinema, muzik, dusunce], siklik: "günde 1"}
-  gazhane:          {ad: "Müze Gazhane", url: "https://muzegazhane.istanbul/etkinlikler/", modul: true, katman: 1, erisim: "WordPress REST", kategoriler: [dusunce, atolye, gorsel], siklik: "günde 1"}
+  gazhane:          {ad: "Müze Gazhane", url: "https://muzegazhane.istanbul/etkinlikler/", modul: true, katman: 1, erisim: "WordPress REST", kategoriler: [dusunce, atolye, gorsel], siklik: "günde 1", ci: false, kisit: "GitHub Actions adreslerine bağlantı kurmuyor (2026-12-12); yalnız yerel taramada"}
   kulturistanbul:   {ad: "Kültür.İstanbul (İBB)", url: "https://kultur.istanbul/etkinlikler/", modul: true, katman: 1, erisim: "WordPress REST + etkinlik sayfası", kategoriler: [muzik, atolye, gorsel], siklik: "günde 1"}
   msgsu:            {ad: "Mimar Sinan GSÜ", url: "https://msgsu.edu.tr/etkinlikler/", modul: true, katman: 1, erisim: "HTML", kategoriler: [dusunce, gorsel], siklik: "günde 1"}
   ytu:              {ad: "Yıldız Teknik Üniversitesi", url: "https://www.yildiz.edu.tr/medya/ytu-etkinlik-takvimi", modul: true, katman: 1, erisim: "HTML", kategoriler: [bilim, dusunce], siklik: "günde 1"}
   meetup:           {ad: "Meetup", url: "https://www.meetup.com/find/?location=tr--Istanbul", modul: true, katman: 2, oncelik: true, erisim: "Sayfa içi yapılandırılmış veri, 15 anahtar kelime", kategoriler: [sosyal, dusunce, atolye, doga, bilim], siklik: "günde 3"}
   bugece:           {ad: "BUGECE", url: "https://bugece.co/", modul: true, katman: 2, erisim: "Resmî herkese açık ürün akışı (/api/feeds)", kategoriler: [muzik], siklik: "günde 1"}
-  eventbrite:       {ad: "Eventbrite", url: "https://www.eventbrite.com/d/turkey--istanbul/events/", modul: true, katman: 3, erisim: "JSON-LD (tarih var, saat yok)", kategoriler: [dusunce, atolye, bilim, sosyal], siklik: "günde 1", kisit: "turistik tur ilanları elenir"}
+  eventbrite:       {ad: "Eventbrite", url: "https://www.eventbrite.com/d/turkey--istanbul/events/", modul: true, katman: 3, erisim: "JSON-LD liste + etkinlik sayfası", kategoriler: [dusunce, atolye, bilim, sosyal], siklik: "günde 1", kisit: "turistik tur ilanları elenir. GitHub Actions adreslerine HTTP 405 veriyor (2026-12-12); aşılmıyor, yalnız yerel taramada", ci: false}
 
   # ---- otomatik taranmayanlar (neden ve ne yapılacağı)
   biletix:      {ad: "Biletix", url: "https://www.biletix.com/", modul: false, durum: "Liste verisi istemci tarafında; API yolu robots ile kısmen yasak. Bilet bağlantısı olarak kullanılıyor."}

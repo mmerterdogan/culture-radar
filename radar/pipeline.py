@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import logging
 import time
@@ -59,6 +60,10 @@ def fetch(only: list[str] | None = None, priority: bool = False, delay: float = 
         if not meta.get("modul") or sid not in FETCHERS:
             continue
         if (only and sid not in only) or (priority and not meta.get("oncelik")):
+            continue
+        # some sites refuse GitHub's addresses: not worked around, only scanned from a home connection
+        if meta.get("ci") is False and os.environ.get("GITHUB_ACTIONS"):
+            health.pop(sid, None)
             continue
         h = health.setdefault(sid, {})
         started, error, items = time.monotonic(), "", []
