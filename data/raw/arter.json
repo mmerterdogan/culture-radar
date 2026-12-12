@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T08:57+03:00",
+ "fetched_at": "2026-12-12T09:37+03:00",
  "items": [
   {
    "source": "arter",
@@ -17,6 +17,25 @@
    "description": "Küratör: Sena Danışman",
    "organizer": "Arter",
    "image": "https://www.arter.org.tr/Upload/Events/Kora_AVS_172862.jpg",
+   "ongoing": true
+  },
+  {
+   "source": "arter",
+   "key": "21528",
+   "title": "Yapım Aşamasında",
+   "url": "https://www.arter.org.tr/sergi/yapim-asamasinda/21528",
+   "sessions": [
+    {
+     "start": "2026-12-12T00:00+03:00",
+     "end": "2027-04-04T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Arter",
+   "category_hint": "Sergi Grup Sergisi",
+   "description": "II. Bölüm - Küratör: Emre Baykal",
+   "organizer": "Arter",
+   "image": "https://www.arter.org.tr/Upload/Events/OTE_Tortu_IVweb400x400.jpg",
    "ongoing": true
   },
   {
@@ -74,25 +93,6 @@
    "description": "Küratör: Delfin Öğütoğulları",
    "organizer": "Arter",
    "image": "https://www.arter.org.tr/Upload/Events/sergilistegorsel.png",
-   "ongoing": true
-  },
-  {
-   "source": "arter",
-   "key": "21528",
-   "title": "Yapım Aşamasında",
-   "url": "https://www.arter.org.tr/sergi/yapim-asamasinda/21528",
-   "sessions": [
-    {
-     "start": "2026-12-12T00:00+03:00",
-     "end": "2027-04-04T00:00+03:00",
-     "date_only": true
-    }
-   ],
-   "venue": "Arter",
-   "category_hint": "Sergi Grup Sergisi",
-   "description": "II. Bölüm - Küratör: Emre Baykal",
-   "organizer": "Arter",
-   "image": "https://www.arter.org.tr/Upload/Events/OTE_Tortu_IVweb400x400.jpg",
    "ongoing": true
   },
   {

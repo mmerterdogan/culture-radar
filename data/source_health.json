@@ -1,169 +1,153 @@
 {
  "akm": {
-  "last_run": "2026-12-12T09:07+03:00",
+  "last_run": "2026-12-12T09:34+03:00",
   "seconds": 1,
-  "last_success": "2026-12-12T09:07+03:00",
+  "last_success": "2026-12-12T09:34+03:00",
   "count": 86,
   "failures": 0,
   "error": ""
  },
  "operabale": {
-  "last_run": "2026-12-12T08:54+03:00",
+  "last_run": "2026-12-12T09:34+03:00",
   "seconds": 2,
-  "last_success": "2026-12-12T08:54+03:00",
+  "last_success": "2026-12-12T09:34+03:00",
   "count": 1,
   "failures": 0,
   "error": ""
  },
  "sehirtiyatrolari": {
-  "last_run": "2026-12-12T08:54+03:00",
-  "seconds": 2,
-  "last_success": "2026-12-12T08:54+03:00",
+  "last_run": "2026-12-12T09:34+03:00",
+  "seconds": 3,
+  "last_success": "2026-12-12T09:34+03:00",
   "count": 35,
   "failures": 0,
   "error": ""
  },
  "iksv": {
-  "last_run": "2026-12-12T08:54+03:00",
-  "seconds": 1,
-  "last_success": "2026-12-12T08:54+03:00",
+  "last_run": "2026-12-12T09:34+03:00",
+  "seconds": 2,
+  "last_success": "2026-12-12T09:34+03:00",
   "count": 11,
   "failures": 0,
   "error": ""
  },
  "zorlu": {
-  "last_run": "2026-12-12T08:56+03:00",
-  "seconds": 83,
-  "last_success": "2026-12-12T08:56+03:00",
+  "last_run": "2026-12-12T09:35+03:00",
+  "seconds": 82,
+  "last_success": "2026-12-12T09:35+03:00",
   "count": 89,
   "failures": 0,
   "error": ""
  },
  "salt": {
-  "last_run": "2026-12-12T09:07+03:00",
+  "last_run": "2026-12-12T09:35+03:00",
   "seconds": 10,
-  "last_success": "2026-12-12T09:07+03:00",
+  "last_success": "2026-12-12T09:35+03:00",
   "count": 18,
   "failures": 0,
   "error": ""
  },
  "pera": {
-  "last_run": "2026-12-12T08:56+03:00",
+  "last_run": "2026-12-12T09:35+03:00",
   "seconds": 1,
-  "last_success": "2026-12-12T08:56+03:00",
+  "last_success": "2026-12-12T09:35+03:00",
   "count": 4,
   "failures": 0,
   "error": ""
  },
  "istanbulmodern": {
-  "last_run": "2026-12-12T09:00+03:00",
+  "last_run": "2026-12-12T09:37+03:00",
   "seconds": 66,
-  "last_success": "2026-12-12T09:00+03:00",
+  "last_success": "2026-12-12T09:37+03:00",
   "count": 4,
   "failures": 0,
   "error": ""
  },
  "arter": {
-  "last_run": "2026-12-12T08:57+03:00",
-  "seconds": 5,
-  "last_success": "2026-12-12T08:57+03:00",
+  "last_run": "2026-12-12T09:37+03:00",
+  "seconds": 6,
+  "last_success": "2026-12-12T09:37+03:00",
   "count": 9,
   "failures": 0,
   "error": ""
  },
  "akbank": {
-  "last_run": "2026-12-12T08:57+03:00",
+  "last_run": "2026-12-12T09:37+03:00",
   "seconds": 2,
-  "last_success": "2026-12-12T08:57+03:00",
+  "last_success": "2026-12-12T09:37+03:00",
   "count": 23,
   "failures": 0,
   "error": ""
  },
  "borusan": {
-  "last_run": "2026-12-12T08:57+03:00",
-  "seconds": 1,
-  "last_success": "2026-12-12T08:57+03:00",
+  "last_run": "2026-12-12T09:37+03:00",
+  "seconds": 2,
+  "last_success": "2026-12-12T09:37+03:00",
   "count": 7,
   "failures": 0,
   "error": ""
  },
  "issanat": {
-  "last_run": "2026-12-12T08:57+03:00",
+  "last_run": "2026-12-12T09:37+03:00",
   "seconds": 3,
-  "last_success": "2026-12-12T08:57+03:00",
+  "last_success": "2026-12-12T09:37+03:00",
   "count": 5,
   "failures": 0,
   "error": ""
  },
  "ssm": {
-  "last_run": "2026-12-12T08:57+03:00",
+  "last_run": "2026-12-12T09:37+03:00",
   "seconds": 1,
-  "last_success": "2026-12-12T08:57+03:00",
+  "last_success": "2026-12-12T09:37+03:00",
   "count": 18,
   "failures": 0,
   "error": ""
  },
  "ifturquie": {
-  "last_run": "2026-12-12T08:57+03:00",
-  "seconds": 9,
-  "last_success": "2026-12-12T08:57+03:00",
+  "last_run": "2026-12-12T09:37+03:00",
+  "seconds": 20,
+  "last_success": "2026-12-12T09:37+03:00",
   "count": 89,
   "failures": 0,
   "error": ""
  },
- "gazhane": {
-  "last_run": "2026-12-12T08:57+03:00",
-  "seconds": 5,
-  "last_success": "2026-12-12T08:57+03:00",
-  "count": 9,
-  "failures": 0,
-  "error": ""
- },
  "kulturistanbul": {
-  "last_run": "2026-12-12T09:03+03:00",
+  "last_run": "2026-12-12T09:38+03:00",
   "seconds": 40,
-  "last_success": "2026-12-12T09:03+03:00",
+  "last_success": "2026-12-12T09:38+03:00",
   "count": 18,
   "failures": 0,
   "error": ""
  },
  "msgsu": {
-  "last_run": "2026-12-12T09:03+03:00",
+  "last_run": "2026-12-12T09:38+03:00",
   "seconds": 2,
   "failures": 0,
   "error": "",
-  "last_success": "2026-12-12T09:03+03:00",
+  "last_success": "2026-12-12T09:38+03:00",
   "count": 6
  },
  "ytu": {
-  "last_run": "2026-12-12T09:03+03:00",
+  "last_run": "2026-12-12T09:38+03:00",
   "seconds": 1,
-  "last_success": "2026-12-12T09:03+03:00",
+  "last_success": "2026-12-12T09:38+03:00",
   "count": 20,
   "failures": 0,
   "error": ""
  },
  "meetup": {
-  "last_run": "2026-12-12T09:05+03:00",
-  "seconds": 26,
-  "last_success": "2026-12-12T09:05+03:00",
-  "count": 86,
+  "last_run": "2026-12-12T09:38+03:00",
+  "seconds": 28,
+  "last_success": "2026-12-12T09:38+03:00",
+  "count": 90,
   "failures": 0,
   "error": ""
  },
  "bugece": {
-  "last_run": "2026-12-12T08:59+03:00",
+  "last_run": "2026-12-12T09:38+03:00",
   "seconds": 1,
-  "last_success": "2026-12-12T08:59+03:00",
+  "last_success": "2026-12-12T09:38+03:00",
   "count": 139,
-  "failures": 0,
-  "error": ""
- },
- "eventbrite": {
-  "last_run": "2026-12-12T09:08+03:00",
-  "seconds": 42,
-  "last_success": "2026-12-12T09:08+03:00",
-  "count": 14,
   "failures": 0,
   "error": ""
  }
