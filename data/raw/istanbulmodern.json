@@ -1,0 +1,101 @@
+{
+ "fetched_at": "2026-12-12T09:00+03:00",
+ "items": [
+  {
+   "source": "istanbulmodern",
+   "key": "bevfam-ve-oppo-atolyesi",
+   "title": "Atölye: Mustafa Seven \"Sokağın Fotoğrafı, Fotoğraf Yürüyüşü,\" Dilan Bozyel \"Olduğu Gibi Görebilmek\"",
+   "url": "https://www.istanbulmodern.org/etkinlikler/bevfam-ve-oppo-atolyesi",
+   "sessions": [
+    {
+     "start": "2026-12-13T00:00+03:00",
+     "date_only": true
+    },
+    {
+     "start": "2026-12-15T00:00+03:00",
+     "date_only": true
+    },
+    {
+     "start": "2026-12-16T00:00+03:00",
+     "date_only": true
+    },
+    {
+     "start": "2026-12-17T00:00+03:00",
+     "date_only": true
+    },
+    {
+     "start": "2026-12-18T00:00+03:00",
+     "date_only": true
+    },
+    {
+     "start": "2026-12-22T00:00+03:00",
+     "date_only": true
+    },
+    {
+     "start": "2026-12-23T00:00+03:00",
+     "date_only": true
+    },
+    {
+     "start": "2026-12-24T00:00+03:00",
+     "date_only": true
+    },
+    {
+     "start": "2026-12-25T00:00+03:00",
+     "date_only": true
+    },
+    {
+     "start": "2026-12-26T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "İstanbul Modern",
+   "category_hint": "Atölye",
+   "organizer": "İstanbul Modern"
+  },
+  {
+   "source": "istanbulmodern",
+   "key": "genc-sali-film-programi-tir-tir-sali",
+   "title": "Genç Salı Film Programı: Tir Tir Salı",
+   "url": "https://www.istanbulmodern.org/etkinlikler/genc-sali-film-programi-tir-tir-sali",
+   "sessions": [
+    {
+     "start": "2026-12-15T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "İstanbul Modern",
+   "category_hint": "Genç Salı Film Programı",
+   "organizer": "İstanbul Modern"
+  },
+  {
+   "source": "istanbulmodern",
+   "key": "tasarimin-ifadesi",
+   "title": "Tasarımın İfadesi Aralık 2026",
+   "url": "https://www.istanbulmodern.org/etkinlikler/tasarimin-ifadesi",
+   "sessions": [
+    {
+     "start": "2026-12-26T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "İstanbul Modern",
+   "category_hint": "Güncel Etkinlik",
+   "organizer": "İstanbul Modern"
+  },
+  {
+   "source": "istanbulmodern",
+   "key": "3969",
+   "title": "Gelecek Zanaat Ocak 2027",
+   "url": "https://www.istanbulmodern.org/etkinlikler/guncel",
+   "sessions": [
+    {
+     "start": "2027-01-01T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "İstanbul Modern",
+   "category_hint": "Güncel Etkinlik",
+   "organizer": "İstanbul Modern"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "title": "Kuğu Gölü",
+ "scope": "eser",
+ "match": {
+  "title_regex": "kugu golu|swan lake"
+ },
+ "quick": [
+  "Çaykovski'nin balesi: bir büyüyle gündüz kuğuya dönüşen Odette ile Prens Siegfried'in hikâyesi.",
+  "Aynı balerin genellikle hem beyaz kuğu Odette'i hem siyah kuğu Odile'i dans eder; gecenin asıl gösterisi bu karşıtlıktır."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "İkinci perdedeki göl sahnesinde topluluğun kol hareketleri.",
+    "Dört küçük kuğunun el ele, eşzamanlı dansı.",
+    "Üçüncü perdede Odile'in art arda yaptığı ünlü 32 fouetté (her yorumda bulunmayabilir)."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Geçmişi",
+   "p": [
+    "İlk kez 1877'de Moskova Bolşoy'da sahnelendi ve sönük karşılandı. Bugün bilinen biçim büyük ölçüde 1895'te Petersburg'daki Petipa–İvanov sahnelemesine dayanır."
+   ]
+  }
+ ],
+ "spoilers": [
+  "Sonu sahnelemeye göre değişir: bazı yorumlarda Odette ile Siegfried ölüme birlikte gider, bazılarında büyü bozulur ve kavuşurlar."
+ ],
+ "terms": [
+  [
+   "Leitmotif",
+   "Bir kişiyi ya da fikri temsil eden, geri dönen ezgi; kuğu teması buna örnektir."
+  ],
+  [
+   "Fouetté",
+   "Kamçı hareketli dönüş."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al, ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır."
+ ],
+ "suggestions": [
+  [
+   "Black Swan (2010, film)",
+   "Bu balenin sahnelenmesi etrafında psikolojik gerilim (yetişkin içerik)."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Kuğu Gölü",
+   "url": "https://tr.wikipedia.org/wiki/Ku%C4%9Fu_G%C3%B6l%C3%BC"
+  },
+  {
+   "title": "Vikipedi: Bale",
+   "url": "https://tr.wikipedia.org/wiki/Bale"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

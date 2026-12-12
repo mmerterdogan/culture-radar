@@ -1,0 +1,117 @@
+{
+ "fetched_at": "2026-12-12T08:57+03:00",
+ "items": [
+  {
+   "source": "borusan",
+   "key": "konser_yeni-yil-konseri_MBQX",
+   "title": "YENİ YIL KONSERİ",
+   "url": "https://www.borusansanat.com/tr/etkinlikler_95gY/bifo_9m59/konser_yeni-yil-konseri_MBQX/",
+   "sessions": [
+    {
+     "start": "2027-01-14T20:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Lütfi Kırdar Asım Kocabıyık Anadolu Oditoryumu",
+   "category_hint": "klasik müzik konser",
+   "organizer": "Borusan Sanat",
+   "image": "https://www.borusansanat.com/content/img/events/bifo_14_ocak_2027.jpg"
+  },
+  {
+   "source": "borusan",
+   "key": "konser_bifo-samuels-shragg-moreau_MABa",
+   "title": "BİFO | SAMUELS-SHRAGG | MOREAU",
+   "url": "https://www.borusansanat.com/tr/etkinlikler_95gY/bifo_9m59/konser_bifo-samuels-shragg-moreau_MABa/",
+   "sessions": [
+    {
+     "start": "2027-02-11T20:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Lütfi Kırdar Asım Kocabıyık Anadolu Oditoryumu",
+   "category_hint": "klasik müzik konser",
+   "organizer": "Borusan Sanat",
+   "image": "https://www.borusansanat.com/content/img/events/bifo_11_subat_2027.jpg"
+  },
+  {
+   "source": "borusan",
+   "key": "konser_bifo-reif-birringer_Mlqy",
+   "title": "BİFO | REIF | BIRRINGER",
+   "url": "https://www.borusansanat.com/tr/etkinlikler_95gY/bifo_9m59/konser_bifo-reif-birringer_Mlqy/",
+   "sessions": [
+    {
+     "start": "2027-02-25T20:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Lütfi Kırdar Asım Kocabıyık Anadolu Oditoryumu",
+   "category_hint": "klasik müzik konser",
+   "organizer": "Borusan Sanat",
+   "image": "https://www.borusansanat.com/content/img/events/bifo_25_subat_2027.jpg"
+  },
+  {
+   "source": "borusan",
+   "key": "konser_salzburg-festivali-yildizlari-1_vQKO",
+   "title": "SALZBURG FESTİVALİ YILDIZLARI - 1",
+   "url": "https://www.borusansanat.com/tr/etkinlikler_95gY/bifo_9m59/konser_salzburg-festivali-yildizlari-1_vQKO/",
+   "sessions": [
+    {
+     "start": "2027-03-04T20:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Lütfi Kırdar Asım Kocabıyık Anadolu Oditoryumu",
+   "category_hint": "klasik müzik konser",
+   "organizer": "Borusan Sanat",
+   "image": "https://www.borusansanat.com/content/img/events/bifo_4_mart_2027.jpg"
+  },
+  {
+   "source": "borusan",
+   "key": "konser_bifo-haberstock-chua_v0An",
+   "title": "BİFO | HABERSTOCK | CHUA",
+   "url": "https://www.borusansanat.com/tr/etkinlikler_95gY/bifo_9m59/konser_bifo-haberstock-chua_v0An/",
+   "sessions": [
+    {
+     "start": "2027-04-15T20:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Lütfi Kırdar Asım Kocabıyık Anadolu Oditoryumu",
+   "category_hint": "klasik müzik konser",
+   "organizer": "Borusan Sanat",
+   "image": "https://www.borusansanat.com/content/img/events/bifo_15_nisan_2027.jpg"
+  },
+  {
+   "source": "borusan",
+   "key": "konser_salzburg-festivali-yildizlari-2_v35E",
+   "title": "SALZBURG FESTİVALİ YILDIZLARI - 2",
+   "url": "https://www.borusansanat.com/tr/etkinlikler_95gY/bifo_9m59/konser_salzburg-festivali-yildizlari-2_v35E/",
+   "sessions": [
+    {
+     "start": "2027-05-13T20:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Lütfi Kırdar Asım Kocabıyık Anadolu Oditoryumu",
+   "category_hint": "klasik müzik konser",
+   "organizer": "Borusan Sanat",
+   "image": "https://www.borusansanat.com/content/img/events/bifo_13_mayis_2027.jpg"
+  },
+  {
+   "source": "borusan",
+   "key": "konser_acilis-konseri_YVKp",
+   "title": "AÇILIŞ KONSERİ",
+   "url": "https://www.borusansanat.com/tr/etkinlikler_95gY/bifo_9m59/konser_acilis-konseri_YVKp/",
+   "sessions": [
+    {
+     "start": "2026-12-10T20:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Lütfi Kırdar Asım Kocabıyık Anadolu Oditoryumu",
+   "category_hint": "klasik müzik konser",
+   "organizer": "Borusan Sanat",
+   "image": "https://www.borusansanat.com/content/img/events/bifo_10_aralik_2026.jpg"
+  }
+ ]
+}

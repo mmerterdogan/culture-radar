@@ -1,0 +1,202 @@
+{
+ "type": "filter_results",
+ "attributes": {
+  "list": [
+   {
+    "id": "6afac2297e62e3439a05b2d7",
+    "title": "Türk Telekom Prime Kahve Konserleri İdso Ensemble",
+    "activityTypeId": "616564b9c923c3857e7658a6",
+    "otherActivityTypeIds": [
+     "616564b9c923c3857e7658a6"
+    ],
+    "profileImageHorizontal": {
+     "src": "other/10-400x250-yatay.png",
+     "alt": "other/10-400x250-yatay.png",
+     "title": "other/10-400x250-yatay.png"
+    },
+    "profileImageVertical": {
+     "src": "other/9-360x490-dikey.png",
+     "alt": "other/9-360x490-dikey.png",
+     "title": "other/9-360x490-dikey.png"
+    },
+    "profileImageHero": null,
+    "activityVariantDateCalendar": [
+     "2026-12-12T11:00:00Z"
+    ],
+    "activityType": {
+     "id": "616564b9c923c3857e7658a6",
+     "title": "Konser",
+     "order": 96
+    },
+    "otherActivityTypes": [
+     {
+      "id": "616564b9c923c3857e7658a6",
+      "title": "Konser",
+      "order": 96
+     }
+    ],
+    "language": "tr",
+    "languageRelationId": "61647dd1-68bc-4cb6-ace5-97f8bd4dc59c",
+    "defaultVideo": null,
+    "description": "<p>İstanbul Devlet Senfoni Orkestrası 1. Şefi ve virt&uuml;&ouml;z sanat&ccedil;ılarından oluşan İDSO Ensemble ilk konserinde m&uuml;zik severlere oda m&uuml;ziği repertuvarının se&ccedil;kin eserlerinden bir dinleti sunuyor.</p>\n<p><strong>G&uuml;neş Hızlılar</strong>: Arp<br /><strong>Merve Başoğlu: </strong>Fl&uuml;t<br /><strong>Orkun Uyar: </strong>Klarinet<br /><strong>Hasan Niyazi Tura:</strong> Keman<br /><strong>Furkan Cicim: </strong>Keman<br /><strong>Emir Kemancı:</strong> Viyola<br /><strong>Berkay Azıtepe:</strong> &Ccedil;ello</p>\n<p><strong>Program</strong><br /><strong>W. A. Mozart:</strong> Klarinetli Beşli<br /><strong>Hasan Niyazi Tura: </strong>Ah Mine'l-Aşk (Arp, Fl&uuml;t ve Viyola i&ccedil;in)<br /><strong>Maurice Ravel: </strong>Giriş ve Allegro (Arp, Fl&uuml;t, Klarinet ve Yaylı D&ouml;rtl&uuml; i&ccedil;in)</p>",
+    "adminTitle": "Türk Telekom Prime Kahve Konserleri İdso Ensemble",
+    "shortDescription": "İstanbul Devlet Senfoni Orkestrası 1. Şefi ve virtüoz sanatçılarından oluşan İDSO Ensemble ilk konserinde müzikseverelere oda müziği repertuarının seçkin eserlerinden bir dinleti sunuyor.",
+    "order": 30,
+    "slug": "turk-telekom-prime-kahve-konserleri-idso-ensemble",
+    "dateText": "12 Aralık Cumartesi",
+    "placeText": "Türk Telekom Prime Kahve Konserleri İdso Ensemble",
+    "listNote": "",
+    "isFree": false,
+    "subTitle": "",
+    "placeDescription": "",
+    "durationString": "",
+    "heroTitle": "TÜRK TELEKOM PRIME KAHVE<br> KONSERLERİ İDSO ENSEMBLE",
+    "calendarString": "",
+    "artistTitle": "",
+    "isActive": true,
+    "dateOrder": 0,
+    "secondSubTitle": "",
+    "establishmentTitle": "",
+    "ticketLink": "https://biletinial.com/tr-tr/muzik/turk-telekom-prime-kahve-konserleri-idso-ensemble",
+    "rules": [],
+    "orderTime": "2026-12-12T11:00:00Z",
+    "activityGroupId": "6283b13ab85649cf1f616b75",
+    "oldKeys": []
+   },
+   {
+    "id": "6a0d81b99a759ed2e92f36c8",
+    "title": "Hikaye Anlatıcılığı Ve Kukla Atölyesi",
+    "activityTypeId": "632c5677137c535db0a6eacb",
+    "otherActivityTypeIds": [
+     "632c5677137c535db0a6eacb"
+    ],
+    "profileImageHorizontal": {
+     "src": "other/1-hikaye-anlaticiligi-ve-kukla-yapim-atolyesi-400x25.png",
+     "alt": "other/1-hikaye-anlaticiligi-ve-kukla-yapim-atolyesi-400x25.png",
+     "title": "other/1-hikaye-anlaticiligi-ve-kukla-yapim-atolyesi-400x25.png"
+    },
+    "profileImageVertical": {
+     "src": "other/hikaye-anlaticiligi-ve-kukla-yapim-atolyesi-360x490.png",
+     "alt": "other/hikaye-anlaticiligi-ve-kukla-yapim-atolyesi-360x490.png",
+     "title": "other/hikaye-anlaticiligi-ve-kukla-yapim-atolyesi-360x490.png"
+    },
+    "profileImageHero": null,
+    "activityVariantDateCalendar": [
+     "2026-12-12T12:00:00Z",
+     "2026-12-12T14:00:00Z",
+     "2026-12-19T13:00:00Z",
+     "2026-12-26T14:00:00Z"
+    ],
+    "activityType": {
+     "id": "632c5677137c535db0a6eacb",
+     "title": "Çocuk",
+     "order": 93
+    },
+    "otherActivityTypes": [
+     {
+      "id": "632c5677137c535db0a6eacb",
+      "title": "Çocuk",
+      "order": 93
+     }
+    ],
+    "language": "tr",
+    "languageRelationId": "307b9fd8-fe9c-469a-af21-6cfdc7aca4d7",
+    "defaultVideo": null,
+    "description": "<p>&Ccedil;ocukların hayal g&uuml;c&uuml;, yaratıcılık ve ifade becerilerini geliştirmeyi ama&ccedil;layan interaktif bir sanat etkinliğidir. At&ouml;lye kapsamında &ccedil;ocuklar; hik&acirc;ye kurma, karakter oluşturma ve kukla oynatımı s&uuml;re&ccedil;lerine aktif olarak katılırlar.&nbsp;&nbsp;</p>\n<p>&nbsp;</p>\n<p>Etkinlik s&uuml;recinde &ccedil;ocuklar kendi kuklalarını tasarlayarak karakterlerine duygu ve kimlik kazandırır, ardından oluşturdukları hik&acirc;yeleri drama ve canlandırma teknikleriyle sahnelerler. Bu s&uuml;re&ccedil;; &ccedil;ocukların kendilerini &ouml;zg&uuml;rce ifade etmelerine, iletişim becerilerini geliştirmelerine ve yaratıcı d&uuml;ş&uuml;nme yetilerini g&uuml;&ccedil;lendirmelerine katkı sağlar.&nbsp;&nbsp;</p>\n<p>&nbsp;</p>\n<p><strong>&bull;&nbsp;&nbsp;&nbsp;Etkinlik &ouml;ncesi kimlik kontrol&uuml; yapılmaktadır.</strong></p>\n<p><strong>&bull;&nbsp;&nbsp;&nbsp;&nbsp;Etkinlik 7-11 yaş aralığı i&ccedil;in uygun olup,&nbsp;7 yaşını doldurmamış ve 11 yaşından b&uuml;y&uuml;k&nbsp;&ccedil;ocuklar etkinliğe alınmayacaktır.&nbsp;</strong></p>\n<p><strong>&bull;&nbsp;&nbsp;&nbsp;&nbsp;Etkinlikte belirtilen yaş aralığında yaşı uygun olmayan misafirlerimiz etkinliğe giriş yapamayacaktır. Satın alınan biletlerde iptal ve iade etkinlik saatinden 48 saat &ouml;ncesine kadar yapılabilmektedir.</strong></p>",
+    "adminTitle": "Hikaye Anlatıcılığı Ve Kukla Atölyesi",
+    "shortDescription": "çocukların hayal gücü, yaratıcılık ve ifade becerilerini geliştirmeyi amaçlayan interaktif bir sanat etkinliğidir. Atölye kapsamında çocuklar; hikâye kurma, karakter oluşturma ve kukla oynatımı süreçlerine aktif olarak katılırlar.  ",
+    "order": 30,
+    "slug": "hikaye-anlatildigi-ve-kukla-atolyesi-7-11",
+    "dateText": "12-19-26 Aralık",
+    "placeText": "Hikaye Anlatıcılığı Ve Kukla Atölyesi",
+    "listNote": "",
+    "isFree": false,
+    "subTitle": "Yaş Grubu : 7-11",
+    "placeDescription": "",
+    "durationString": "45 Dakika ",
+    "heroTitle": "HİKAYE ANLATICILIĞI <br> VE KUKLA ATÖLYESİ",
+    "calendarString": "",
+    "artistTitle": "BURCU KAVAKLIPINAR",
+    "isActive": true,
+    "dateOrder": 0,
+    "secondSubTitle": "",
+    "establishmentTitle": "",
+    "ticketLink": "https://biletinial.com/tr-tr/muzik/hikaye-anlaticiligi-ve-kukla-atolyesi-yas-grubu-7-11-akm",
+    "rules": [],
+    "orderTime": "2026-12-12T12:00:00Z",
+    "activityGroupId": "6283b13ab85649cf1f616b75",
+    "oldKeys": [
+     "hikaye-anlatildigi-ve-kukla-atolyesi"
+    ]
+   },
+   {
+    "id": "69ba57b4db63390b9ff7b885",
+    "title": "Lego Ve Resimle Geleceği Tasarlıyorum",
+    "activityTypeId": "632c5677137c535db0a6eacb",
+    "otherActivityTypeIds": [
+     "632c5677137c535db0a6eacb"
+    ],
+    "profileImageHorizontal": {
+     "src": "other/lego-ve-resimle-gelecegi-tasarliyorum-400x25.png",
+     "alt": "other/lego-ve-resimle-gelecegi-tasarliyorum-400x25.png",
+     "title": "other/lego-ve-resimle-gelecegi-tasarliyorum-400x25.png"
+    },
+    "profileImageVertical": {
+     "src": "other/lego-ve-resimle-gelecegi-tasarliyorum-360x490.png",
+     "alt": "other/lego-ve-resimle-gelecegi-tasarliyorum-360x490.png",
+     "title": "other/lego-ve-resimle-gelecegi-tasarliyorum-360x490.png"
+    },
+    "profileImageHero": null,
+    "activityVariantDateCalendar": [
+     "2026-12-12T12:00:00Z",
+     "2026-12-13T12:00:00Z",
+     "2026-12-16T13:00:00Z",
+     "2026-12-23T13:00:00Z",
+     "2026-12-26T12:00:00Z",
+     "2026-12-30T13:00:00Z"
+    ],
+    "activityType": {
+     "id": "632c5677137c535db0a6eacb",
+     "title": "Çocuk",
+     "order": 93
+    },
+    "otherActivityTypes": [
+     {
+      "id": "632c5677137c535db0a6eacb",
+      "title": "Çocuk",
+      "order": 93
+     }
+    ],
+    "language": "tr",
+    "languageRelationId": "170b78d8-9c98-4b87-b3a6-0c555a1f2bdb",
+    "defaultVideo": null,
+    "description": "<p>Bu at&ouml;lyede &ccedil;ocuklar, eğitmenin yazarı olduğu <strong>&ldquo;G&uuml;zel D&uuml;ş&uuml;n, G&uuml;zellikler Yayılsın</strong>&rdquo; adlı hik&acirc;yeden yola &ccedil;ıkarak hayal g&uuml;&ccedil;lerini sanatla ifade eder.</p>\n<p>Hik&acirc;yeyi dinledikten sonra karakterleri ve sahneleri lego ile &uuml;&ccedil; boyutlu olarak inşa eder, ardından resim &ccedil;alışmalarıyla hik&acirc;yeyi kendi yorumlarıyla yeniden anlatırlar.</p>\n<p>At&ouml;lye, &ccedil;ocukların yalnızca dinleyen değil; &uuml;reten, d&uuml;ş&uuml;nen ve anlatan bireyler olmalarını destekler.</p>\n<p><strong>Kazandırdıkları:</strong>&nbsp;</p>\n<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hik&acirc;ye kurma ve anlatım becerisi</p>\n<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Yaratıcı d&uuml;ş&uuml;nme ve hayal g&uuml;c&uuml;</p>\n<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&Uuml;&ccedil; boyutlu ve g&ouml;rsel ifade</p>\n<p class=\"ql-align-justify\">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&bull;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Olumlu d&uuml;ş&uuml;nce ve paylaşma farkındalığı</p>\n<p class=\"ql-align-justify\">&nbsp;</p>\n<p><strong>&bull;&nbsp;Etkinlik &ouml;ncesi kimlik kontrol&uuml; yapılmaktadır.</strong></p>\n<p><strong>&bull;&nbsp;&nbsp;Etkinlik 4-7 yaş aralığı i&ccedil;in uygun olup, 4 yaşını doldurmamış ve 7 yaşından b&uuml;y&uuml;k &ccedil;ocuklar etkinliğe alınmayacaktır. </strong></p>\n<p><strong>&bull;&nbsp;&nbsp;Etkinlikte belirtilen yaş aralığında yaşı uygun olmayan misafirlerimiz etkinliğe giriş yapamayacaktır. Satın alınan biletlerde iptal ve iade etkinlik saatinden 48 saat &ouml;ncesine kadar yapılabilmektedir.</strong></p>",
+    "adminTitle": "Lego Ve Resimle Geleceği Tasarlıyorum",
+    "shortDescription": "Bu atölyede çocuklar, eğitmenin yazarı olduğu “Güzel Düşün, Güzellikler Yayılsın” adlı hikâyeden yola çıkarak hayal güçlerini sanatla ifade eder.",
+    "order": 30,
+    "slug": "lego-ve-resimle-hikaye-ve-masal-anlaticiligi-guzel-dusun-guzellikler-yayilsin 4-7",
+    "dateText": "12-13-16-23-26-30 Aralık",
+    "placeText": "Lego Ve Resimle Geleceği Tasarlıyorum",
+    "listNote": "",
+    "isFree": false,
+    "subTitle": "Yaş Grubu: 4-7",
+    "placeDescription": "",
+    "durationString": "45 Dakika",
+    "heroTitle": "LEGO VE RESİMLE GELECEĞİ<br> TASARLIYORUM",
+    "calendarString": "",
+    "artistTitle": "DİLAN EZGİ AKSÜT",
+    "isActive": true,
+    "dateOrder": 0,
+    "secondSubTitle": "",
+    "establishmentTitle": "",
+    "ticketLink": "https://biletinial.com/tr-tr/muzik/lego-ve-resimle-gelecegi-tasarliyorum-yas-grubu-4-7-akm",
+    "rules": [],
+    "orderTime": "2026-12-12T12:00:00Z",
+    "activityGroupId": "6283b13ab85649cf1f616b75",
+    "oldKeys": []
+   }
+  ],
+  "page": 1,
+  "total": 86
+ }
+}

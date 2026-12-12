@@ -1,0 +1,65 @@
+{
+ "title": "Tiyatro",
+ "scope": "tur",
+ "match": {
+  "categories": [
+   "sahne.tiyatro"
+  ]
+ },
+ "quick": [
+  "Tiyatro o an, canlı olur; oyuncu salonu duyar.",
+  "Oyunun yazarını, dönemini ve süresini bilmek yeter; ara olup olmadığına önceden bak."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Yönetmenin seçimi: dekor, ışık, kostüm metni hangi yöne çekiyor?",
+    "Karakterlerin söylemedikleri çoğu zaman söylediklerinden önemlidir."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Kısa tarih",
+   "p": [
+    "Batı tiyatrosunun kökü Antik Yunan'daki tragedya ve komedyadır.",
+    "Shakespeare, Molière, Çehov, İbsen ve Brecht repertuvarın temel duraklarıdır; Türkiye'de Haldun Taner epik tiyatronun öncü yazarlarındandır."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Perde",
+   "Oyunun ana bölümü."
+  ],
+  [
+   "Dramaturg",
+   "Metnin ve sahnelemenin düşünsel danışmanı."
+  ],
+  [
+   "Dördüncü duvar",
+   "Sahne ile seyirci arasında varsayılan görünmez sınır."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al, ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır.",
+  "Alkış sonda; selam sırasında salonu hemen terk etme."
+ ],
+ "suggestions": [
+  [
+   "Oyunun metni",
+   "Basılıysa önceden oku; sahnelemenin seçimlerini fark edersin."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Tiyatro",
+   "url": "https://tr.wikipedia.org/wiki/Tiyatro"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Culture Radar — İstanbul</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f3d4c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23f2b33d' stroke-width='2'/%3E%3Ccircle cx='20' cy='12' r='4' fill='%23b0306a'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#main">İçeriğe geç</a>
+  <header class="masthead">
+    <a class="brand" href="#/">Culture Radar <span>İstanbul</span></a>
+    <nav aria-label="Sayfalar">
+      <a href="#/">Bugün ne var</a>
+      <a href="#/kesfet">Keşfet</a>
+      <a href="#/topluluklar">Topluluklar</a>
+      <a href="#/gelisim">Planım</a>
+      <a href="#/bildirimler">Bildirimler <b id="unread" hidden></b></a>
+      <a href="#/ayarlar">Ayarlar</a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1"><p class="empty">Program yükleniyor…</p></main>
+  <footer id="foot"></footer>
+  <noscript><p class="empty">Bu sayfa JavaScript gerektirir.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

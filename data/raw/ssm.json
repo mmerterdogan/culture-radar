@@ -1,0 +1,304 @@
+{
+ "fetched_at": "2026-12-12T08:57+03:00",
+ "items": [
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/sergi/78",
+   "title": "Yoko Ono: İçses ve İçyapı",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/sergi/78",
+   "sessions": [
+    {
+     "start": "2026-06-25T00:00+03:00",
+     "end": "2026-12-27T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "exhibition",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5128/full",
+   "ongoing": true
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/sergi/77",
+   "title": "Karalamalar, Meşkler",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/sergi/77",
+   "sessions": [
+    {
+     "start": "2026-06-09T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "exhibition",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5107/full",
+   "ongoing": true
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/etkinlik/803",
+   "title": "Müzede Yoga: Kış Serisi",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/etkinlik/803",
+   "sessions": [
+    {
+     "start": "2026-12-02T00:00+03:00",
+     "end": "2026-12-23T08:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "event well_being",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5389/full",
+   "ongoing": true
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/etkinlik/804",
+   "title": "Müzede Sahne Sezon: Duyulana Karşı Ses: Dinleme, İnsan Sesi ve Mekân Üzerine Bir Atölye",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/etkinlik/804",
+   "sessions": [
+    {
+     "start": "2026-12-12T14:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "event performing arts",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5391/full"
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/816",
+   "title": "Ücretsiz Rehberli Sergi Turları",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/816",
+   "sessions": [
+    {
+     "start": "2026-12-10T00:00+03:00",
+     "end": "2026-12-24T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning conference",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5403/full",
+   "ongoing": true
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/791",
+   "title": "Yoko Ono: İçses ve İçyapı | Sergi Buluşmaları",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/791",
+   "sessions": [
+    {
+     "start": "2026-11-26T00:00+03:00",
+     "end": "2026-12-19T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning conference",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5376/full",
+   "ongoing": true
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/770",
+   "title": "Müzede Sen: Farklı Eksenlerin Keşfi",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/770",
+   "sessions": [
+    {
+     "start": "2026-11-15T00:00+03:00",
+     "end": "2026-11-29T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning adult workshop",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5188/full",
+   "ongoing": true
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/799",
+   "title": "Yoko Ono’nun Japonya Yılları: Uluslararasıcılık ve Deneysellik | Dr. Jelena Stojković",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/799",
+   "sessions": [
+    {
+     "start": "2026-12-17T14:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning conference",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5385/full"
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/813",
+   "title": "SSM'de 1 Eser 1 Hikâye",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/813",
+   "sessions": [
+    {
+     "start": "2026-12-18T14:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning conference",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5400/full"
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/805",
+   "title": "Pusetli Aileler: Hisset, Dokun, Hayal Et",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/805",
+   "sessions": [
+    {
+     "start": "2026-12-11T11:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning kid workshop",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5390/full"
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/806",
+   "title": "Çocuk Atölyeleri: Duyular Kitabı: Dokun, Topla, Ciltle",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/806",
+   "sessions": [
+    {
+     "start": "2026-12-12T12:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning kid workshop",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5392/full"
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/807",
+   "title": "Çocuk Atölyeleri: Küçük Romantikler III: Osmanlı'da Romantik Olmak",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/807",
+   "sessions": [
+    {
+     "start": "2026-12-12T14:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning kid workshop",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5393/full"
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/808",
+   "title": "Çocuk Atölyeleri: Osman Hamdi Bey'in Renk Atölyesi",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/808",
+   "sessions": [
+    {
+     "start": "2026-12-19T11:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning kid workshop",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5394/full"
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/809",
+   "title": "Çocuk Atölyeleri: Görünmeden Görünmek: Saklı Portreler",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/809",
+   "sessions": [
+    {
+     "start": "2026-12-19T14:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning kid workshop",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5396/full"
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/810",
+   "title": "Pusetli Aileler: Monet'nin Çiçek Bahçesi",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/810",
+   "sessions": [
+    {
+     "start": "2026-12-20T11:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning kid workshop",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5397/full"
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/793",
+   "title": "Yeni Yıla Açılan Sayfalar: Yoko Ono’dan İlhamla Birlikte Okumak ve Üretmek",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/793",
+   "sessions": [
+    {
+     "start": "2026-12-26T14:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning kid workshop",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5378/full"
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/811",
+   "title": "Çocuk Atölyeleri: Yeni Yılın İlk Dileği",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/811",
+   "sessions": [
+    {
+     "start": "2026-12-27T11:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning kid workshop",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5398/full"
+  },
+  {
+   "source": "ssm",
+   "key": "/sergiler-ve-etkinlikler/ogrenme/812",
+   "title": "Çocuk Atölyeleri: Duyguların Nehri, Yeni Yılın Işığı",
+   "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/812",
+   "sessions": [
+    {
+     "start": "2026-12-27T13:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Sakıp Sabancı Müzesi",
+   "category_hint": "learning kid workshop",
+   "organizer": "Sakıp Sabancı Müzesi",
+   "image": "https://emuseum.sakipsabancimuzesi.org/internal/media/dispatcher/5399/full"
+  }
+ ]
+}

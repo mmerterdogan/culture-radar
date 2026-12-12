@@ -1,0 +1,58 @@
+name: Raporlar
+
+# Cron hedef saatten ~30 dk önce tetiklenir; iş hedef saati bekler. Böylece GitHub gecikmesi rapora yansımaz.
+on:
+  schedule:
+    - cron: "27 5 * * 1"      # haftalık: Pazartesi 09:00 TR
+    - cron: "27 13 * * 5"     # hafta sonu: Cuma 17:00 TR
+    - cron: "27 6 1 * *"      # aylık plan: ayın 1'i 10:00 TR
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: Rapor türü
+        type: choice
+        options: [weekly, weekend, monthly]
+        default: weekly
+
+permissions:
+  contents: read
+
+concurrency:
+  group: state-reports
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: "22" }
+      - name: Rapor
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          STATE_PAT: ${{ secrets.STATE_PAT }}
+          STATE_REPO: ${{ vars.STATE_REPO || format('{0}/culture-radar-state', github.repository_owner) }}
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/culture-radar/', github.repository_owner) }}
+          KIND: ${{ inputs.kind }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          case "$SCHEDULE" in
+            "27 5 * * 1")  node bot/report.mjs weekly --at 09:00 ;;
+            "27 13 * * 5") node bot/report.mjs weekend --at 17:00 ;;
+            "27 6 1 * *")  node bot/report.mjs monthly --at 10:00 ;;
+            *)             node bot/report.mjs "$KIND" --force ;;
+          esac
+      - name: Hata bildirimi
+        if: failure()
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [ -n "$TELEGRAM_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ] || exit 0
+          curl -s -o /dev/null "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+            --data-urlencode "text=⚠️ Culture Radar raporu gönderilemedi. Ayrıntı: ${RUN_URL}"

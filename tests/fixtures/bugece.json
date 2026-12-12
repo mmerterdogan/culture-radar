@@ -1,0 +1,360 @@
+{
+ "products": [
+  {
+   "id": "67a9ffae505cd500128d89ff",
+   "title": "Selectist Membership (Monthly)",
+   "description": {
+    "plain": "Selectist Membership (Monthly) · Frankhan Selectist · Istanbul · 2026-12-01T17:00:00.000Z · House, Tech House, Techno"
+   },
+   "url": "https://bugece.co/event/frankhan-monthly-02-22-25--16eb4626",
+   "variants": [
+    {
+     "id": "67a9ffae505cd500128d89ff",
+     "title": "Selectist Membership (Monthly)",
+     "description": {
+      "plain": "Selectist Membership (Monthly) · Frankhan Selectist · Istanbul · 2026-12-01T17:00:00.000Z · House, Tech House, Techno"
+     },
+     "url": "https://bugece.co/event/frankhan-monthly-02-22-25--16eb4626",
+     "availability": {
+      "available": true,
+      "status": "in_stock"
+     },
+     "seller": {
+      "name": "Frankhan Selectist"
+     },
+     "marketplace": {
+      "name": "BUGECE",
+      "links": [
+       {
+        "type": "terms_of_service",
+        "title": "Terms",
+        "url": "https://bugece.co/terms"
+       },
+       {
+        "type": "privacy_policy",
+        "title": "Privacy",
+        "url": "https://bugece.co/privacy"
+       }
+      ]
+     },
+     "price": {
+      "amount": 400000,
+      "currency": "TRY"
+     },
+     "categories": [
+      {
+       "value": "House",
+       "taxonomy": "merchant"
+      },
+      {
+       "value": "Tech House",
+       "taxonomy": "merchant"
+      },
+      {
+       "value": "Techno",
+       "taxonomy": "merchant"
+      }
+     ],
+     "media": [
+      {
+       "type": "image",
+       "url": "https://cdn.bugece.co/68a141ff-0c5d-4e1c-92e0-df42979ecb04",
+       "alt_text": "Selectist Membership (Monthly)"
+      }
+     ]
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.bugece.co/68a141ff-0c5d-4e1c-92e0-df42979ecb04",
+     "alt_text": "Selectist Membership (Monthly)"
+    }
+   ]
+  },
+  {
+   "id": "6ad7bc9831162d66dc3154ae",
+   "title": "DORUKSEN & ORBI - İZMİR",
+   "description": {
+    "plain": "DORUKSEN & ORBI - İZMİR · Kalt Izmir · İzmir · 2026-12-12T18:00:00.000Z · Hard Techno, Techno, Bounce"
+   },
+   "url": "https://bugece.co/event/doruksen-and-orbi-izmir-12-12-26--771c3372",
+   "variants": [
+    {
+     "id": "6ad7bc9831162d66dc3154ae",
+     "title": "DORUKSEN & ORBI - İZMİR",
+     "description": {
+      "plain": "DORUKSEN & ORBI - İZMİR · Kalt Izmir · İzmir · 2026-12-12T18:00:00.000Z · Hard Techno, Techno, Bounce"
+     },
+     "url": "https://bugece.co/event/doruksen-and-orbi-izmir-12-12-26--771c3372",
+     "availability": {
+      "available": true,
+      "status": "in_stock"
+     },
+     "seller": {
+      "name": "Kalt Izmir"
+     },
+     "marketplace": {
+      "name": "BUGECE",
+      "links": [
+       {
+        "type": "terms_of_service",
+        "title": "Terms",
+        "url": "https://bugece.co/terms"
+       },
+       {
+        "type": "privacy_policy",
+        "title": "Privacy",
+        "url": "https://bugece.co/privacy"
+       }
+      ]
+     },
+     "price": {
+      "amount": 75000,
+      "currency": "TRY"
+     },
+     "categories": [
+      {
+       "value": "Hard Techno",
+       "taxonomy": "merchant"
+      },
+      {
+       "value": "Techno",
+       "taxonomy": "merchant"
+      },
+      {
+       "value": "Bounce",
+       "taxonomy": "merchant"
+      }
+     ],
+     "media": [
+      {
+       "type": "image",
+       "url": "https://cdn.bugece.co/cfd12a65-c32f-43d1-985e-36e5289f109d",
+       "alt_text": "DORUKSEN & ORBI - İZMİR"
+      }
+     ]
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.bugece.co/cfd12a65-c32f-43d1-985e-36e5289f109d",
+     "alt_text": "DORUKSEN & ORBI - İZMİR"
+    }
+   ]
+  },
+  {
+   "id": "6afdce42d37b1826b064b086",
+   "title": "Avangart Tabldot - All Night Long | Klein Phonix",
+   "description": {
+    "plain": "Avangart Tabldot - All Night Long | Klein Phonix · Klein Phönix · Istanbul · 2026-12-12T18:00:00.000Z · House, Minimal"
+   },
+   "url": "https://bugece.co/event/avangart-tabldot-all-night-long-or-klein-phonix-12-12-26--cb87db13",
+   "variants": [
+    {
+     "id": "6afdce42d37b1826b064b086",
+     "title": "Avangart Tabldot - All Night Long | Klein Phonix",
+     "description": {
+      "plain": "Avangart Tabldot - All Night Long | Klein Phonix · Klein Phönix · Istanbul · 2026-12-12T18:00:00.000Z · House, Minimal"
+     },
+     "url": "https://bugece.co/event/avangart-tabldot-all-night-long-or-klein-phonix-12-12-26--cb87db13",
+     "availability": {
+      "available": true,
+      "status": "in_stock"
+     },
+     "seller": {
+      "name": "Klein Phönix"
+     },
+     "marketplace": {
+      "name": "BUGECE",
+      "links": [
+       {
+        "type": "terms_of_service",
+        "title": "Terms",
+        "url": "https://bugece.co/terms"
+       },
+       {
+        "type": "privacy_policy",
+        "title": "Privacy",
+        "url": "https://bugece.co/privacy"
+       }
+      ]
+     },
+     "price": {
+      "amount": 75000,
+      "currency": "TRY"
+     },
+     "categories": [
+      {
+       "value": "House",
+       "taxonomy": "merchant"
+      },
+      {
+       "value": "Minimal",
+       "taxonomy": "merchant"
+      }
+     ],
+     "media": [
+      {
+       "type": "image",
+       "url": "https://cdn.bugece.co/ee664d3c-3fd3-456d-8c82-cf5a9cc4b5f0",
+       "alt_text": "Avangart Tabldot - All Night Long | Klein Phonix"
+      }
+     ]
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.bugece.co/ee664d3c-3fd3-456d-8c82-cf5a9cc4b5f0",
+     "alt_text": "Avangart Tabldot - All Night Long | Klein Phonix"
+    }
+   ]
+  },
+  {
+   "id": "6b141a605bca7523a3dfa422",
+   "title": "VOLKAN GUNDUZ + ASLI KOSE | KASTEL",
+   "description": {
+    "plain": "VOLKAN GUNDUZ + ASLI KOSE | KASTEL · Kastel · Istanbul · 2026-12-12T18:00:00.000Z · House, Melodic, Electronic"
+   },
+   "url": "https://bugece.co/event/volkan-gunduz-asli-kose-or-kastel-12-12-26--1b948493",
+   "variants": [
+    {
+     "id": "6b141a605bca7523a3dfa422",
+     "title": "VOLKAN GUNDUZ + ASLI KOSE | KASTEL",
+     "description": {
+      "plain": "VOLKAN GUNDUZ + ASLI KOSE | KASTEL · Kastel · Istanbul · 2026-12-12T18:00:00.000Z · House, Melodic, Electronic"
+     },
+     "url": "https://bugece.co/event/volkan-gunduz-asli-kose-or-kastel-12-12-26--1b948493",
+     "availability": {
+      "available": true,
+      "status": "in_stock"
+     },
+     "seller": {
+      "name": "Kastel"
+     },
+     "marketplace": {
+      "name": "BUGECE",
+      "links": [
+       {
+        "type": "terms_of_service",
+        "title": "Terms",
+        "url": "https://bugece.co/terms"
+       },
+       {
+        "type": "privacy_policy",
+        "title": "Privacy",
+        "url": "https://bugece.co/privacy"
+       }
+      ]
+     },
+     "price": {
+      "amount": 45000,
+      "currency": "TRY"
+     },
+     "categories": [
+      {
+       "value": "House",
+       "taxonomy": "merchant"
+      },
+      {
+       "value": "Melodic",
+       "taxonomy": "merchant"
+      },
+      {
+       "value": "Electronic",
+       "taxonomy": "merchant"
+      }
+     ],
+     "media": [
+      {
+       "type": "image",
+       "url": "https://cdn.bugece.co/bd91707a-7dc0-42c7-b2f0-ae05c339e216",
+       "alt_text": "VOLKAN GUNDUZ + ASLI KOSE | KASTEL"
+      }
+     ]
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.bugece.co/bd91707a-7dc0-42c7-b2f0-ae05c339e216",
+     "alt_text": "VOLKAN GUNDUZ + ASLI KOSE | KASTEL"
+    }
+   ]
+  },
+  {
+   "id": "6b17ca740c7c1b03d3cb1efd",
+   "title": "74 SERIES — 003",
+   "description": {
+    "plain": "74 SERIES — 003 · 74HALL · Istanbul · 2026-12-12T18:00:00.000Z · Hard Techno, Bounce, Hardgroove"
+   },
+   "url": "https://bugece.co/event/74-series-003-12-12-26--8ce649bb",
+   "variants": [
+    {
+     "id": "6b17ca740c7c1b03d3cb1efd",
+     "title": "74 SERIES — 003",
+     "description": {
+      "plain": "74 SERIES — 003 · 74HALL · Istanbul · 2026-12-12T18:00:00.000Z · Hard Techno, Bounce, Hardgroove"
+     },
+     "url": "https://bugece.co/event/74-series-003-12-12-26--8ce649bb",
+     "availability": {
+      "available": true,
+      "status": "in_stock"
+     },
+     "seller": {
+      "name": "74HALL"
+     },
+     "marketplace": {
+      "name": "BUGECE",
+      "links": [
+       {
+        "type": "terms_of_service",
+        "title": "Terms",
+        "url": "https://bugece.co/terms"
+       },
+       {
+        "type": "privacy_policy",
+        "title": "Privacy",
+        "url": "https://bugece.co/privacy"
+       }
+      ]
+     },
+     "price": {
+      "amount": 30000,
+      "currency": "TRY"
+     },
+     "categories": [
+      {
+       "value": "Hard Techno",
+       "taxonomy": "merchant"
+      },
+      {
+       "value": "Bounce",
+       "taxonomy": "merchant"
+      },
+      {
+       "value": "Hardgroove",
+       "taxonomy": "merchant"
+      }
+     ],
+     "media": [
+      {
+       "type": "image",
+       "url": "https://cdn.bugece.co/f7c3b1cb-3e63-4c6e-b717-47fb3e9d1a60",
+       "alt_text": "74 SERIES — 003"
+      }
+     ]
+    }
+   ],
+   "media": [
+    {
+     "type": "image",
+     "url": "https://cdn.bugece.co/f7c3b1cb-3e63-4c6e-b717-47fb3e9d1a60",
+     "alt_text": "74 SERIES — 003"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "title": "Calvino, Görünmez Kentler",
+ "scope": "eser",
+ "match": {
+  "title_regex": "gorunmez kentler"
+ },
+ "quick": [
+  "Marco Polo, Kubilay Han'a gördüğü kentleri anlatır; kentlerin her biri aslında bir düşünme biçimidir.",
+  "Roman gibi baştan sona okumak zorunda değilsin: her kent bir iki sayfalık bağımsız bir metin."
+ ],
+ "medium": [
+  {
+   "h": "Okurken",
+   "p": [
+    "Kentler “bellek”, “arzu”, “göstergeler” gibi başlıklar altında döner; aynı başlığın geri gelişini izle.",
+    "Polo ile Han arasındaki ara konuşmalar kitabın asıl tartışmasını taşır."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Yapı",
+   "p": [
+    "1972'de yayımlandı; 55 kent dokuz bölüme matematiksel bir düzenle yerleştirilmiştir. Calvino o yıllarda Oulipo çevresiyle yakındı."
+   ]
+  },
+  {
+   "h": "Konuşulacak soru",
+   "p": [
+    "Anlatılan bütün kentler tek bir kent, Venedik olabilir mi? Metin bu soruyu kendisi de açar."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Oulipo",
+   "Edebiyatta kurallı/kısıtlı yazma deneyleri yapan Fransız grubu."
+  ],
+  [
+   "Çerçeve anlatı",
+   "Öyküleri içinde taşıyan dış hikâye."
+  ]
+ ],
+ "etiquette": [
+  "Kitabı yanında götür; alıntı okumak tartışmayı açar."
+ ],
+ "suggestions": [
+  [
+   "Italo Calvino: Bir Kış Gecesi Eğer Bir Yolcu",
+   "Aynı yazarın okurla oynayan romanı."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Görünmez Kentler",
+   "url": "https://tr.wikipedia.org/wiki/G%C3%B6r%C3%BCnmez_Kentler"
+  },
+  {
+   "title": "Wikipedia: Invisible Cities (İngilizce)",
+   "url": "https://en.wikipedia.org/wiki/Invisible_Cities"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

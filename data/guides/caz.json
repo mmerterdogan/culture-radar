@@ -1,0 +1,67 @@
+{
+ "title": "Caz",
+ "scope": "tur",
+ "match": {
+  "categories": [
+   "muzik.caz"
+  ]
+ },
+ "quick": [
+  "Cazın merkezinde doğaçlama vardır: aynı parça her gece başka çalınır.",
+  "Genel kalıp: önce tema duyulur, sonra her müzisyen sırayla solo yapar, sonunda temaya dönülür."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Solo sırasında temayı içinden mırıldan; müzisyenin ondan nasıl uzaklaşıp döndüğünü duyarsın.",
+    "Davul ile kontrbasın kurduğu zemine ayrıca kulak ver."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Kısa tarih",
+   "p": [
+    "20. yüzyıl başında New Orleans'ta, Afrikalı Amerikalıların müzik geleneğinden doğdu.",
+    "Swing, bebop, cool, modal ve serbest caz başlıca dönemeçlerdir."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Standart",
+   "Herkesin bildiği, sık yorumlanan parça."
+  ],
+  [
+   "Swing",
+   "Ritmin salınma hissi."
+  ],
+  [
+   "Solo",
+   "Bir müzisyenin öne çıkıp doğaçlaması."
+  ]
+ ],
+ "etiquette": [
+  "İyi bir solonun ardından, parça bitmeden alkışlamak gelenektir.",
+  "Telefon sessizde; kulüplerde sohbeti müzik sırasında kısık tut."
+ ],
+ "suggestions": [
+  [
+   "Miles Davis: Kind of Blue (albüm)",
+   "Caza en sık önerilen giriş kaydı."
+  ],
+  [
+   "Whiplash (2014, film)",
+   "Caz eğitimi üzerine gerilimli bir film."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Caz",
+   "url": "https://tr.wikipedia.org/wiki/Caz"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

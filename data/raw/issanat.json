@@ -1,0 +1,85 @@
+{
+ "fetched_at": "2026-12-12T08:57+03:00",
+ "items": [
+  {
+   "source": "issanat",
+   "key": "estrella-morente",
+   "title": "Estrella Morente",
+   "url": "https://issanat.com.tr/etkinlik/estrella-morente/",
+   "sessions": [
+    {
+     "start": "2027-01-27T20:30+03:00",
+     "venue": "İş Kuleleri Salonu"
+    }
+   ],
+   "venue": "İş Kuleleri Salonu",
+   "category_hint": "Konser",
+   "organizer": "İş Sanat",
+   "image": "https://issanat.com.tr/wp-content/uploads/2026/09/ISSA-1133_27_SS_estrella_Yeni_Website_720x513.webp"
+  },
+  {
+   "source": "issanat",
+   "key": "karsu",
+   "title": "Karsu",
+   "url": "https://issanat.com.tr/etkinlik/karsu/",
+   "sessions": [
+    {
+     "start": "2027-02-24T20:30+03:00",
+     "venue": "İş Kuleleri Salonu"
+    }
+   ],
+   "venue": "İş Kuleleri Salonu",
+   "category_hint": "Konser",
+   "organizer": "İş Sanat",
+   "image": "https://issanat.com.tr/wp-content/uploads/2026/12/ISSA-1137_27_SS_Karsu_Yeni_Website_370x250.webp"
+  },
+  {
+   "source": "issanat",
+   "key": "youn-sun-nah-quartet-lost-pieces",
+   "title": "Youn Sun Nah Quartet",
+   "url": "https://issanat.com.tr/etkinlik/youn-sun-nah-quartet-lost-pieces/",
+   "sessions": [
+    {
+     "start": "2027-04-02T20:30+03:00",
+     "venue": "İş Kuleleri Salonu"
+    }
+   ],
+   "venue": "İş Kuleleri Salonu",
+   "category_hint": "Konser",
+   "organizer": "İş Sanat",
+   "image": "https://issanat.com.tr/wp-content/uploads/2026/09/ISSA-1135_SS_YounSunNah_720x513.webp"
+  },
+  {
+   "source": "issanat",
+   "key": "tiyatro-hafizasi-2",
+   "title": "Tiyatro Hafızası",
+   "url": "https://issanat.com.tr/etkinlik/tiyatro-hafizasi-2/",
+   "sessions": [
+    {
+     "start": "2026-12-22T18:30+03:00",
+     "venue": "BlackBox"
+    }
+   ],
+   "venue": "BlackBox",
+   "category_hint": "Etkinlik",
+   "organizer": "İş Sanat",
+   "image": "https://issanat.com.tr/wp-content/uploads/2026/12/ISSA-1255_RHM_tiyatrohafizasi_enginhepileri_Yenisite_370x250.webp"
+  },
+  {
+   "source": "issanat",
+   "key": "operanin-hikayesi-sertifika-programi-blackboxta",
+   "title": "Operanın Hikayesi Sertifika Programı BlackBox’ta!",
+   "url": "https://issanat.com.tr/etkinlik/operanin-hikayesi-sertifika-programi-blackboxta/",
+   "sessions": [
+    {
+     "start": "2027-01-09T12:00+03:00",
+     "venue": "BlackBox"
+    }
+   ],
+   "venue": "BlackBox",
+   "category_hint": "Etkinlik",
+   "organizer": "İş Sanat",
+   "image": "https://issanat.com.tr/wp-content/uploads/2026/12/ISSA-1290_RHM_sertifika_programi_figenayhan_operaninhikayesi_720x513.webp"
+  }
+ ]
+}

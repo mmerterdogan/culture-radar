@@ -1,0 +1,72 @@
+{
+ "title": "Çağdaş sanat sergisi",
+ "scope": "tur",
+ "match": {
+  "categories": [
+   "gorsel.sergi",
+   "gorsel.tur"
+  ]
+ },
+ "quick": [
+  "Çağdaş sanatta çoğu iş “ne güzel” demeni değil, bir soru sormanı ister.",
+  "Her işte üç soru yeter: Ne görüyorum? Neyle yapılmış? Neden böyle gösterilmiş?"
+ ],
+ "medium": [
+  {
+   "h": "Sergiyi gezme",
+   "p": [
+    "Önce hiç metin okumadan bir tur at, seni durduran iki üç işe dön, sonra etiketleri oku.",
+    "Küratör metni serginin iddiasıdır; katılmak zorunda değilsin.",
+    "Ücretsiz rehberli tur varsa katıl: hem bağlamı öğrenir hem insanlarla konuşursun."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Bağlam",
+   "p": [
+    "Kabaca 1960'lardan bugüne uzanan üretim çağdaş sanat diye anılır; kavramsal sanat, yerleştirme, video ve performans bu dönemde ana akıma girdi."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Küratör",
+   "Sergiyi kurgulayan kişi."
+  ],
+  [
+   "Yerleştirme (enstalasyon)",
+   "Mekâna göre kurulan, içine girilebilen iş."
+  ],
+  [
+   "Retrospektif",
+   "Bir sanatçının üretim dönemlerini birlikte gösteren sergi."
+  ]
+ ],
+ "etiquette": [
+  "Eserlere dokunma; yazmıyorsa flaşsız fotoğraf bile sor.",
+  "Sırt çantasını vestiyere bırakman istenebilir."
+ ],
+ "suggestions": [
+  [
+   "John Berger: Görme Biçimleri",
+   "Bakmayı sorgulatan kısa kitap ve BBC dizisi."
+  ],
+  [
+   "Exit Through the Gift Shop (2010, film)",
+   "Sokak sanatı ve piyasa üzerine eğlenceli bir belgesel."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Çağdaş sanat",
+   "url": "https://tr.wikipedia.org/wiki/%C3%87a%C4%9Fda%C5%9F_sanat"
+  },
+  {
+   "title": "Vikipedi: Sergi",
+   "url": "https://tr.wikipedia.org/wiki/Sergi"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

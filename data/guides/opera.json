@@ -1,0 +1,91 @@
+{
+ "title": "Opera",
+ "scope": "tur",
+ "match": {
+  "categories": [
+   "sahne.opera"
+  ]
+ },
+ "quick": [
+  "Opera, hikâyenin baştan sona şarkıyla anlatıldığı sahne sanatıdır: orkestra, solistler, koro, dekor ve çoğu zaman dans bir arada çalışır.",
+  "İlk kez gidiyorsan konuyu önceden oku. Opera sürprize değil, bilinen bir hikâyenin nasıl söylendiğine dayanır."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Aryalar karakterin iç sesidir; olay orada durur, duygu büyür.",
+    "Resitatif denen konuşmaya yakın bölümler olayı ilerletir.",
+    "Orkestra sahnede söylenmeyeni söyler: bir ezgi geri döndüğünde genellikle bir kişiyi ya da anıyı hatırlatır."
+   ]
+  },
+  {
+   "h": "Dil",
+   "p": [
+    "Eserler çoğunlukla özgün dilinde (İtalyanca, Almanca, Fransızca) söylenir; salonların çoğunda sahne üstünde üst yazı bulunur."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Kısa tarih",
+   "p": [
+    "Opera 1600 dolaylarında İtalya'da doğdu; Monteverdi'nin Orfeo'su (1607) bugün de sahnelenen ilk büyük örneklerdendir.",
+    "18. yüzyılda Mozart, 19. yüzyılda Rossini, Verdi, Wagner ve Puccini türün ana damarlarını kurdu."
+   ]
+  },
+  {
+   "h": "Ses türleri",
+   "p": [
+    "Kadın sesleri soprano, mezzosoprano, alto; erkek sesleri tenor, bariton, bas diye ayrılır. Romantik genç âşık çoğu zaman tenor, karşısındaki güçlü figür bariton ya da bastır."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Arya",
+   "Solistin tek başına söylediği, melodisi belirgin parça."
+  ],
+  [
+   "Libretto",
+   "Operanın metni."
+  ],
+  [
+   "Uvertür",
+   "Perde açılmadan çalınan orkestra girişi."
+  ],
+  [
+   "Üst yazı",
+   "Sözlerin sahne üstünde çeviri olarak gösterilmesi."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al, ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır.",
+  "Beğendiğin aryadan sonra alkışlamak olağandır; emin değilsen salonu izle.",
+  "Kıyafet zorunluluğu yoktur; derli toplu olman yeterli."
+ ],
+ "suggestions": [
+  [
+   "Amadeus (1984, film)",
+   "Mozart'ın Viyana yılları; opera sahneleri türe iyi bir giriş."
+  ],
+  [
+   "Verdi: La Traviata",
+   "Kısa, ezgileri tanıdık; ilk opera için sık önerilir."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Opera",
+   "url": "https://tr.wikipedia.org/wiki/Opera"
+  },
+  {
+   "title": "Devlet Opera ve Balesi",
+   "url": "https://www.operabale.gov.tr/"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

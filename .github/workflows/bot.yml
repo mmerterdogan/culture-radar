@@ -1,0 +1,29 @@
+name: Telegram bot
+
+on:
+  schedule:
+    - cron: "3-59/10 * * * *"   # ~10 dakikada bir; GitHub yoğunken daha seyrek çalışabilir
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: state              # durum reposuna aynı anda yalnız bir iş yazar
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: "22" }
+      - run: node bot/poll.mjs
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          STATE_PAT: ${{ secrets.STATE_PAT }}
+          STATE_REPO: ${{ vars.STATE_REPO || format('{0}/culture-radar-state', github.repository_owner) }}
+          SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/culture-radar/', github.repository_owner) }}

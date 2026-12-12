@@ -1,0 +1,401 @@
+{
+ "fetched_at": "2026-12-12T08:57+03:00",
+ "items": [
+  {
+   "source": "akbank",
+   "key": "atta-festival-hareket-atolyesi",
+   "title": "Atta Festival: Hareket Atölyesi",
+   "url": "https://www.akbanksanat.com/etkinlik/atta-festival-hareket-atolyesi-02-12-26",
+   "sessions": [
+    {
+     "start": "2026-12-02T12:00+03:00"
+    }
+   ],
+   "venue": "Beyoğlu ÖZGEM Özel Gereksinimli Bireyler Eğitim Merkezi",
+   "category_hint": "Çocuk Atölyesi Çocuk,Atölye",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_cocuk_atolyeleri_26-27.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "atta-festival-drama-atolyesi",
+   "title": "Atta Festival: Drama Atölyesi",
+   "url": "https://www.akbanksanat.com/etkinlik/atta-festival-drama-atolyesi-02-12-26",
+   "sessions": [
+    {
+     "start": "2026-12-02T13:30+03:00"
+    }
+   ],
+   "venue": "Beyoğlu ÖZGEM Özel Gereksinimli Bireyler Eğitim Merkezi",
+   "category_hint": "Çocuk Atölyesi Çocuk,Atölye",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_cocuk_atolyeleri_26-27.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "elestiri-dilinin-dogusu-sinirlari-ve-acmazlari",
+   "title": "Eleştiri Dilinin Doğuşu, Sınırları ve Açmazları",
+   "url": "https://www.akbanksanat.com/etkinlik/elestiri-dilinin-dogusu-sinirlari-ve-acmazlari-03-12-26",
+   "sessions": [
+    {
+     "start": "2026-12-03T18:00+03:00"
+    }
+   ],
+   "venue": "Çevrimiçi Platform – Zoom",
+   "category_hint": "Seminer Seminer,Çevrimiçi Etkinlik",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_emre_zeytinoglu_v2.jpg",
+   "online": true
+  },
+  {
+   "source": "akbank",
+   "key": "akbank-cocuk-tiyatrosu-ne-olacagim-ben",
+   "title": "Akbank Çocuk Tiyatrosu \"Ne Olacağım Ben?\"",
+   "url": "https://www.akbanksanat.com/etkinlik/akbank-cocuk-tiyatrosu-ne-olacagim-ben-17-10-26",
+   "sessions": [
+    {
+     "start": "2026-12-05T13:00+03:00"
+    },
+    {
+     "start": "2026-12-19T13:00+03:00"
+    },
+    {
+     "start": "2027-01-30T14:00+03:00"
+    }
+   ],
+   "venue": "Barış Manço Kültür Merkezi",
+   "category_hint": "Çocuk Tiyatrosu Çocuk,Tiyatro",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_ne_olacagim_ben_cocuk_tiyatrosu_v2_251024.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "sanat-ve-cocuklar-uzerine-farkli-bir-bakis-7-10-aralik-2026",
+   "title": "Sanat ve Çocuklar Üzerine Farklı bir Bakış",
+   "url": "https://www.akbanksanat.com/etkinlik/sanat-ve-cocuklar-uzerine-farkli-bir-bakis-7-10-aralik-2026",
+   "sessions": [
+    {
+     "start": "2026-12-07T20:00+03:00"
+    },
+    {
+     "start": "2026-12-08T20:00+03:00"
+    },
+    {
+     "start": "2026-12-09T20:00+03:00"
+    },
+    {
+     "start": "2026-12-10T20:00+03:00"
+    }
+   ],
+   "venue": "Çevrimiçi Platform – Zoom",
+   "category_hint": "Öğrenme Programı Seminer,Çevrimiçi Etkinlik",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_egitimatolyeleri_guncel.jpg",
+   "online": true
+  },
+  {
+   "source": "akbank",
+   "key": "beyoglundan-galataya-kayip-zamanin-izinde-mimarlik-seminerleri",
+   "title": "Beyoğlu’ndan Galata’ya Kayıp Zamanın İzinde",
+   "url": "https://www.akbanksanat.com/etkinlik/beyoglundan-galataya-kayip-zamanin-izinde-mimarlik-seminerleri-18-12-26",
+   "sessions": [
+    {
+     "start": "2026-12-08T18:30+03:00"
+    }
+   ],
+   "venue": "Postane İstanbul",
+   "category_hint": "Seminer Seminer",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_mimarlik_seminerleri_24-25_programi.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "bir-ozgurluk-problemi-resmin-tuttugu-aciklik",
+   "title": "Bir Özgürlük Problemi: Resmin Tuttuğu Açıklık",
+   "url": "https://www.akbanksanat.com/etkinlik/bir-ozgurluk-problemi-resmin-tuttugu-aciklik-10-12-26",
+   "sessions": [
+    {
+     "start": "2026-12-10T18:30+03:00"
+    }
+   ],
+   "venue": "Minerva Han",
+   "category_hint": "Seminer Seminer",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_10aralik_bir_ozgurluk_problemi.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "baykam-on-picasso-bir-basyapitin-dogum-ve-ilk-adim-sancilari",
+   "title": "“BAYKAM on PICASSO” / Bir Başyapıtın Doğum ve İlk Adım Sancıları",
+   "url": "https://www.akbanksanat.com/etkinlik/baykam-on-picasso-bir-basyapitin-dogum-ve-ilk-adim-sancilari",
+   "sessions": [
+    {
+     "start": "2026-12-14T18:00+03:00"
+    }
+   ],
+   "venue": "Çevrimiçi Platform – Zoom",
+   "category_hint": "Seminer Seminer,Çevrimiçi Etkinlik",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_bedri_baykam.jpg",
+   "online": true
+  },
+  {
+   "source": "akbank",
+   "key": "leonardo-da-vinci-ve-doganin-sayisal-duzeni",
+   "title": "Leonardo Da Vinci Ve Doğanın Sayısal Düzeni",
+   "url": "https://www.akbanksanat.com/etkinlik/leonardo-da-vinci-ve-doganin-sayisal-duzeni",
+   "sessions": [
+    {
+     "start": "2026-12-15T18:00+03:00"
+    }
+   ],
+   "venue": "Çevrimiçi Platform – Zoom",
+   "category_hint": "Seminer Seminer,Çevrimiçi Etkinlik",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_bulent_atalay.jpg",
+   "online": true
+  },
+  {
+   "source": "akbank",
+   "key": "malzeme-iliskiler-guncel-sanat-ve-ekolojik-denemeler-aralik-26",
+   "title": "Malzeme: İlişkiler",
+   "url": "https://www.akbanksanat.com/etkinlik/malzeme-iliskiler-guncel-sanat-ve-ekolojik-denemeler-aralik-26",
+   "sessions": [
+    {
+     "start": "2026-12-15T19:00+03:00"
+    },
+    {
+     "start": "2026-12-16T19:00+03:00"
+    },
+    {
+     "start": "2026-12-17T19:00+03:00"
+    }
+   ],
+   "venue": "Çevrimiçi Platform – Zoom",
+   "category_hint": "Öğrenme Programı Atölye,Çevrimiçi Etkinlik",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_malzeme_iliskiler_aralik26.jpg",
+   "online": true
+  },
+  {
+   "source": "akbank",
+   "key": "muze-tasarimi-farkli-disiplinler-ortak-bir-anlati",
+   "title": "Müze Tasarımı: Farklı Disiplinler, Ortak Bir Anlatı",
+   "url": "https://www.akbanksanat.com/etkinlik/muze-tasarimi-farkli-disiplinler-ortak-bir-anlati-17-12-26",
+   "sessions": [
+    {
+     "start": "2026-12-17T18:00+03:00"
+    }
+   ],
+   "venue": "Çevrimiçi Platform – Zoom",
+   "category_hint": "Seminer Seminer,Çevrimiçi Etkinlik",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_nevra_erturk_v2.jpg",
+   "online": true
+  },
+  {
+   "source": "akbank",
+   "key": "sorularin-pesinde-8-11-yas",
+   "title": "Soruların Peşinde (8-11 Yaş)",
+   "url": "https://www.akbanksanat.com/etkinlik/sorularin-pesinde-8-11-yas-19-12-26",
+   "sessions": [
+    {
+     "start": "2026-12-19T13:00+03:00"
+    }
+   ],
+   "venue": "YUNT",
+   "category_hint": "Çocuk Atölyesi Çocuk,Atölye",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_sorularin_pesinde_cocuk.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "mobil-heykel-atolyesi-6-10-yas",
+   "title": "Mobil Heykel Atölyesi (6-10 Yaş)",
+   "url": "https://www.akbanksanat.com/etkinlik/mobil-heykel-atolyesi-6-10-yas-19-12-26",
+   "sessions": [
+    {
+     "start": "2026-12-19T15:00+03:00"
+    }
+   ],
+   "venue": "YUNT",
+   "category_hint": "Çocuk Atölyesi Çocuk,Atölye",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_mobil_heykeller_atolyesi.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "ileri-donusum-kagit-heykel-atolyesi-6-10-yas",
+   "title": "İleri Dönüşüm: Kâğıt Heykel Atölyesi (6-10 Yaş)",
+   "url": "https://www.akbanksanat.com/etkinlik/ileri-donusum-kagit-heykel-atolyesi-6-10-yas-19-12-26",
+   "sessions": [
+    {
+     "start": "2026-12-19T16:15+03:00"
+    }
+   ],
+   "venue": "YUNT",
+   "category_hint": "Çocuk Atölyesi Çocuk,Atölye",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_ileri_donusumlu_kagit_heykel_atolyesi.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "sanatin-kaygisi-anlasilmak-mi",
+   "title": "Sanatın Kaygısı Anlaşılmak mı?",
+   "url": "https://www.akbanksanat.com/etkinlik/sanatin-kaygisi-anlasilmak-mi-21-12-26",
+   "sessions": [
+    {
+     "start": "2026-12-21T18:00+03:00"
+    }
+   ],
+   "venue": "Çevrimiçi Platform – Zoom",
+   "category_hint": "Seminer Seminer,Çevrimiçi Etkinlik",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_sibel_asna.jpg",
+   "online": true
+  },
+  {
+   "source": "akbank",
+   "key": "shakespeare-ve-insan-dogasinin-kesfi",
+   "title": "Shakespeare ve İnsan Doğasının Keşfi",
+   "url": "https://www.akbanksanat.com/etkinlik/shakespeare-ve-insan-dogasinin-kesfi-22-12-26",
+   "sessions": [
+    {
+     "start": "2026-12-22T18:00+03:00"
+    }
+   ],
+   "venue": "Zivo",
+   "category_hint": "Söyleşi Söyleşi",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_shakespeare_ve_insan_dogasinin_kesfi_221226.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "anne-ben-sanatci-miyim-konuk-pinar-yorgancioglu",
+   "title": "“Anne, Ben Sanatçı mıyım?” Konuk: Pınar Yorgancıoğlu",
+   "url": "https://www.akbanksanat.com/etkinlik/anne-ben-sanatci-miyim-konuk-pinar-yorgancioglu-23-12-26",
+   "sessions": [
+    {
+     "start": "2026-12-23T20:00+03:00"
+    }
+   ],
+   "venue": "Bant Mag. Havuz / Bina",
+   "category_hint": "Söyleşi Söyleşi",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_anne_ben_sanatci_miyim.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "adorno-ile-caravaggio-arasinda-bir-diyalog-denemesi-temsil-imge-ve-eserin-daha-fazlasi",
+   "title": "Adorno ile Caravaggio Arasında Bir Diyalog Denemesi: Temsil, İmge ve Eserin “Daha Fazlası”",
+   "url": "https://www.akbanksanat.com/etkinlik/adorno-ile-caravaggio-arasinda-bir-diyalog-denemesi-temsil-imge-ve-eserin-daha-fazlasi-07-01-27",
+   "sessions": [
+    {
+     "start": "2027-01-07T18:30+03:00"
+    }
+   ],
+   "venue": "Minerva Han",
+   "category_hint": "Seminer Seminer",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_7ocak_adorno_ile_caravaggio_arasinda.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "yuruyen-hafiza-bir-mahallenin-fotografla-kesfi-2-grup-9-10-ocak-27",
+   "title": "Yürüyen Hafıza: Bir Mahallenin Fotoğrafla Keşfi (2. Grup)",
+   "url": "https://www.akbanksanat.com/etkinlik/yuruyen-hafiza-bir-mahallenin-fotografla-kesfi-2-grup-9-10-ocak-27",
+   "sessions": [
+    {
+     "start": "2027-01-09T12:00+03:00"
+    },
+    {
+     "start": "2027-01-10T12:00+03:00"
+    }
+   ],
+   "venue": "Basımhane İstanbul",
+   "category_hint": "Yetişkin Atölyesi Atölye",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_yuruyen_hafiza_26-27_kv.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "malzeme-surec-guncel-sanat-ve-ekolojik-denemeler-ocak-27",
+   "title": "Malzeme: Süreç",
+   "url": "https://www.akbanksanat.com/etkinlik/malzeme-surec-guncel-sanat-ve-ekolojik-denemeler-ocak-27",
+   "sessions": [
+    {
+     "start": "2027-01-12T19:00+03:00"
+    },
+    {
+     "start": "2027-01-13T19:00+03:00"
+    },
+    {
+     "start": "2027-01-14T19:00+03:00"
+    }
+   ],
+   "venue": "Çevrimiçi Platform – Zoom",
+   "category_hint": "Öğrenme Programı Atölye,Çevrimiçi Etkinlik",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_malzeme_surec.jpg",
+   "online": true
+  },
+  {
+   "source": "akbank",
+   "key": "yuruyen-hafiza-bir-mahallenin-fotografla-kesfi-3-grup-16-17-ocak-2027",
+   "title": "Yürüyen Hafıza: Bir Mahallenin Fotoğrafla Keşfi (3. Grup)",
+   "url": "https://www.akbanksanat.com/etkinlik/yuruyen-hafiza-bir-mahallenin-fotografla-kesfi-3-grup-16-17-ocak-2027",
+   "sessions": [
+    {
+     "start": "2027-01-16T12:00+03:00"
+    },
+    {
+     "start": "2027-01-17T12:00+03:00"
+    }
+   ],
+   "venue": "Basımhane İstanbul",
+   "category_hint": "Yetişkin Atölyesi Atölye",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_yuruyen_hafiza_26-27_kv.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "romanin-dogusu-ve-modern-birey",
+   "title": "Romanın Doğuşu ve Modern Birey",
+   "url": "https://www.akbanksanat.com/etkinlik/romanin-dogusu-ve-modern-birey-20-01-27",
+   "sessions": [
+    {
+     "start": "2027-01-20T18:00+03:00"
+    }
+   ],
+   "venue": "Zivo",
+   "category_hint": "Söyleşi Söyleşi",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_edebiyat_soylesileri_26-27_program_kv.jpg"
+  },
+  {
+   "source": "akbank",
+   "key": "sanat-ve-cocuklar-uzerine-farkli-bir-bakis",
+   "title": "Sanat ve Çocuklar Üzerine Farklı bir Bakış",
+   "url": "https://www.akbanksanat.com/etkinlik/sanat-ve-cocuklar-uzerine-farkli-bir-bakis",
+   "sessions": [
+    {
+     "start": "2027-01-25T20:00+03:00"
+    },
+    {
+     "start": "2027-01-26T20:00+03:00"
+    },
+    {
+     "start": "2027-01-27T20:00+03:00"
+    },
+    {
+     "start": "2027-01-28T20:00+03:00"
+    }
+   ],
+   "venue": "Çevrimiçi Platform – Zoom",
+   "category_hint": "Öğrenme Programı Seminer,Çevrimiçi Etkinlik",
+   "organizer": "Akbank Sanat",
+   "image": "https://www.akbanksanat.com/content/Thumbnail/640x360_egitimatolyeleri_guncel.jpg",
+   "online": true
+  }
+ ]
+}

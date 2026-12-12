@@ -1,0 +1,58 @@
+{
+ "title": "Kitap kulübü",
+ "scope": "tur",
+ "match": {
+  "categories": [
+   "dusunce.edebiyat"
+  ]
+ },
+ "quick": [
+  "Kitabı bitiremediysen de gidebilirsin; bunu baştan söyle.",
+  "Yanında bir cümle, bir soru ve katılmadığın bir nokta götür."
+ ],
+ "medium": [
+  {
+   "h": "Hazırlık",
+   "p": [
+    "Seni durduran iki pasajı işaretle.",
+    "Yazarın dönemi için kısa bir bilgi edin; yorumu kitabın yerine koyma."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Tartışma açan sorular",
+   "p": [
+    "Anlatıcıya güveniyor muyuz? Son başka olsaydı ne değişirdi? Kitap hangi soruyu yanıtsız bırakıyor?"
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Anlatıcı",
+   "Hikâyeyi aktaran ses; yazarla aynı kişi olmak zorunda değil."
+  ],
+  [
+   "Motif",
+   "Metinde tekrar eden öğe."
+  ]
+ ],
+ "etiquette": [
+  "Sürpriz bozacaksan önce sor.",
+  "İlk buluşmada dinlemek de katılımdır."
+ ],
+ "suggestions": [
+  [
+   "James Wood: Kurmaca Nasıl İşler",
+   "Roman okumayı derinleştiren bir kitap."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Kitap kulübü",
+   "url": "https://tr.wikipedia.org/wiki/Kitap_kul%C3%BCb%C3%BC"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

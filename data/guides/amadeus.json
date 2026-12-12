@@ -1,0 +1,58 @@
+{
+ "title": "Shaffer, Amadeus",
+ "scope": "eser",
+ "match": {
+  "title_regex": "\\bamadeus\\b"
+ },
+ "quick": [
+  "Besteci Salieri, kendisinde olmayan dehayı kaba saba bulduğu genç Mozart'ta görür ve Tanrı ile hesaplaşır.",
+  "Tarih dersi değil: kıskançlık ve vasatlık üzerine kurmaca."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Anlatıcı Salieri: seyirciye ne zaman doğrudan konuşuyor, neyi saklıyor?",
+    "Müziğin Salieri'nin zihninde nasıl duyulduğu."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Kaynak ve gerçek",
+   "p": [
+    "Peter Shaffer'ın oyunu 1979'da Londra'da sahnelendi. Fikrin atası Puşkin'in Mozart ile Salieri (1830) adlı kısa oyunudur.",
+    "Salieri'nin Mozart'ı zehirlediği söylentisi tarihçilerce kabul edilmez; gerçekte Salieri saygın ve başarılı bir besteciydi."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Monolog",
+   "Tek kişinin uzun konuşması."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al, ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır."
+ ],
+ "suggestions": [
+  [
+   "Amadeus (1984, film)",
+   "Miloš Forman uyarlaması; 8 Oscar aldı."
+  ],
+  [
+   "Mozart: Requiem",
+   "Oyunun gölgesindeki eser."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Amadeus (İngilizce)",
+   "url": "https://en.wikipedia.org/wiki/Amadeus_(play)"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

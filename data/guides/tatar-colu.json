@@ -1,0 +1,61 @@
+{
+ "title": "Buzzati, Tatar Çölü",
+ "scope": "eser",
+ "match": {
+  "title_regex": "tatar colu"
+ },
+ "quick": [
+  "Genç teğmen Giovanni Drogo, çöle bakan uzak bir kaleye atanır ve hiç gelmeyen bir düşmanı bekler.",
+  "Konusu savaş değil, beklerken geçen ömür."
+ ],
+ "medium": [
+  {
+   "h": "Okurken",
+   "p": [
+    "Zamanın anlatılma hızı giderek artar; yılların nasıl kaydığına dikkat et.",
+    "Kaledeki alışkanlıklar ve kurallar neyin yerini tutuyor?"
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Yazar ve dönem",
+   "p": [
+    "Dino Buzzati İtalyan gazeteci ve yazardı; roman 1940'ta yayımlandı ve sıkça Kafka ile, varoluşçu temalarla birlikte anılır."
+   ]
+  }
+ ],
+ "spoilers": [
+  "Beklenen saldırı nihayet yaklaştığında Drogo hasta ve yaşlıdır, kaleden gönderilir; asıl sınavı ölümle yalnız yüzleşmek olur."
+ ],
+ "terms": [
+  [
+   "Alegori",
+   "Somut hikâyenin ardında başka bir anlam taşıyan anlatı."
+  ]
+ ],
+ "etiquette": [
+  "Sonu tartışmadan önce herkesin bitirip bitirmediğini sor."
+ ],
+ "suggestions": [
+  [
+   "Il deserto dei Tartari (1976, film)",
+   "Valerio Zurlini'nin uyarlaması."
+  ],
+  [
+   "Samuel Beckett: Godot'yu Beklerken",
+   "Bekleme temasıyla yan yana okunur."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Tatar Çölü",
+   "url": "https://tr.wikipedia.org/wiki/Tatar_%C3%87%C3%B6l%C3%BC"
+  },
+  {
+   "title": "Wikipedia: The Tartar Steppe (İngilizce)",
+   "url": "https://en.wikipedia.org/wiki/The_Tartar_Steppe"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

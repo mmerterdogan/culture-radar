@@ -1,0 +1,57 @@
+{
+ "title": "Fındıkkıran (bale)",
+ "scope": "eser",
+ "match": {
+  "title_regex": "nutcracker|findikkiran (balesi|bale)"
+ },
+ "quick": [
+  "Çaykovski'nin yılbaşı klasiği: küçük Clara'ya (bazı yorumlarda Marie) hediye edilen fındıkkıran bebek gece canlanır.",
+  "Birinci perde hikâye, ikinci perde masal ülkesinde bir dans şöleni."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Kar taneleri valsi ve Çiçekler valsi.",
+    "Şeker Perisi dansında çelesta adlı klavyeli çalgının cam gibi sesi."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Geçmişi",
+   "p": [
+    "İlk kez 1892'de Petersburg'da sahnelendi. Kaynağı E.T.A. Hoffmann'ın 1816 tarihli öyküsünün Alexandre Dumas uyarlamasıdır."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Çelesta",
+   "Çan sesine benzer tını veren klavyeli çalgı."
+  ],
+  [
+   "Divertissement",
+   "Olayı durdurup art arda dans gösterilen bölüm."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al, ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır."
+ ],
+ "suggestions": [
+  [
+   "E.T.A. Hoffmann: Fındıkkıran ile Fare Kralı",
+   "Baleden daha karanlık olan özgün öykü."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Bale",
+   "url": "https://tr.wikipedia.org/wiki/Bale"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

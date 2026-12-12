@@ -1,0 +1,165 @@
+{
+ "fetched_at": "2026-12-12T08:57+03:00",
+ "items": [
+  {
+   "source": "arter",
+   "key": "22525",
+   "title": "Jawshing Arthur Liou: Kora",
+   "url": "https://www.arter.org.tr/sergi/jawshing-arthur-liou-kora/22525",
+   "sessions": [
+    {
+     "start": "2026-12-17T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Arter",
+   "category_hint": "Sergi Kişisel Sergi",
+   "description": "Küratör: Sena Danışman",
+   "organizer": "Arter",
+   "image": "https://www.arter.org.tr/Upload/Events/Kora_AVS_172862.jpg",
+   "ongoing": true
+  },
+  {
+   "source": "arter",
+   "key": "16524",
+   "title": "Tayfun Erdoğmuş: Atlas 1/137,035999",
+   "url": "https://www.arter.org.tr/sergi/tayfun-erdogmus-atlas-1-137-035999/16524",
+   "sessions": [
+    {
+     "start": "2026-12-12T00:00+03:00",
+     "end": "2027-01-03T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Arter",
+   "category_hint": "Sergi Kişisel Sergi",
+   "description": "Küratör: Eda Berkmen",
+   "organizer": "Arter",
+   "image": "https://www.arter.org.tr/Upload/Events/TayfunErdogmus2.jpg",
+   "ongoing": true
+  },
+  {
+   "source": "arter",
+   "key": "16525",
+   "title": "Gökyüzü Şekerdendi",
+   "url": "https://www.arter.org.tr/sergi/gokyuzu-sekerdendi/16525",
+   "sessions": [
+    {
+     "start": "2026-12-12T00:00+03:00",
+     "end": "2027-03-28T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Arter",
+   "category_hint": "Sergi Grup Sergisi",
+   "description": "Küratör: Selen Ansen",
+   "organizer": "Arter",
+   "image": "https://www.arter.org.tr/Upload/Events/GokyuzuSekerdendi.jpg",
+   "ongoing": true
+  },
+  {
+   "source": "arter",
+   "key": "19531",
+   "title": "Sonra yok. Sonrası şimdi.",
+   "url": "https://www.arter.org.tr/sergi/sonra-yok-sonrasi-simdi/19531",
+   "sessions": [
+    {
+     "start": "2026-12-12T00:00+03:00",
+     "end": "2027-03-28T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Arter",
+   "category_hint": "Sergi Grup Sergisi",
+   "description": "Küratör: Delfin Öğütoğulları",
+   "organizer": "Arter",
+   "image": "https://www.arter.org.tr/Upload/Events/sergilistegorsel.png",
+   "ongoing": true
+  },
+  {
+   "source": "arter",
+   "key": "21528",
+   "title": "Yapım Aşamasında",
+   "url": "https://www.arter.org.tr/sergi/yapim-asamasinda/21528",
+   "sessions": [
+    {
+     "start": "2026-12-12T00:00+03:00",
+     "end": "2027-04-04T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Arter",
+   "category_hint": "Sergi Grup Sergisi",
+   "description": "II. Bölüm - Küratör: Emre Baykal",
+   "organizer": "Arter",
+   "image": "https://www.arter.org.tr/Upload/Events/OTE_Tortu_IVweb400x400.jpg",
+   "ongoing": true
+  },
+  {
+   "source": "arter",
+   "key": "22530",
+   "title": "Film Gösterimi ve Canlı Performans",
+   "url": "https://www.arter.org.tr/etkinlik/film-gosterimi-ve-canli-performans/22530",
+   "sessions": [
+    {
+     "start": "2026-12-19T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Arter",
+   "category_hint": "Etkinlik Uzun Cumartesi",
+   "description": "Film: Prens Ahmed’in Maceraları Canlı Performans: BaBa ZuLa",
+   "organizer": "Arter",
+   "image": "https://www.arter.org.tr/Upload/Events/XXX-LP-Back.jpg"
+  },
+  {
+   "source": "arter",
+   "key": "22520",
+   "title": "Paribu ile “Arter'de Uzun Cumartesi”",
+   "url": "https://www.arter.org.tr/etkinlik/paribu-ile-arterde-uzun-cumartesi/22520",
+   "sessions": [
+    {
+     "start": "2026-12-19T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Arter",
+   "category_hint": "Etkinlik Uzun Cumartesi",
+   "organizer": "Arter",
+   "image": "https://www.arter.org.tr/Upload/Events/UC_19Aralık_750x600px.jpg"
+  },
+  {
+   "source": "arter",
+   "key": "22519",
+   "title": "Sanatçısı Belirsiz* İvi Buradaydı",
+   "url": "https://www.arter.org.tr/etkinlik/sanatcisi-belirsiz-ivi-buradaydi/22519",
+   "sessions": [
+    {
+     "start": "2026-12-23T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Arter",
+   "category_hint": "Etkinlik Tiyatro",
+   "organizer": "Arter",
+   "image": "https://www.arter.org.tr/Upload/Events/SanatçısıBelirsiz-1080x1080.png"
+  },
+  {
+   "source": "arter",
+   "key": "23527",
+   "title": "ses(sizlik) . ses(siz)lik",
+   "url": "https://www.arter.org.tr/etkinlik/ses-sizlik-ses-siz-lik/23527",
+   "sessions": [
+    {
+     "start": "2026-12-26T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Arter",
+   "category_hint": "Etkinlik Konser",
+   "description": "Berke Can Özcan",
+   "organizer": "Arter",
+   "image": "https://www.arter.org.tr/Upload/Events/berke-liste.jpg"
+  }
+ ]
+}

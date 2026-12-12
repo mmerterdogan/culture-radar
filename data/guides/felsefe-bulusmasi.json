@@ -1,0 +1,57 @@
+{
+ "title": "Felsefe buluşması",
+ "scope": "tur",
+ "match": {
+  "categories": [
+   "dusunce.felsefe"
+  ]
+ },
+ "quick": [
+  "Amaç kazanmak değil, soruyu birlikte netleştirmek.",
+  "Ön bilgi şart değil: bir örnek getirmek çoğu zaman bir filozof alıntısından daha yararlıdır."
+ ],
+ "medium": [
+  {
+   "h": "İyi katılım",
+   "p": [
+    "Söz almadan önce karşındakinin dediğini kendi cümlenle özetle.",
+    "“Ne demek istiyorsun?” ve “Buna karşı örnek ne olurdu?” iki iyi sorudur."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Gelenek",
+   "p": [
+    "Soruyla ilerleyen tartışma Sokrates'e uzanır; bugünkü felsefe kafeleri 1990'larda Paris'te yaygınlaştı."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Argüman",
+   "Öncüller ve onlardan çıkarılan sonuç."
+  ],
+  [
+   "Karşı örnek",
+   "Genel bir iddiayı sarsan tek durum."
+  ]
+ ],
+ "etiquette": [
+  "Sözü kısa tut, herkese yer bırak."
+ ],
+ "suggestions": [
+  [
+   "Thomas Nagel: Ne Anlama Geliyor?",
+   "Çok kısa ve jargonsuz felsefeye giriş."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Felsefe",
+   "url": "https://tr.wikipedia.org/wiki/Felsefe"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

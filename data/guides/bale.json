@@ -1,0 +1,78 @@
+{
+ "title": "Bale",
+ "scope": "tur",
+ "match": {
+  "categories": [
+   "sahne.bale"
+  ]
+ },
+ "quick": [
+  "Bale sözsüz anlatan bir dans tiyatrosudur: hikâye hareket, müzik ve mim ile kurulur.",
+  "Konuyu önceden bilmek, sahnede kimin kime ne dediğini izlemeyi çok kolaylaştırır."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Pas de deux, iki dansçının düetidir ve çoğu eserin duygusal doruğudur.",
+    "Corps de ballet (topluluk) aynı anda hareket eder; simetri ve uyum ayrı bir seyirliktir.",
+    "Mim hareketleri konuşmanın yerini tutar."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Kısa tarih",
+   "p": [
+    "Bale Rönesans İtalya saraylarında doğdu, Fransa'da kurumlaştı; bu yüzden terimleri Fransızcadır.",
+    "19. yüzyılda Rusya'da Petipa ve Çaykovski işbirliğiyle bugün en çok sahnelenen klasikler ortaya çıktı."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Koreografi",
+   "Dansın tasarımı."
+  ],
+  [
+   "Pas de deux",
+   "İkili dans."
+  ],
+  [
+   "Fouetté",
+   "Tek ayak üzerinde, diğer bacağın savrulmasıyla yapılan dönüş."
+  ],
+  [
+   "Pointe",
+   "Parmak ucunda dans."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al, ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır.",
+  "Zor bir solodan ya da pas de deux'den sonra alkış olağandır."
+ ],
+ "suggestions": [
+  [
+   "Black Swan (2010, film)",
+   "Psikolojik gerilim; bale dünyasını abartılı ama çarpıcı gösterir (yetişkin içerik)."
+  ],
+  [
+   "The Red Shoes (1948, film)",
+   "Sanata adanmışlık üzerine klasik."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Bale",
+   "url": "https://tr.wikipedia.org/wiki/Bale"
+  },
+  {
+   "title": "Devlet Opera ve Balesi",
+   "url": "https://www.operabale.gov.tr/"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

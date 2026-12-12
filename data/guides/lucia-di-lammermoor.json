@@ -1,0 +1,65 @@
+{
+ "title": "Lucia di Lammermoor",
+ "scope": "eser",
+ "match": {
+  "title_regex": "lucia di lammermoor"
+ },
+ "quick": [
+  "Donizetti'nin 1835 tarihli operası: İskoçya'da düşman iki ailenin gölgesinde yasak bir aşk.",
+  "Operanın ünü Lucia'nın “delirme sahnesi” ile ünlü altılıdan gelir."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Delirme sahnesinde sesin flüt (bazı yorumlarda cam armonika) ile yarışır gibi konuşması.",
+    "İkinci perdedeki altılı: altı kişi aynı anda altı ayrı duyguyu söyler."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Geçmişi",
+   "p": [
+    "Libretto Salvadore Cammarano'nun; Walter Scott'ın The Bride of Lammermoor romanına dayanır. İlk temsil Napoli San Carlo Tiyatrosu'nda yapıldı."
+   ]
+  },
+  {
+   "h": "Bel canto",
+   "p": [
+    "Sesin güzelliğini, uzun ezgileri ve süslemeyi öne çıkaran İtalyan şarkı üslubu."
+   ]
+  }
+ ],
+ "spoilers": [
+  "Lucia zorla evlendirildiği gece kocasını öldürür ve aklını yitirir; kendisi de ölür, sevdiği Edgardo bunu duyunca canına kıyar."
+ ],
+ "terms": [
+  [
+   "Bel canto",
+   "“Güzel şarkı” üslubu."
+  ],
+  [
+   "Kadans",
+   "Solistin tek başına yaptığı gösterişli süsleme bölümü."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al, ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır."
+ ],
+ "suggestions": [
+  [
+   "Walter Scott: Lammermoor'un Gelini",
+   "Operanın kaynağı olan roman."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Lucia di Lammermoor (İngilizce)",
+   "url": "https://en.wikipedia.org/wiki/Lucia_di_Lammermoor"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

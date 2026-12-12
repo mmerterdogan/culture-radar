@@ -1,0 +1,58 @@
+{
+ "title": "Oda müziği ve resital",
+ "scope": "tur",
+ "match": {
+  "title_regex": "quartet|kuartet|oda muzigi|resital|recital|trio"
+ },
+ "quick": [
+  "Oda müziği küçük toplulukla (ikili, üçlü, dörtlü...) ve şefsiz çalınır; resital tek solistin, çoğu zaman piyano eşliğinde verdiği konserdir.",
+  "Müzisyenlerin birbirine bakışını ve nefesini izle: konuşma gibi ilerler."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Ezgi bir çalgıdan ötekine geçer; kimin öne çıktığını takip et.",
+    "Küçük salonda ön sıralar ayrıntıyı duymak için idealdir."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Yaylı dörtlüsü",
+   "p": [
+    "İki keman, viyola ve viyolonselden oluşur; Haydn türü biçimlendirdi, Beethoven'ın geç dörtlüleri türün zirvesi sayılır."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Bölüm",
+   "Eserin kendi başına başlayıp biten parçaları."
+  ],
+  [
+   "Doğaçlama",
+   "O anda üretilen müzik; caz etkili dörtlülerde sık görülür."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al, ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır.",
+  "Bölüm aralarında alkışlama; emin değilsen müzisyenlerin yaylarını indirmesini bekle."
+ ],
+ "suggestions": [
+  [
+   "A Late Quartet (2012, film)",
+   "Bir yaylı dörtlüsünün iç dünyası."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Oda müziği",
+   "url": "https://tr.wikipedia.org/wiki/Oda_m%C3%BCzi%C4%9Fi"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

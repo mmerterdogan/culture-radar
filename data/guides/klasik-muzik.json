@@ -1,0 +1,69 @@
+{
+ "title": "Klasik müzik konseri",
+ "scope": "tur",
+ "match": {
+  "categories": [
+   "muzik.klasik"
+  ]
+ },
+ "quick": [
+  "Klasik müzik konserinde genellikle bir açılış parçası, bir konçerto (solist + orkestra), ara ve bir senfoni dinlenir.",
+  "Tek kural: bölümler arasında alkışlama. Şef ellerini indirip salona dönene kadar bekle."
+ ],
+ "medium": [
+  {
+   "h": "Nasıl dinlenir",
+   "p": [
+    "Her bölümde bir ana ezgiyi aklında tut ve geri dönüşlerini, değişimlerini takip et.",
+    "Programı önceden aç; eserlerin bir kaydını bir kez dinlemek konseri bambaşka yapar."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Dönemler",
+   "p": [
+    "Barok (Bach, Vivaldi), Klasik (Haydn, Mozart), Romantik (Brahms, Çaykovski, Mahler) ve 20. yüzyıl (Stravinsky, Bartók) kabaca birbirini izler.",
+    "Beethoven klasikten romantiğe geçişin köprüsü sayılır."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Senfoni",
+   "Orkestra için çok bölümlü büyük eser."
+  ],
+  [
+   "Konçerto",
+   "Bir solist ile orkestranın diyaloğu."
+  ],
+  [
+   "Opus (Op.)",
+   "Bestecinin eser numarası."
+  ],
+  [
+   "Bis",
+   "Alkış üzerine programa ek çalınan parça."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al, ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır.",
+  "Bölümler arasında alkışlama; öksürük ve paket seslerini bölüm aralarına sakla."
+ ],
+ "suggestions": [
+  [
+   "Aaron Copland: Müzikte Neyi Dinlemeli",
+   "Dinlemeyi öğreten kısa ve klasik bir kitap."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Klasik müzik",
+   "url": "https://tr.wikipedia.org/wiki/Klasik_m%C3%BCzik"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

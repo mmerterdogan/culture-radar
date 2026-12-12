@@ -1,0 +1,327 @@
+{
+ "Event:315933223": {
+  "__typename": "Event",
+  "id": "315933223",
+  "dateTime": "2026-12-12T19:30:00+03:00",
+  "isAttending": false,
+  "group": {
+   "__typename": "Group",
+   "urlname": "istanbul-big-social-and-activities",
+   "__ref": "Group:38008569"
+  },
+  "title": "International Social Night 🌙 in Istanbul",
+  "description": "Welcome People in their 20s and 30s from all over.\n\n[Click this to join whatsapp groupchat](https://chat.whatsapp.com/DxC1q7YnZM246UBZHHdRP5)\n\nWe meet every Saturday at 7:30 PM to 2am. It’s a space for conversation, not just connection.\n\nentrance fee : free ( but from 8:30pm, there is entrance fee 200lira\n\nIf you want real talk, real friends, and real fun, come through. This is not dating event and just for friendly vibe and socialize\n\nWe also have Song Quiz Game with Kahoot at 9:30 pm and Cuban DJ performance starts at 10 pm\n\nThe venue has non-smoking and smoking area\n\nLet’s create a new story, together.\n\nGirişte, doğrulanmış bir üye tarafından davet edilmemiş veya bir kadın eşliğinde olmayan katılımcıların girişine izin verilmeyebilir.\n\nBu durum, etkinlikteki kadın oranına bağlı olarak değişebilir ve kadın katılımcıların güvenliği ve rahatlığı için uygulanmaktadır.",
+  "eventType": "PHYSICAL",
+  "eventUrl": "https://www.meetup.com/istanbul-big-social-and-activities/events/315933223/",
+  "isSaved": false,
+  "maxTickets": 0,
+  "rsvpState": "JOIN_OPEN",
+  "featuredEventPhoto": {
+   "__ref": "PhotoInfo:527572476"
+  },
+  "displayPhoto": {
+   "__ref": "PhotoInfo:527572476"
+  },
+  "feeSettings": null,
+  "socialProofInsights": null,
+  "rsvps": {
+   "__typename": "RsvpConnection",
+   "totalCount": 74,
+   "edges": [
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": true,
+      "member": {
+       "__ref": "Member:471398443"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:391619622"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:449302531"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:483263906"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:367388799"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:484741549"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:423762576"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:485727509"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:415441574"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:373617116"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:484063177"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:482669283"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:425893661"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:485735691"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:482290646"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:485743501"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:485741015"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:473671307"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:485521644"
+      }
+     }
+    },
+    {
+     "__typename": "RsvpEdge",
+     "node": {
+      "__typename": "Rsvp",
+      "isHost": false,
+      "member": {
+       "__ref": "Member:485766800"
+      }
+     }
+    }
+   ]
+  },
+  "series": {
+   "__typename": "Series",
+   "description": "Every week on Saturday",
+   "weeklyRecurrence": {
+    "__typename": "WeeklyRecurrenceInfo",
+    "weeklyDaysOfWeek": [
+     "SATURDAY"
+    ],
+    "weeklyInterval": 1
+   },
+   "monthlyRecurrence": null,
+   "events({\"numberOfEvents\":5,\"startDate\":\"2026-12-11\"})": {
+    "__typename": "SeriesEventConnection",
+    "edges": [
+     {
+      "__typename": "EventEdge",
+      "node": {
+       "__ref": "Event:315933223"
+      }
+     },
+     {
+      "__typename": "EventEdge",
+      "node": {
+       "__ref": "Event:316941889"
+      }
+     },
+     {
+      "__typename": "EventEdge",
+      "node": {
+       "__ref": "Event:316941890"
+      }
+     },
+     {
+      "__typename": "EventEdge",
+      "node": {
+       "__ref": "Event:316941891"
+      }
+     },
+     {
+      "__typename": "EventEdge",
+      "node": {
+       "__ref": "Event:316941892"
+      }
+     }
+    ]
+   }
+  },
+  "venue": {
+   "__typename": "Venue",
+   "name": "Art Stage Collective",
+   "address": "Kazancı Yokuşu, 52/A",
+   "city": "İstanbul",
+   "state": "",
+   "country": "TR"
+  }
+ },
+ "Group:38008569": {
+  "__typename": "Group",
+  "id": "38008569",
+  "name": "Istanbul Big Social and Activities",
+  "urlname": "istanbul-big-social-and-activities",
+  "timezone": "Europe/Istanbul",
+  "keyGroupPhoto": {
+   "__ref": "PhotoInfo:527572548"
+  },
+  "stats": {
+   "__typename": "GroupStats",
+   "eventRatings": {
+    "__typename": "GroupStatsEventRatings",
+    "average": 4.67,
+    "totalRatings": 312
+   }
+  }
+ },
+ "Event:316941889": {
+  "__typename": "Event",
+  "id": "316941889",
+  "dateTime": "2026-12-19T19:30:00+03:00",
+  "isAttending": false,
+  "group": {
+   "__typename": "Group",
+   "urlname": "istanbul-big-social-and-activities"
+  }
+ },
+ "Event:316941890": {
+  "__typename": "Event",
+  "id": "316941890",
+  "dateTime": "2026-12-26T19:30:00+03:00",
+  "isAttending": false,
+  "group": {
+   "__typename": "Group",
+   "urlname": "istanbul-big-social-and-activities"
+  }
+ }
+}

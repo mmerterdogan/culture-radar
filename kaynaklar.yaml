@@ -1,0 +1,59 @@
+# Kaynak envanteri. `modul: true` olanlar otomatik taranır (radar/sources), diğerleri elle / routine ile izlenir.
+# katman: 1 = düzenleyen kurumun kendi sitesi, 2 = topluluk/bilet platformu (organizatör yayınlıyor), 3 = açık ilan platformu
+# Son başarılı tarama ve son hata data/source_health.json'da tutulur (tarama yazar).
+# ci: GitHub Actions'tan erişim durumu (ilk CI koşusunda doğrulanır)
+kaynaklar:
+  # ---- otomatik taranan
+  akm:              {ad: "Atatürk Kültür Merkezi", url: "https://akmistanbul.gov.tr/tr/etkinlikler", modul: true, katman: 1, oncelik: true, erisim: "JSON API (sitenin kendi uç noktası)", kategoriler: [sahne, muzik, gorsel], siklik: "günde 3"}
+  operabale:        {ad: "İstanbul Devlet Opera ve Balesi", url: "https://www.operabale.gov.tr/", modul: true, katman: 1, oncelik: true, erisim: "JSON API", kategoriler: [sahne], siklik: "günde 3"}
+  sehirtiyatrolari: {ad: "İBB Şehir Tiyatroları", url: "https://sehirtiyatrolari.ibb.istanbul/takvim", modul: true, katman: 1, oncelik: true, erisim: "HTML aylık takvim", kategoriler: [sahne], siklik: "günde 3"}
+  iksv:             {ad: "İKSV", url: "https://www.iksv.org/tr", modul: true, katman: 1, oncelik: true, erisim: "JSON (etkinlik takvimi uç noktası)", kategoriler: [muzik, sinema, sahne, gorsel, dusunce], siklik: "günde 3"}
+  zorlu:            {ad: "Zorlu PSM", url: "https://www.zorlupsm.com/etkinlikler", modul: true, katman: 1, erisim: "HTML, gün gün (45 gün)", kategoriler: [sahne, muzik, atolye], siklik: "günde 1"}
+  salt:             {ad: "Salt", url: "https://saltonline.org/tr/program", modul: true, katman: 1, oncelik: true, erisim: "HTML", kategoriler: [gorsel, dusunce, sinema], siklik: "günde 3"}
+  pera:             {ad: "Pera Müzesi", url: "https://www.peramuzesi.org.tr/", modul: true, katman: 1, erisim: "HTML (ana sayfa kartları; sınırlı)", kategoriler: [gorsel, sinema, muzik], siklik: "günde 1", kisit: "robots: arama/referans serbest, AI eğitim botları yasak"}
+  istanbulmodern:   {ad: "İstanbul Modern", url: "https://www.istanbulmodern.org/etkinlikler/guncel", modul: true, katman: 1, erisim: "Takvim uç noktası, gün gün (35 gün)", kategoriler: [gorsel, sinema, atolye], siklik: "günde 1"}
+  arter:            {ad: "Arter", url: "https://www.arter.org.tr/", modul: true, katman: 1, erisim: "JSON (sayfanın kendi uç noktası)", kategoriler: [gorsel, muzik, sahne, sinema], siklik: "günde 1"}
+  akbank:           {ad: "Akbank Sanat", url: "https://www.akbanksanat.com/etkinlik-takvimi", modul: true, katman: 1, erisim: "Takvim uç noktası (2 ay)", kategoriler: [muzik, dusunce, atolye, sinema], siklik: "günde 1"}
+  borusan:          {ad: "Borusan Sanat / BİFO", url: "https://www.borusansanat.com/tr/etkinlikler_95gY/", modul: true, katman: 1, erisim: "HTML", kategoriler: [muzik], siklik: "günde 1"}
+  issanat:          {ad: "İş Sanat", url: "https://issanat.com.tr/", modul: true, katman: 1, erisim: "HTML", kategoriler: [muzik, sahne], siklik: "günde 1"}
+  ssm:              {ad: "Sakıp Sabancı Müzesi", url: "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler", modul: true, katman: 1, erisim: "Sayfa içi JSON", kategoriler: [gorsel], siklik: "günde 1"}
+  ifturquie:        {ad: "Institut français İstanbul", url: "https://www.ifturquie.org/etkinlik-takvimi/", modul: true, katman: 1, erisim: "HTML", kategoriler: [sinema, muzik, dusunce], siklik: "günde 1"}
+  gazhane:          {ad: "Müze Gazhane", url: "https://muzegazhane.istanbul/etkinlikler/", modul: true, katman: 1, erisim: "WordPress REST", kategoriler: [dusunce, atolye, gorsel], siklik: "günde 1"}
+  kulturistanbul:   {ad: "Kültür.İstanbul (İBB)", url: "https://kultur.istanbul/etkinlikler/", modul: true, katman: 1, erisim: "WordPress REST + etkinlik sayfası", kategoriler: [muzik, atolye, gorsel], siklik: "günde 1"}
+  msgsu:            {ad: "Mimar Sinan GSÜ", url: "https://msgsu.edu.tr/etkinlikler/", modul: true, katman: 1, erisim: "HTML", kategoriler: [dusunce, gorsel], siklik: "günde 1"}
+  ytu:              {ad: "Yıldız Teknik Üniversitesi", url: "https://www.yildiz.edu.tr/medya/ytu-etkinlik-takvimi", modul: true, katman: 1, erisim: "HTML", kategoriler: [bilim, dusunce], siklik: "günde 1"}
+  meetup:           {ad: "Meetup", url: "https://www.meetup.com/find/?location=tr--Istanbul", modul: true, katman: 2, oncelik: true, erisim: "Sayfa içi yapılandırılmış veri, 15 anahtar kelime", kategoriler: [sosyal, dusunce, atolye, doga, bilim], siklik: "günde 3"}
+  bugece:           {ad: "BUGECE", url: "https://bugece.co/", modul: true, katman: 2, erisim: "Resmî herkese açık ürün akışı (/api/feeds)", kategoriler: [muzik], siklik: "günde 1"}
+  eventbrite:       {ad: "Eventbrite", url: "https://www.eventbrite.com/d/turkey--istanbul/events/", modul: true, katman: 3, erisim: "JSON-LD (tarih var, saat yok)", kategoriler: [dusunce, atolye, bilim, sosyal], siklik: "günde 1", kisit: "turistik tur ilanları elenir"}
+
+  # ---- otomatik taranmayanlar (neden ve ne yapılacağı)
+  biletix:      {ad: "Biletix", url: "https://www.biletix.com/", modul: false, durum: "Liste verisi istemci tarafında; API yolu robots ile kısmen yasak. Bilet bağlantısı olarak kullanılıyor."}
+  biletinial:   {ad: "Biletinial", url: "https://biletinial.com/", modul: false, durum: "Cloudflare koruması; aşılmıyor. Kurum sitelerinden gelen bilet bağlantıları buraya gidiyor."}
+  passo:        {ad: "Passo", url: "https://www.passo.com.tr/", modul: false, durum: "Cloudflare koruması; aşılmıyor. İKSV bilet bağlantıları buraya gidiyor."}
+  bubilet:      {ad: "Bubilet", url: "https://www.bubilet.com.tr/", modul: false, durum: "HTTP 403; aşılmıyor."}
+  mobilet:      {ad: "Mobilet", url: "https://mobilet.com/tr/", modul: false, durum: "Ağırlıkla popüler konser; bugece ve kurum kaynaklarıyla örtüşüyor. Sonraki sürüm adayı."}
+  crr:          {ad: "CRR Konser Salonu", url: "https://crrkonsersalonu.ibb.istanbul/", modul: false, durum: "2026-12-12'de bakım sayfası (502). Haftalık kontrol edilmeli."}
+  goethe:       {ad: "Goethe-Institut İstanbul", url: "https://www.goethe.de/ins/tr/tr/ver.cfm", modul: false, durum: "HTTP 403; elle / routine."}
+  british:      {ad: "British Council", url: "https://www.britishcouncil.org.tr/", modul: false, durum: "Bağlantı kurulamadı; elle."}
+  cervantes:    {ad: "Instituto Cervantes", url: "https://estambul.cervantes.es/", modul: false, durum: "Etkinlikler yapılandırılmamış sayfa; routine."}
+  italya:       {ad: "İtalyan Kültür Merkezi", url: "https://iicistanbul.esteri.it/tr/gli_eventi/calendario/", modul: false, durum: "WordPress, etkinlik API'si yok; sonraki sürüm adayı."}
+  japon:        {ad: "Japonya Başkonsolosluğu kültür", url: "https://www.tr.emb-japan.go.jp/", modul: false, durum: "HTTP 403."}
+  yapikredi:    {ad: "Yapı Kredi Kültür Sanat", url: "https://www.yapikredikultursanat.com/", modul: false, durum: "Zaman aşımı; yeniden denenecek."}
+  anamed:       {ad: "Koç ANAMED", url: "https://anamed.ku.edu.tr/etkinlikler/", modul: false, durum: "CloudFront 403."}
+  iae:          {ad: "İstanbul Araştırmaları Enstitüsü", url: "https://www.iae.org.tr/", modul: false, durum: "Liste yapısı zayıf; routine."}
+  rmk:          {ad: "Rahmi M. Koç Müzesi", url: "https://www.rmk-museum.org.tr/istanbul", modul: false, durum: "Etkinlik sayfası bulunamadı."}
+  atlas:        {ad: "Atlas 1948 Sineması", url: "https://atlassinemasi.kultur.gov.tr/", modul: false, durum: "Bağlantı kurulamadı."}
+  kadikoy:      {ad: "Kadıköy Belediyesi kültür (Sinematek)", url: "https://kultursanat.kadikoy.bel.tr/tr", modul: false, durum: "Haber biçiminde duyuru; routine."}
+  besiktas:     {ad: "Beşiktaş Belediyesi", url: "https://besiktas.bel.tr/", modul: false, durum: "RSS genel haber; kültür programı ayrı değil."}
+  boun:         {ad: "Boğaziçi Üniversitesi takvimi", url: "https://takvim.bogazici.edu.tr/tr/", modul: false, durum: "Takvim istemci tarafında; sonraki sürüm adayı."}
+  itu:          {ad: "İTÜ etkinlik takvimi", url: "https://www.itu.edu.tr/tr/etkinlik-takvimi", modul: false, durum: "Sunucu HTML'inde etkinlik yok."}
+  iu:           {ad: "İstanbul Üniversitesi", url: "https://www.istanbul.edu.tr/tr/etkinlikler", modul: false, durum: "İstemci tarafında yükleniyor."}
+  iuc:          {ad: "İÜ-Cerrahpaşa", url: "https://www.iuc.edu.tr/tr/etkinlikler", modul: false, durum: "Güvenlik doğrulaması ekranı; aşılmıyor."}
+  koc:          {ad: "Koç Üniversitesi", url: "https://events.ku.edu.tr/", modul: false, durum: "Giriş istiyor."}
+  sabanci:      {ad: "Sabancı Üniversitesi", url: "https://www.sabanciuniv.edu/tr/kampus/spor-kultur-ve-sanat/kultur-sanat-etkinlikleri", modul: false, durum: "Etkinlik listesi sayfası bulunamadı."}
+  gsu:          {ad: "Galatasaray Üniversitesi", url: "https://gsu.edu.tr/tr/duyurular/kategori/etkinlik", modul: false, durum: "Duyuru biçimi, tarih alanı yok."}
+  bilgi:        {ad: "Bilgi Üniversitesi", url: "https://www.bilgi.edu.tr/", modul: false, durum: "Etkinlik sayfası bulunamadı."}
+  timeout:      {ad: "Time Out İstanbul", url: "https://www.timeout.com/istanbul/tr/etkinlikler", modul: false, durum: "Editoryal seçki (telifli metin); ilham için, veri alınmıyor."}
+  istanbulsenin: {ad: "İstanbul Senin", url: "https://istanbulsenin.istanbul/", modul: false, durum: "Mobil uygulama; herkese açık veri yok."}
+  instagram:    {ad: "Instagram / Facebook / LinkedIn etkinlikleri", url: "https://www.instagram.com/", modul: false, durum: "Hesapsız ve kullanım koşullarına uygun toplu okuma yok; kapsam dışı."}
+  reddit:       {ad: "Reddit r/istanbul ve Discord/Telegram grupları", url: "https://www.reddit.com/r/istanbul/", modul: false, durum: "Topluluk keşfi routine'i web aramasıyla bakar."}

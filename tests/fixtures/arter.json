@@ -1,0 +1,50 @@
+[
+ {
+  "__type": "ARTER_PUBLIC.EventType+EventList",
+  "EventID": 22525,
+  "EventHeaderTR": "Jawshing Arthur Liou: Kora",
+  "EventHeaderURL": "jawshing-arthur-liou-kora",
+  "EventListImageFile": "/Upload/Events/Kora_AVS_172862.jpg",
+  "EventSubHeaderTR": "<p>Küratör: Sena Danışman</p>",
+  "EventDates": "17 Aralık 2026'dan itibaren",
+  "EventCategoryID": 1,
+  "CategoryNameTR": "Sergi",
+  "EventSubCategoryID": 18,
+  "SubCategoryNameTR": "Kişisel Sergi",
+  "ListClassName": "yellow",
+  "EventIsInCollection": "",
+  "CategoryNameTR2": "sergi"
+ },
+ {
+  "__type": "ARTER_PUBLIC.EventType+EventList",
+  "EventID": 16524,
+  "EventHeaderTR": "Tayfun Erdoğmuş: Atlas 1/137,035999",
+  "EventHeaderURL": "tayfun-erdogmus-atlas-1-137-035999",
+  "EventListImageFile": "/Upload/Events/TayfunErdogmus2.jpg",
+  "EventSubHeaderTR": "<p>Küratör: Eda Berkmen</p>",
+  "EventDates": "3 Ocak 2027'ye kadar",
+  "EventCategoryID": 1,
+  "CategoryNameTR": "Sergi",
+  "EventSubCategoryID": 18,
+  "SubCategoryNameTR": "Kişisel Sergi",
+  "ListClassName": "green",
+  "EventIsInCollection": "",
+  "CategoryNameTR2": "sergi"
+ },
+ {
+  "__type": "ARTER_PUBLIC.EventType+EventList",
+  "EventID": 16525,
+  "EventHeaderTR": "Gökyüzü Şekerdendi",
+  "EventHeaderURL": "gokyuzu-sekerdendi",
+  "EventListImageFile": "/Upload/Events/GokyuzuSekerdendi.jpg",
+  "EventSubHeaderTR": "<p>Küratör: Selen Ansen</p>",
+  "EventDates": "28 Mart 2027'ye kadar",
+  "EventCategoryID": 1,
+  "CategoryNameTR": "Sergi",
+  "EventSubCategoryID": 17,
+  "SubCategoryNameTR": "Grup Sergisi",
+  "ListClassName": "purple",
+  "EventIsInCollection": "",
+  "CategoryNameTR2": "sergi"
+ }
+]

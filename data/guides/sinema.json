@@ -1,0 +1,59 @@
+{
+ "title": "Film gösterimi ve belgesel",
+ "scope": "tur",
+ "match": {
+  "categories": [
+   "sinema.film",
+   "sinema.belgesel",
+   "sinema.festival"
+  ]
+ },
+ "quick": [
+  "Salonda film izlemenin farkı dikkattir: ara vermeden, büyük perdede.",
+  "Yönetmeni ve yapım yılını bilerek gir; gösterim sonrası söyleşi varsa bir soru hazırla."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Kurgu neyi atlıyor, kamera kimin yanında duruyor, ses ne zaman susuyor?",
+    "Belgeselde de bir bakış vardır: kimin konuştuğuna ve kimin konuşmadığına dikkat et."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Belgesel biçimleri",
+   "p": [
+    "Anlatıcılı, gözlemci, katılımcı ve deneysel belgesel başlıca yaklaşımlardır."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Gala / prömiyer",
+   "Filmin ilk gösterimi."
+  ],
+  [
+   "Retrospektif",
+   "Bir yönetmenin filmlerinin toplu gösterimi."
+  ]
+ ],
+ "etiquette": [
+  "Jenerik bitmeden kalkmak festival salonlarında hoş karşılanmaz."
+ ],
+ "suggestions": [
+  [
+   "David Bordwell & Kristin Thompson: Film Sanatı",
+   "Sinema dilini öğrenmek için temel kitap."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Belgesel",
+   "url": "https://tr.wikipedia.org/wiki/Belgesel"
+  }
+ ],
+ "generated_at": "2026-12-12"
+}

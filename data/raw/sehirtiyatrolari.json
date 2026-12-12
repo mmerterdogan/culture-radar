@@ -1,0 +1,1435 @@
+{
+ "fetched_at": "2026-12-12T08:54+03:00",
+ "items": [
+  {
+   "source": "sehirtiyatrolari",
+   "key": "gozlerimi-kaparim-vazifemi-yaparim",
+   "title": "Gözlerimi Kaparım Vazifemi Yaparım",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/gozlerimi-kaparim-vazifemi-yaparim",
+   "sessions": [
+    {
+     "start": "2026-12-02T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-02T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-03T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-04T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-05T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-05T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "gidionun-dugumu",
+   "title": "Gidion'un Düğümü",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/gidionun-dugumu",
+   "sessions": [
+    {
+     "start": "2026-12-02T15:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-02T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-03T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-04T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-05T15:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-05T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Müze Gazhane Meydan Sahne",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "yenilmez",
+   "title": "Yenilmez",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yenilmez",
+   "sessions": [
+    {
+     "start": "2026-12-02T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-02T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-03T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-04T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-05T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-05T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "maviydi-bisikletim",
+   "title": "Maviydi Bisikletim",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/maviydi-bisikletim",
+   "sessions": [
+    {
+     "start": "2026-12-02T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-02T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-03T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-04T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-05T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-05T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-16T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2026-12-17T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2026-12-18T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2026-12-19T15:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2026-12-19T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    }
+   ],
+   "venue": "Üsküdar Musahipzade Celal Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "bir-ziyaret",
+   "title": "Bir Ziyaret",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/bir-ziyaret",
+   "sessions": [
+    {
+     "start": "2026-12-02T20:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-03T20:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-04T20:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-05T15:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-05T20:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-23T20:00+03:00",
+     "venue": "Ümraniye Sahnesi"
+    },
+    {
+     "start": "2026-12-24T20:00+03:00",
+     "venue": "Ümraniye Sahnesi"
+    },
+    {
+     "start": "2026-12-25T20:00+03:00",
+     "venue": "Ümraniye Sahnesi"
+    },
+    {
+     "start": "2026-12-26T15:00+03:00",
+     "venue": "Ümraniye Sahnesi"
+    },
+    {
+     "start": "2026-12-26T20:00+03:00",
+     "venue": "Ümraniye Sahnesi"
+    },
+    {
+     "start": "2026-12-30T20:00+03:00",
+     "venue": "Ümraniye Sahnesi"
+    },
+    {
+     "start": "2027-01-02T15:00+03:00",
+     "venue": "Ümraniye Sahnesi"
+    },
+    {
+     "start": "2027-01-02T20:00+03:00",
+     "venue": "Ümraniye Sahnesi"
+    }
+   ],
+   "venue": "Ümraniye Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "oksuzler",
+   "title": "Öksüzler",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/oksuzler",
+   "sessions": [
+    {
+     "start": "2026-12-02T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2026-12-03T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2026-12-04T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2026-12-05T15:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2026-12-05T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    }
+   ],
+   "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "yoldan-cikan-oyun",
+   "title": "Yoldan Çıkan Oyun",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yoldan-cikan-oyun",
+   "sessions": [
+    {
+     "start": "2026-12-02T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-03T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-04T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-05T15:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-05T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Kağıthane Sadabad Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "ketcapli-spagetti",
+   "title": "Ketçaplı Spagetti",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/ketcapli-spagetti",
+   "sessions": [
+    {
+     "start": "2026-12-06T13:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-06T16:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-13T13:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-13T16:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-20T13:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-20T16:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-27T13:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-27T16:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-03T13:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-03T16:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+   "category_hint": "Çocuk Tiyatrosu",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "copsuz-dunya",
+   "title": "Çöpsüz Dünya",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/copsuz-dunya",
+   "sessions": [
+    {
+     "start": "2026-12-06T13:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-06T16:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-13T13:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-13T16:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+   "category_hint": "Çocuk Tiyatrosu",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "sesler-ulkesi",
+   "title": "Sesler Ülkesi",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sesler-ulkesi",
+   "sessions": [
+    {
+     "start": "2026-12-06T13:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-06T16:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-13T13:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-13T16:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-20T13:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-20T16:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-27T13:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-27T16:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-03T13:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-03T16:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Üsküdar Musahipzade Celal Sahnesi",
+   "category_hint": "Çocuk Tiyatrosu",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "findikkiran",
+   "title": "Fındıkkıran",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/findikkiran",
+   "sessions": [
+    {
+     "start": "2026-12-06T13:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-06T16:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-13T13:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-13T16:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Ümraniye Sahnesi",
+   "category_hint": "Çocuk Tiyatrosu",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "itfaiyecinin-sirri",
+   "title": "İtfaiyecinin Sırrı",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/itfaiyecinin-sirri",
+   "sessions": [
+    {
+     "start": "2026-12-06T13:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-06T16:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-13T13:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-13T16:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Kağıthane Sadabad Sahnesi",
+   "category_hint": "Çocuk Tiyatrosu",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "istanbul-siirle-bulusuyor-birdenbire-orhan-veli",
+   "title": "İstanbul Şiirle Buluşuyor: ''Birdenbire'' Orhan Veli",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istanbul-siirle-bulusuyor-birdenbire-orhan-veli",
+   "sessions": [
+    {
+     "start": "2026-12-06T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-27T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne"
+    }
+   ],
+   "venue": "Müze Gazhane Meydan Sahne",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "agri-dagi-efsanesi",
+   "title": "Ağrı Dağı Efsanesi",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/agri-dagi-efsanesi",
+   "sessions": [
+    {
+     "start": "2026-12-09T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-09T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-10T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-11T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "ikinci-perdenin-basi",
+   "title": "İKİNCİ PERDENİN BAŞI",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/ikinci-perdenin-basi",
+   "sessions": [
+    {
+     "start": "2026-12-09T15:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-09T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-10T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-11T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T15:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Müze Gazhane Meydan Sahne",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "oscar",
+   "title": "Oscar",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/oscar",
+   "sessions": [
+    {
+     "start": "2026-12-09T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-09T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-10T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-11T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "kosebasi",
+   "title": "Köşebaşı",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/kosebasi",
+   "sessions": [
+    {
+     "start": "2026-12-09T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-10T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-11T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Üsküdar Musahipzade Celal Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "tartuffe",
+   "title": "Tartuffe",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/tartuffe",
+   "sessions": [
+    {
+     "start": "2026-12-09T20:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-10T20:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-11T20:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T15:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T20:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Ümraniye Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "sevgili-yelena-sergeyevna",
+   "title": "Sevgili Yelena Sergeyevna",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sevgili-yelena-sergeyevna",
+   "sessions": [
+    {
+     "start": "2026-12-09T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-10T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-11T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2026-12-12T15:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "cadi-kazani",
+   "title": "Cadı Kazanı",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/cadi-kazani",
+   "sessions": [
+    {
+     "start": "2026-12-09T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2026-12-10T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2026-12-11T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T15:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Kağıthane Sadabad Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "savas-ve-baris",
+   "title": "Savaş ve Barış",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/savas-ve-baris",
+   "sessions": [
+    {
+     "start": "2026-12-16T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+    },
+    {
+     "start": "2026-12-16T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+    },
+    {
+     "start": "2026-12-17T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+    },
+    {
+     "start": "2026-12-18T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+    },
+    {
+     "start": "2026-12-19T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+    },
+    {
+     "start": "2026-12-19T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+    }
+   ],
+   "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "sivrisinekler-",
+   "title": "Sivrisinekler",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sivrisinekler-",
+   "sessions": [
+    {
+     "start": "2026-12-16T15:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-16T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-17T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-18T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-19T15:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-19T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Müze Gazhane Meydan Sahne",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "oylece-durur-zaman",
+   "title": "Öylece Durur Zaman",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/oylece-durur-zaman",
+   "sessions": [
+    {
+     "start": "2026-12-16T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-16T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-17T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-18T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-19T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-19T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    }
+   ],
+   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "gecmisin-golgesi",
+   "title": "Geçmişin Gölgesi",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/gecmisin-golgesi",
+   "sessions": [
+    {
+     "start": "2026-12-16T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-16T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-17T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-18T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-19T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-19T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    }
+   ],
+   "venue": "Üsküdar Musahipzade Celal Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "gok-kubbe",
+   "title": "Gök Kubbe",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/gok-kubbe",
+   "sessions": [
+    {
+     "start": "2026-12-16T20:00+03:00",
+     "venue": "Ümraniye Sahnesi"
+    },
+    {
+     "start": "2026-12-17T20:00+03:00",
+     "venue": "Ümraniye Sahnesi"
+    },
+    {
+     "start": "2026-12-18T20:00+03:00",
+     "venue": "Ümraniye Sahnesi"
+    },
+    {
+     "start": "2026-12-19T15:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-19T20:00+03:00",
+     "venue": "Ümraniye Sahnesi"
+    }
+   ],
+   "venue": "Ümraniye Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "haramiler",
+   "title": "Haramiler",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/haramiler",
+   "sessions": [
+    {
+     "start": "2026-12-16T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2026-12-17T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2026-12-18T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2026-12-19T15:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2026-12-19T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    }
+   ],
+   "venue": "Kağıthane Sadabad Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "sevdali-bulut",
+   "title": "Sevdalı Bulut",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sevdali-bulut",
+   "sessions": [
+    {
+     "start": "2026-12-20T13:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-20T16:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-27T13:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-27T16:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-03T13:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-03T16:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+   "category_hint": "Çocuk Tiyatrosu",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "masal",
+   "title": "Masal",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/masal",
+   "sessions": [
+    {
+     "start": "2026-12-20T13:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-20T16:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-27T13:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-27T16:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-03T13:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-03T16:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Üsküdar Musahipzade Celal Sahnesi",
+   "category_hint": "Çocuk Tiyatrosu",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "merhaba-cocuk-7",
+   "title": "Merhaba Çocuk (+7)",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/merhaba-cocuk-7",
+   "sessions": [
+    {
+     "start": "2026-12-20T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-27T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+    },
+    {
+     "start": "2027-01-03T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+    }
+   ],
+   "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+   "category_hint": "Çocuk Tiyatrosu",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "fosforlu-cevriye",
+   "title": "Fosforlu Cevriye",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/fosforlu-cevriye",
+   "sessions": [
+    {
+     "start": "2026-12-23T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-23T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-24T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-25T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-26T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-26T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-30T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-30T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-02T15:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-02T20:00+03:00",
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "kahvaltiya-kalsana",
+   "title": "Kahvaltıya Kalsana",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/kahvaltiya-kalsana",
+   "sessions": [
+    {
+     "start": "2026-12-23T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-23T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-24T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-25T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-26T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-26T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-30T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2026-12-30T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-02T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-02T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    }
+   ],
+   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "yasamak-mi-yoksa-olmek-mi",
+   "title": "Yaşamak mı Yoksa Ölmek mi",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yasamak-mi-yoksa-olmek-mi",
+   "sessions": [
+    {
+     "start": "2026-12-23T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-23T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-24T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-25T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-26T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-26T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-30T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-30T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2027-01-02T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2027-01-02T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    }
+   ],
+   "venue": "Üsküdar Musahipzade Celal Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "istila",
+   "title": "İstila",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/istila",
+   "sessions": [
+    {
+     "start": "2026-12-23T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-24T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-25T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-26T15:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-26T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-30T15:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-30T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-02T15:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-02T20:00+03:00",
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Müze Gazhane Meydan Sahne",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "golge",
+   "title": "Gölge",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/golge",
+   "sessions": [
+    {
+     "start": "2026-12-23T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-24T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-25T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-26T15:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-26T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-30T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-02T15:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-02T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    }
+   ],
+   "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "kopek-kalbi",
+   "title": "KÖPEK KALBİ",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/kopek-kalbi",
+   "sessions": [
+    {
+     "start": "2026-12-23T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2026-12-24T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2026-12-25T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2026-12-26T15:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2026-12-26T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2026-12-30T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2027-01-02T15:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    },
+    {
+     "start": "2027-01-02T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi"
+    }
+   ],
+   "venue": "Kağıthane Sadabad Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  }
+ ]
+}

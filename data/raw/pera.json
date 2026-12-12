@@ -1,0 +1,73 @@
+{
+ "fetched_at": "2026-12-12T08:56+03:00",
+ "items": [
+  {
+   "source": "pera",
+   "key": "7746",
+   "title": "Nomad Groove Collective",
+   "url": "https://www.peramuzesi.org.tr/etkinlik/nomad-groove-collective/7746",
+   "sessions": [
+    {
+     "start": "2026-12-12T20:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Pera Müzesi",
+   "category_hint": "Konser",
+   "description": "Pera Müzesi, Frank Bowling: Yaratım ve Yıkım, Francis Bacon ve Victor Willing Müdahalesiyle sergisi kapsamında düzenlenecek konserde Nomad Groove Collective’i ağırlıyor.",
+   "organizer": "Pera Müzesi",
+   "image": "https://www.peramuzesi.org.tr/repo/Events/Images/nomad-web.jpg"
+  },
+  {
+   "source": "pera",
+   "key": "7741",
+   "title": "Frank Bowling: Yaratım ve Yıkım Sergi Turu",
+   "url": "https://www.peramuzesi.org.tr/etkinlik/frank-bowling-yaratim-ve-yikim-sergi-turu/7741",
+   "sessions": [
+    {
+     "start": "2026-12-13T15:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Pera Müzesi",
+   "category_hint": "Küratörle Sergi Turu",
+   "description": "Pera Müzesi, Frank Bowling: Yaratım ve Yıkım, Francis Bacon ve Victor Willing Müdahalesiyle sergisi kapsamında sergi küratörü Alistair Hicks ve Frank Bowling Atölyesi yöneticisi Ben Bowling’in katılımıyla özel bir tur düzenliyor. Katılımcılar, serginin oluşum sürecini küratörden dinleyecek ve sanatçının üretimine yıllardır yakından tanıklık eden oğlunun gözünden keşfetme fırsatı bulacak.",
+   "organizer": "Pera Müzesi",
+   "image": "https://www.peramuzesi.org.tr/repo/Events/Images/bow_tur_28-09-2026_0058-2.jpg"
+  },
+  {
+   "source": "pera",
+   "key": "7742",
+   "title": "Frank Bowling: Yaratım ve Yıkım Sergi Turu",
+   "url": "https://www.peramuzesi.org.tr/etkinlik/frank-bowling-yaratim-ve-yikim-sergi-turu/7742",
+   "sessions": [
+    {
+     "start": "2026-12-15T15:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Pera Müzesi",
+   "category_hint": "Küratörle Sergi Turu",
+   "description": "Pera Müzesi, Frank Bowling: Yaratım ve Yıkım, Francis Bacon ve Victor Willing Müdahalesiyle sergisi kapsamında sergi küratörü Alistair Hicks ve Frank Bowling Atölyesi yöneticisi Ben Bowling’in katılımıyla özel bir tur düzenliyor. Katılımcılar, serginin oluşum sürecini küratörden dinleyecek ve sanatçının üretimine yıllardır yakından tanıklık eden oğlunun gözünden keşfetme fırsatı bulacak.",
+   "organizer": "Pera Müzesi",
+   "image": "https://www.peramuzesi.org.tr/repo/Events/Images/bow_zyrtcl_02-10_0045.jpg"
+  },
+  {
+   "source": "pera",
+   "key": "7688",
+   "title": "Yazar-Editör Sohbetleri Müge Gürsoy Sökmen ile Savaş Kılıç",
+   "url": "https://www.peramuzesi.org.tr/etkinlik/yazar-editor-sohbetleri-muge-gursoy-sokmen-ile-savas-kilic/7688",
+   "sessions": [
+    {
+     "start": "2026-12-17T19:00+03:00",
+     "date_only": false
+    }
+   ],
+   "venue": "Pera Müzesi",
+   "category_hint": "Konuşma",
+   "description": "Yazar-Editör Sohbetleri’nin Aralık etkinliğinde, Müge Gürsoy Sökmen ve Savaş Kılıç, Metis Çeviri+ vesilesiyle bir araya geliyor.",
+   "organizer": "Pera Müzesi",
+   "image": "https://www.peramuzesi.org.tr/repo/Events/Images/yes-26-aralik.jpg"
+  }
+ ]
+}

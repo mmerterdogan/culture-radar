@@ -1,0 +1,1198 @@
+{
+ "updated": "2026-12-12",
+ "communities": [
+  {
+   "id": "art-chat",
+   "name": "Art & Chat Istanbul",
+   "kind": "aktif",
+   "categories": [
+    "gorsel"
+   ],
+   "purpose": "Müze ve galerileri birlikte gezip eserler üzerine sohbet eden grup.",
+   "social": 0.7,
+   "long_term": "Aynı yüzlerle düzenli sergi gezisi: kalıcı arkadaşlık için iyi bir zemin.",
+   "organizers": [
+    "Art & Chat Istanbul"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/art-chat-istanbul/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "frequency": "Her ay",
+   "language": "Türkçe",
+   "open_to_new": true,
+   "beginner": true
+  },
+  {
+   "id": "edebiyat-kulubu",
+   "name": "Istanbul Edebiyat Kulübü",
+   "kind": "aktif",
+   "categories": [
+    "dusunce.edebiyat",
+    "sahne"
+   ],
+   "purpose": "2017'den beri kitap okumaları; ayrıca toplu tiyatro, opera, bale gidişleri ve şiir geceleri.",
+   "social": 0.8,
+   "long_term": "Köklü kulüp; hem okuma hem sahne etkinliği olduğu için uzun vadeli bağ kurmaya elverişli.",
+   "organizers": [
+    "Istanbul Edebiyat Kulübü"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/istanbul-edebiyat-kulubu/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "language": "Türkçe"
+  },
+  {
+   "id": "zamalek",
+   "name": "Zamalek Kitap Kulübü",
+   "kind": "aktif",
+   "categories": [
+    "dusunce.edebiyat"
+   ],
+   "purpose": "Eleştirel düşünce odaklı, edebi metinleri derinlemesine tartışan bağımsız kitap kulübü.",
+   "social": 0.8,
+   "long_term": "Küçük grup: düzenli katılanlar birbirini tanır.",
+   "organizers": [
+    "Zamalek Kitap Kulübü"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/zamalek-kitap-kulubu/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "Beyoğlu (son buluşma)",
+   "language": "Türkçe"
+  },
+  {
+   "id": "sayfa-arasi",
+   "name": "Sayfa Arası Kitap Kulübü",
+   "kind": "aktif",
+   "categories": [
+    "dusunce.edebiyat"
+   ],
+   "purpose": "Kadıköy'de buluşan kitap kulübü.",
+   "social": 0.8,
+   "long_term": "",
+   "organizers": [
+    "Sayfa Arası Kitap Kulübü"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/sayfa-aras%C4%B1-kitap-kulubu/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "Kadıköy (son buluşma)",
+   "language": "Türkçe"
+  },
+  {
+   "id": "fools-journey",
+   "name": "The Fool's Journey Kitap Kulübü",
+   "kind": "aktif",
+   "categories": [
+    "dusunce.edebiyat"
+   ],
+   "purpose": "Bilim kurgu ve fantastik edebiyat okuyan çevrimiçi kitap kulübü.",
+   "social": 0.5,
+   "long_term": "",
+   "organizers": [
+    "The Fool's Journey Kitap Kulübü"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/the-fools-journey-kitap-kulubu/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Etkinlik için kulüp üyeliği gerekir; Instagram'dan @thefoolsjourneybc hesabına yazılır",
+   "fee": "",
+   "location": "Çevrimiçi",
+   "language": "Türkçe"
+  },
+  {
+   "id": "kasket",
+   "name": "Kasket Etkinlik Kulübü",
+   "kind": "aktif",
+   "categories": [
+    "dusunce",
+    "sinema"
+   ],
+   "purpose": "Birlikte film izleyip konuşan, fikir etrafında toplanan sohbet kulübü.",
+   "social": 0.8,
+   "long_term": "",
+   "organizers": [
+    "Kasket Etkinlik Kulübü"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/kasket-etkinlik-kulubu/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "language": "Türkçe"
+  },
+  {
+   "id": "psikoloji-felsefe",
+   "name": "Istanbul Psikoloji, Felsefe ve Sinema Buluşmaları",
+   "kind": "aktif",
+   "categories": [
+    "dusunce.felsefe",
+    "dusunce.toplum",
+    "sinema"
+   ],
+   "purpose": "Psikoloji, felsefe ve sinema üzerine buluşmalar.",
+   "social": 0.8,
+   "long_term": "",
+   "organizers": [
+    "Istanbul Psikoloji, Felsefe ve Sinema Buluşmaları"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/istanbul-psikoloji-atolye-ve-soyle%C5%9Fileri/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "Kadıköy (son buluşma)",
+   "language": "Türkçe"
+  },
+  {
+   "id": "kalemler-zihinler",
+   "name": "Kalemler, Zihinler ve Psikolojik Meseleler",
+   "kind": "aktif",
+   "categories": [
+    "dusunce.toplum",
+    "dusunce.edebiyat"
+   ],
+   "purpose": "Yazarlık ve psikolojinin günlük hayata yansımaları üzerine toplantılar.",
+   "social": 0.6,
+   "long_term": "",
+   "organizers": [
+    "Kalemler, Zihinler ve Psikolojik Meseleler"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/kalemlervezihinler/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "language": "Türkçe"
+  },
+  {
+   "id": "curious-connection",
+   "name": "🎈Curious Connection Club",
+   "kind": "aktif",
+   "categories": [
+    "sosyal",
+    "dusunce"
+   ],
+   "purpose": "Merak ve yaratıcılık temalı, alışılmadık sosyal deneyimler.",
+   "social": 0.9,
+   "long_term": "",
+   "organizers": [
+    "🎈Curious Connection Club"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/meetnewpeopleistanbul/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "open_to_new": true
+  },
+  {
+   "id": "fikir-cemberi",
+   "name": "Fikir Çemberi",
+   "kind": "aktif",
+   "categories": [
+    "dusunce",
+    "bilim"
+   ],
+   "purpose": "Güncel konuların açık havada tartışıldığı fikir çemberi.",
+   "social": 0.8,
+   "long_term": "",
+   "organizers": [
+    "Fikir Çemberi"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/fikrimide%C4%9Fi%C5%9Ftir/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "Kadıköy (son buluşma)"
+  },
+  {
+   "id": "eylul-sahnesi",
+   "name": "Eylül Sahnesi (doğaçlama tiyatro)",
+   "kind": "aktif",
+   "categories": [
+    "sahne.dogaclama"
+   ],
+   "purpose": "Kadıköy'de doğaçlama tiyatro atölyeleri.",
+   "social": 0.85,
+   "long_term": "Haftalık sınıf yapısı tanışmak ve sürdürmek için uygun.",
+   "organizers": [
+    "Eylül Sahnesi - Kadıköy / İstanbul"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/i%CC%87stanbul-do%C4%9Faclama-tiyatro-eylul-sahnesi/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "Kadıköy",
+   "language": "Türkçe"
+  },
+  {
+   "id": "istanbul-atolyeleri",
+   "name": "İstanbul Atölyeleri",
+   "kind": "aktif",
+   "categories": [
+    "atolye"
+   ],
+   "purpose": "Seramik boyama gibi el işi atölyeleri.",
+   "social": 0.6,
+   "long_term": "",
+   "organizers": [
+    "İstanbul Atölyeleri"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/i%CC%87stanbul-sanat-terapisi/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "language": "Türkçe"
+  },
+  {
+   "id": "masabasi-oyun",
+   "name": "Masabaşı Oyun Kulübü",
+   "kind": "aktif",
+   "categories": [
+    "sosyal.oyun"
+   ],
+   "purpose": "Kutu oyunu buluşmaları.",
+   "social": 0.85,
+   "long_term": "",
+   "organizers": [
+    "Masabaşı Oyun Kulübü"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/masaba%C5%9F%C4%B1-oyun-kulubu/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "language": "Türkçe"
+  },
+  {
+   "id": "entalk",
+   "name": "EnTalk English Club",
+   "kind": "aktif",
+   "categories": [
+    "sosyal.dil"
+   ],
+   "purpose": "Her seviyeye açık İngilizce konuşma buluşmaları.",
+   "social": 0.9,
+   "long_term": "",
+   "organizers": [
+    "EnTalk English Club"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/entalk-com/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "open_to_new": true,
+   "beginner": true,
+   "language": "İngilizce"
+  },
+  {
+   "id": "conversation-exchange",
+   "name": "🌎 Istanbul Conversation Exchange | Daily",
+   "kind": "aktif",
+   "categories": [
+    "sosyal.dil"
+   ],
+   "purpose": "Dil pratiği ve arkadaşlık için sık buluşan konuşma topluluğu.",
+   "social": 0.85,
+   "long_term": "",
+   "organizers": [
+    "🌎 Istanbul Conversation Exchange | Daily"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/istanbul-english/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "frequency": "Neredeyse her gün (grup adına göre)",
+   "language": "İngilizce",
+   "open_to_new": true
+  },
+  {
+   "id": "speak-connect",
+   "name": "Speak & Connect: English–Turkish Language Exchange",
+   "kind": "aktif",
+   "categories": [
+    "sosyal.dil"
+   ],
+   "purpose": "Türkçe-İngilizce dil değişimi buluşmaları.",
+   "social": 0.9,
+   "long_term": "",
+   "organizers": [
+    "Speak & Connect: English–Turkish Language Exchange"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/istanbul-friday-night-socials-meetup-group/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "Beyoğlu (son buluşma)",
+   "open_to_new": true,
+   "language": "Türkçe / İngilizce"
+  },
+  {
+   "id": "teralingo",
+   "name": "Istanbul Language Exchange",
+   "kind": "aktif",
+   "categories": [
+    "sosyal.dil"
+   ],
+   "purpose": "Türkçe, İngilizce, Rusça, Arapça ve Fransızca pratiği.",
+   "social": 0.85,
+   "long_term": "",
+   "organizers": [
+    "Istanbul Language Exchange"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/istanbul_language_exchange/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "open_to_new": true,
+   "language": "Çok dilli"
+  },
+  {
+   "id": "speak-easy",
+   "name": "Speak Easy - Language & Culture | Istanbul",
+   "kind": "aktif",
+   "categories": [
+    "sosyal.dil"
+   ],
+   "purpose": "Haftalık dil ve kültür değişimi buluşmaları.",
+   "social": 0.9,
+   "long_term": "",
+   "organizers": [
+    "Speak Easy - Language & Culture | Istanbul"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/speakeasy-istanbul/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "Kadıköy (son buluşma)",
+   "open_to_new": true,
+   "language": "İngilizce"
+  },
+  {
+   "id": "turkish-speaking",
+   "name": "Istanbul Turkish Speaking & Culture Club",
+   "kind": "aktif",
+   "categories": [
+    "sosyal.dil"
+   ],
+   "purpose": "İstanbul'daki yabancıların Türkçe konuştuğu kulüp; ana dili Türkçe olanlar için kültür paylaşımı imkânı.",
+   "social": 0.85,
+   "long_term": "",
+   "organizers": [
+    "Istanbul Turkish Speaking & Culture Club"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/istanbul-turkish-speaking-culture-club/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "Üsküdar (son buluşma)",
+   "language": "Türkçe"
+  },
+  {
+   "id": "earthlings",
+   "name": "Earthlings From Istanbul",
+   "kind": "aktif",
+   "categories": [
+    "sosyal.bulusma"
+   ],
+   "purpose": "Tek dili İngilizce olan haftalık tanışma akşamı.",
+   "social": 0.95,
+   "long_term": "",
+   "organizers": [
+    "Earthlings From Istanbul"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/earthlings-from-istanbul/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "Kadıköy (son buluşma)",
+   "frequency": "Her cumartesi 19.30",
+   "language": "İngilizce",
+   "open_to_new": true
+  },
+  {
+   "id": "foreigners-community",
+   "name": "Istanbul Community for Foreigners and English Speakers",
+   "kind": "aktif",
+   "categories": [
+    "sosyal"
+   ],
+   "purpose": "Yabancılar ve İngilizce konuşan yerliler için düzenli sosyal etkinlikler ve quiz geceleri.",
+   "social": 0.9,
+   "long_term": "",
+   "organizers": [
+    "Istanbul Community for Foreigners and English Speakers"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "language": "İngilizce",
+   "open_to_new": true
+  },
+  {
+   "id": "university-students",
+   "name": "University Students in Istanbul (International & Turkish)",
+   "kind": "aktif",
+   "categories": [
+    "sosyal"
+   ],
+   "purpose": "Erasmus, uluslararası ve İngilizce konuşan Türk üniversite öğrencileri topluluğu.",
+   "social": 0.9,
+   "long_term": "Akran ağı: yüksek lisans öğrencisi için doğal bir çevre.",
+   "organizers": [
+    "University Students in Istanbul (International & Turkish)"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/university-students-istanbul/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "language": "İngilizce"
+  },
+  {
+   "id": "smileys",
+   "name": "Smileys Community | Digital Nomads, Expats & Travelers",
+   "kind": "aktif",
+   "categories": [
+    "sosyal",
+    "doga"
+   ],
+   "purpose": "Gezginler, expat'ler ve yerliler için sosyal aktivite topluluğu.",
+   "social": 0.9,
+   "long_term": "",
+   "organizers": [
+    "Smileys Community | Digital Nomads, Expats & Travelers"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/istanbul-socialising-networking-group/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "language": "İngilizce"
+  },
+  {
+   "id": "flow",
+   "name": "FLOW | Wellness by Smileys",
+   "kind": "aktif",
+   "categories": [
+    "doga.spor"
+   ],
+   "purpose": "Parkta yoga gibi iyi yaşam buluşmaları.",
+   "social": 0.6,
+   "long_term": "",
+   "organizers": [
+    "FLOW | Wellness by Smileys"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/flowbysmileys/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "language": "İngilizce"
+  },
+  {
+   "id": "eat-pray-football",
+   "name": "Eat Pray Football",
+   "kind": "aktif",
+   "categories": [
+    "doga.spor"
+   ],
+   "purpose": "2016'dan beri düzenli halı saha/futbol maçı organizasyonu.",
+   "social": 0.8,
+   "long_term": "Aynı ekiple düzenli oynamak kalıcı çevre yaratır.",
+   "organizers": [
+    "Eat Pray Football"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/eatprayfootball/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "language": "Türkçe"
+  },
+  {
+   "id": "internations",
+   "name": "InterNations Istanbul Expat Community",
+   "kind": "aktif",
+   "categories": [
+    "sosyal"
+   ],
+   "purpose": "Uluslararası profesyoneller topluluğu; kahve, yemek ve kültür buluşmaları.",
+   "social": 0.85,
+   "long_term": "",
+   "organizers": [
+    "InterNations Istanbul Expat Community"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/internations-istanbul-expat-community/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "language": "İngilizce"
+  },
+  {
+   "id": "big-social",
+   "name": "Istanbul Big Social and Activities",
+   "kind": "aktif",
+   "categories": [
+    "sosyal"
+   ],
+   "purpose": "Yerliler, değişim öğrencileri ve gezginler için toplu aktiviteler.",
+   "social": 0.9,
+   "long_term": "",
+   "organizers": [
+    "Istanbul Big Social and Activities"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/istanbul-big-social-and-activities/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "open_to_new": true,
+   "language": "İngilizce"
+  },
+  {
+   "id": "social-quest",
+   "name": "Make Friends Over Games & Dinner | Social Quest",
+   "kind": "aktif",
+   "categories": [
+    "sosyal"
+   ],
+   "purpose": "Oyun ve yemek eşliğinde yapılandırılmış tanışma.",
+   "social": 0.9,
+   "long_term": "",
+   "organizers": [
+    "Make Friends Over Games & Dinner | Social Quest"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/make-friends-over-games-dinner/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul"
+  },
+  {
+   "id": "gdg",
+   "name": "GDG Istanbul",
+   "kind": "aktif",
+   "categories": [
+    "bilim.teknoloji"
+   ],
+   "purpose": "Google teknolojileriyle ilgilenenlerin bilgi paylaşım topluluğu; yıllık DevFest.",
+   "social": 0.6,
+   "long_term": "Teknik çevre ve gönüllü organizasyon ekibi.",
+   "organizers": [
+    "GDG Istanbul"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/gdgistanbul/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "language": "Türkçe"
+  },
+  {
+   "id": "llm-reading",
+   "name": "LLM Reading Club",
+   "kind": "aktif",
+   "categories": [
+    "bilim.teknoloji"
+   ],
+   "purpose": "Büyük dil modellerini birlikte okuyup kuran çalışma grubu.",
+   "social": 0.5,
+   "long_term": "",
+   "organizers": [
+    "LLM Reading Club"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/llm-reading-club/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "Çevrimiçi",
+   "language": "İngilizce"
+  },
+  {
+   "id": "ai-chill",
+   "name": "AI & Chill",
+   "kind": "aktif",
+   "categories": [
+    "bilim.teknoloji"
+   ],
+   "purpose": "Yapay zekânın gündelik uygulamaları üzerine rahat buluşmalar.",
+   "social": 0.6,
+   "long_term": "",
+   "organizers": [
+    "AI & Chill"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/ai-chill/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul"
+  },
+  {
+   "id": "netywork",
+   "name": "Netywork",
+   "kind": "aktif",
+   "categories": [
+    "bilim.girisim"
+   ],
+   "purpose": "Fikir sahipleriyle farklı uzmanlıkları buluşturan girişimcilik kulübü ve proje merkezi.",
+   "social": 0.7,
+   "long_term": "",
+   "organizers": [
+    "Netywork"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/joinnetywork/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "membership": "Kapalı devre kulüp; kabul koşulları için grup sayfasına bak",
+   "fee": "",
+   "location": "Kadıköy",
+   "language": "Türkçe"
+  },
+  {
+   "id": "gazhane-okuma",
+   "name": "Müze Gazhane Okuma Kulübü",
+   "kind": "aktif",
+   "categories": [
+    "dusunce.edebiyat"
+   ],
+   "purpose": "İBB Müze Gazhane'de kitap tartışmaları.",
+   "social": 0.8,
+   "long_term": "Belediye mekânında ücretsiz ve düzenli: başlamak için kolay.",
+   "organizers": [
+    "Müze Gazhane"
+   ],
+   "links": [
+    {
+     "label": "Müze Gazhane",
+     "url": "https://muzegazhane.istanbul/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "location": "Müze Gazhane, Kadıköy",
+   "language": "Türkçe"
+  },
+  {
+   "id": "gazhane-cevre",
+   "name": "Gazhane Çevre Gönüllüleri",
+   "kind": "aktif",
+   "categories": [
+    "sosyal.gonullu"
+   ],
+   "purpose": "Müze Gazhane çevresinde gönüllülük ve kültür mekânı söyleşileri.",
+   "social": 0.8,
+   "long_term": "Gönüllülük, aynı ekiple uzun süre çalışma imkânı verir.",
+   "organizers": [],
+   "links": [
+    {
+     "label": "Müze Gazhane",
+     "url": "https://muzegazhane.istanbul/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12",
+   "location": "Kadıköy",
+   "language": "Türkçe"
+  },
+  {
+   "id": "iksv",
+   "name": "İKSV (festivaller ve Salon)",
+   "kind": "pasif",
+   "categories": [
+    "muzik",
+    "sahne",
+    "sinema"
+   ],
+   "purpose": "İstanbul film, müzik, tiyatro, caz festivalleri ve bienal.",
+   "social": 0.2,
+   "long_term": "",
+   "organizers": [
+    "İKSV",
+    "Salon İKSV"
+   ],
+   "links": [
+    {
+     "label": "iksv.org",
+     "url": "https://www.iksv.org/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12"
+  },
+  {
+   "id": "akm",
+   "name": "Atatürk Kültür Merkezi",
+   "kind": "pasif",
+   "categories": [
+    "sahne",
+    "muzik"
+   ],
+   "purpose": "Opera, bale, konser, tiyatro ve atölye programı.",
+   "social": 0.2,
+   "long_term": "",
+   "organizers": [
+    "AKM",
+    "Atatürk Kültür Merkezi"
+   ],
+   "links": [
+    {
+     "label": "Program",
+     "url": "https://akmistanbul.gov.tr/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12"
+  },
+  {
+   "id": "sehir-tiyatrolari",
+   "name": "İBB Şehir Tiyatroları",
+   "kind": "pasif",
+   "categories": [
+    "sahne.tiyatro"
+   ],
+   "purpose": "Uygun fiyatlı, geniş repertuvarlı tiyatro programı.",
+   "social": 0.2,
+   "long_term": "",
+   "organizers": [
+    "İBB Şehir Tiyatroları",
+    "Şehir Tiyatroları"
+   ],
+   "links": [
+    {
+     "label": "Takvim",
+     "url": "https://sehirtiyatrolari.ibb.istanbul/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12"
+  },
+  {
+   "id": "salt",
+   "name": "Salt",
+   "kind": "pasif",
+   "categories": [
+    "gorsel",
+    "dusunce"
+   ],
+   "purpose": "Ücretsiz sergi, söyleşi ve araştırma programı.",
+   "social": 0.4,
+   "long_term": "",
+   "organizers": [
+    "Salt"
+   ],
+   "links": [
+    {
+     "label": "Program",
+     "url": "https://saltonline.org/tr/program"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12"
+  },
+  {
+   "id": "arter",
+   "name": "Arter",
+   "kind": "pasif",
+   "categories": [
+    "gorsel",
+    "sahne.performans"
+   ],
+   "purpose": "Çağdaş sanat sergileri, gösterim ve performanslar.",
+   "social": 0.3,
+   "long_term": "",
+   "organizers": [
+    "Arter"
+   ],
+   "links": [
+    {
+     "label": "arter.org.tr",
+     "url": "https://www.arter.org.tr/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12"
+  },
+  {
+   "id": "pera",
+   "name": "Pera Müzesi",
+   "kind": "pasif",
+   "categories": [
+    "gorsel",
+    "sinema"
+   ],
+   "purpose": "Sergiler ve film programı.",
+   "social": 0.2,
+   "long_term": "",
+   "organizers": [
+    "Pera Müzesi"
+   ],
+   "links": [
+    {
+     "label": "peramuzesi.org.tr",
+     "url": "https://www.peramuzesi.org.tr/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12"
+  },
+  {
+   "id": "ssm",
+   "name": "Sakıp Sabancı Müzesi",
+   "kind": "pasif",
+   "categories": [
+    "gorsel",
+    "atolye"
+   ],
+   "purpose": "Sergi, atölye ve söyleşi programı.",
+   "social": 0.3,
+   "long_term": "",
+   "organizers": [
+    "Sakıp Sabancı Müzesi"
+   ],
+   "links": [
+    {
+     "label": "Program",
+     "url": "https://www.sakipsabancimuzesi.org/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12"
+  },
+  {
+   "id": "borusan",
+   "name": "Borusan Sanat (BİFO)",
+   "kind": "pasif",
+   "categories": [
+    "muzik.klasik"
+   ],
+   "purpose": "Borusan İstanbul Filarmoni Orkestrası konserleri.",
+   "social": 0.2,
+   "long_term": "",
+   "organizers": [
+    "Borusan Sanat",
+    "BİFO"
+   ],
+   "links": [
+    {
+     "label": "borusansanat.com",
+     "url": "https://www.borusansanat.com/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12"
+  },
+  {
+   "id": "if-turquie",
+   "name": "Institut français de Turquie",
+   "kind": "pasif",
+   "categories": [
+    "sinema",
+    "dusunce"
+   ],
+   "purpose": "Film gösterimi, sergi ve kültür etkinlikleri.",
+   "social": 0.3,
+   "long_term": "",
+   "organizers": [
+    "Institut français"
+   ],
+   "links": [
+    {
+     "label": "ifturquie.org",
+     "url": "https://www.ifturquie.org/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-12-12",
+   "added_at": "2026-12-12"
+  }
+ ]
+}
