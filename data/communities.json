@@ -1193,6 +1193,34 @@
    "verified_at": "2026-12-12",
    "last_activity": "2026-12-12",
    "added_at": "2026-12-12"
+  },
+  {
+   "id": "photo-walk-istanbul",
+   "name": "Take a Photo Walk (Istanbul)",
+   "kind": "aktif",
+   "categories": [
+    "gorsel"
+   ],
+   "purpose": "Her seviyeden fotoğraf ve video meraklıları için İstanbul'da fotoğraf yürüyüşleri.",
+   "social": 0.7,
+   "long_term": "",
+   "organizers": [
+    "Take a Photo Walk"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/takeaphotowalkistanbul/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-12",
+   "last_activity": "2026-11-21",
+   "added_at": "2026-12-12",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "Düzenli buluşmalar ücretsiz",
+   "location": "İstanbul",
+   "language": "İngilizce"
   }
  ]
 }
