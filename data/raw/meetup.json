@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T09:38+03:00",
+ "fetched_at": "2026-12-12T09:45+03:00",
  "items": [
   {
    "source": "meetup",
@@ -986,18 +986,18 @@
   },
   {
    "source": "meetup",
-   "key": "317785278",
-   "title": "B1 Turkish Online Meetup",
-   "url": "https://www.meetup.com/marmaray-meetups/events/317785278/",
+   "key": "317764847",
+   "title": "Share a Story | Memory",
+   "url": "https://www.meetup.com/marmaray-meetups/events/317764847/",
    "sessions": [
     {
-     "start": "2026-12-17T20:00+03:00"
+     "start": "2026-12-15T20:00+03:00"
     }
    ],
    "venue": "Online event",
-   "description": "We are meeting twice a week online to practice Turkish together. We will have a casual chit chat and discuss various topics in Turkish. Native speakers are welcome to help us navigate the language. Türkçe pratiği yapmak için haftada iki kez çevrimiçi olarak buluşuyoruz. Sohbet ederek Türkçe'de konuşuyoruz. Türkler de bize dil konusunda yardımcı olabilirler. Whatsapp: [https://chat.whatsapp.com/Fx7OWrCSYCM1QNyzoCnPYW](https://chat.whatsapp.com/Fx7OWrCSYCM1QNyzoCnPYW) FOLLOW our page for more events [https://mm.sociallyactive.app/](https://mm.sociallyactive.app/)",
+   "description": "Join us online on Tuesday at 8PM Istanbul time. Join us with a story from your past. The theme continues to be about friendships. If you don't want to share, you can join the discussion. When short on personal stories, we will read real stories previously shared by others. My friend Tala and I were brainstorming a new project we're excited to collaborate on. Part of it involves telling stories inspired by real ones. That reminded me of the Moth podcast ( [https://www.themoth.org/](https://www.themoth.org/) ), and this was the inspiration of this meetup. The theme for now is about friendship. Go back into memory lane, and tell us about your first friend, or a friend you lost, or a friend you…",
    "organizer": "Marmaray Meetups",
-   "ticket_url": "https://www.meetup.com/marmaray-meetups/events/317785278/",
+   "ticket_url": "https://www.meetup.com/marmaray-meetups/events/317764847/",
    "online": true,
    "registration": true
   },
