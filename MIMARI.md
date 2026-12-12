@@ -84,7 +84,8 @@ Kaynak başarı oranı, taranan / birleştirilen / çelişkili sayısı (`data/r
 - 14 etkinlik resmî sayfasıyla karşılaştırıldı: iki hata bulundu ve düzeltildi (Eventbrite liste tarihi bir gün erken; SALT sergi turu aralık sanılmıştı). Rastgele örnek; hepsi doğru demek değildir.
 - Site Chrome'da denendi: ana sayfa, keşif, takvim, harita, detay, rehber, topluluklar, plan, ayarlar; 390 px genişlikte yatay taşma yok.
 - GitHub Actions'tan canlı kontrol: 19/21 kaynak veri döndürdü. Müze Gazhane (bağlantı kurulamıyor) ve Eventbrite (HTTP 405) Actions adreslerine kapalı; aşılmadı. Bu ikisi yalnız yerel `python -m radar run` ile güncellenir, 7 günden eski kayıtları düşer. Gazhane etkinliklerinin bir kısmı kultur.istanbul üzerinden gelmeye devam eder.
-- **Henüz doğrulanmadı:** gerçek Telegram botu (token yok), state repo ile canlı eşitleme, zamanlanmış koşuların kendiliğinden çalışması.
+- Telegram botu canlı: komut cevabı, haftalık rapor (elle tetiklendi) ve durum reposuna yazma çalıştı.
+- **Henüz doğrulanmadı:** zamanlanmış koşuların kendiliğinden çalışması, buton basışları, cihazlar arası eşitleme, rehber routine'i.
 
 ## Bilinen eksikler
 
