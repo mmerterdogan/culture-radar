@@ -1,24 +1,6 @@
 {
- "fetched_at": "2026-12-12T09:43+03:00",
+ "fetched_at": "2026-12-12T19:36+03:00",
  "items": [
-  {
-   "source": "salt",
-   "key": "sergi-turlari-denizasiri-ozer-kabas-ve-zamanlari-3110",
-   "title": "Sergi Turları: Denizaşırı Özer Kabaş ve Zamanları",
-   "url": "https://saltonline.org/tr/sergi-turlari-denizasiri-ozer-kabas-ve-zamanlari-3110",
-   "sessions": [
-    {
-     "start": "2026-10-24T12:00+03:00",
-     "end": "2027-03-04T00:00+03:00",
-     "date_only": true
-    }
-   ],
-   "venue": "Salt Beyoğlu",
-   "category_hint": "Yorumlama",
-   "organizer": "Salt",
-   "image": "https://saltonline.org/assets/4768eb1c-5e9b-4be2-a646-2035f65c2e99?fit=contain&width=3840&quality=75&format=webp",
-   "ongoing": true
-  },
   {
    "source": "salt",
    "key": "sunum-performans-hung-tongue-bela-dili-slavs-and-tatars-3129",
@@ -125,6 +107,24 @@
    "venue": "Salt Galata",
    "organizer": "Salt",
    "image": "https://saltonline.org/assets/1d162f1b-f508-443b-9bb9-a9c5396ef45b?fit=contain&width=3840&quality=75&format=webp"
+  },
+  {
+   "source": "salt",
+   "key": "sergi-turlari-denizasiri-ozer-kabas-ve-zamanlari-3110",
+   "title": "Sergi Turları: Denizaşırı Özer Kabaş ve Zamanları",
+   "url": "https://saltonline.org/tr/sergi-turlari-denizasiri-ozer-kabas-ve-zamanlari-3110",
+   "sessions": [
+    {
+     "start": "2026-10-24T12:00+03:00",
+     "end": "2027-03-04T00:00+03:00",
+     "date_only": true
+    }
+   ],
+   "venue": "Salt Beyoğlu",
+   "category_hint": "Yorumlama",
+   "organizer": "Salt",
+   "image": "https://saltonline.org/assets/4768eb1c-5e9b-4be2-a646-2035f65c2e99?fit=contain&width=3840&quality=75&format=webp",
+   "ongoing": true
   },
   {
    "source": "salt",

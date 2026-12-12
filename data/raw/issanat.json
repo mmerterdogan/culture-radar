@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T09:44+03:00",
+ "fetched_at": "2026-12-12T19:38+03:00",
  "items": [
   {
    "source": "issanat",
@@ -51,35 +51,51 @@
   },
   {
    "source": "issanat",
-   "key": "tiyatro-hafizasi-2",
-   "title": "Tiyatro Hafızası",
-   "url": "https://issanat.com.tr/etkinlik/tiyatro-hafizasi-2/",
+   "key": "her-umut-ortak-arar-sakir-pasa-ailesinin-izinde-2",
+   "title": "Her Umut Ortak Arar: Yazarların Yaşadığı Binalar",
+   "url": "https://issanat.com.tr/etkinlik/her-umut-ortak-arar-sakir-pasa-ailesinin-izinde-2/",
    "sessions": [
     {
-     "start": "2026-12-22T18:30+03:00",
-     "venue": "BlackBox"
+     "start": "2026-12-13T14:00+03:00",
+     "venue": "RHM BlackBox"
     }
    ],
-   "venue": "BlackBox",
+   "venue": "RHM BlackBox",
    "category_hint": "Etkinlik",
    "organizer": "İş Sanat",
-   "image": "https://issanat.com.tr/wp-content/uploads/2026/12/ISSA-1255_RHM_tiyatrohafizasi_enginhepileri_Yenisite_370x250.webp"
+   "image": "https://issanat.com.tr/wp-content/uploads/2026/10/ISSA-1288_RHM_huoa_nilay_ornek_yazarlar_binalar_YeniSite_370x250.webp"
   },
   {
    "source": "issanat",
-   "key": "operanin-hikayesi-sertifika-programi-blackboxta",
-   "title": "Operanın Hikayesi Sertifika Programı BlackBox’ta!",
-   "url": "https://issanat.com.tr/etkinlik/operanin-hikayesi-sertifika-programi-blackboxta/",
+   "key": "edebiyat-rotasi-9",
+   "title": "Edebiyat Rotası",
+   "url": "https://issanat.com.tr/etkinlik/edebiyat-rotasi-9/",
    "sessions": [
     {
-     "start": "2027-01-09T12:00+03:00",
+     "start": "2026-12-16T18:30+03:00",
      "venue": "BlackBox"
     }
    ],
    "venue": "BlackBox",
    "category_hint": "Etkinlik",
    "organizer": "İş Sanat",
-   "image": "https://issanat.com.tr/wp-content/uploads/2026/12/ISSA-1290_RHM_sertifika_programi_figenayhan_operaninhikayesi_720x513.webp"
+   "image": "https://issanat.com.tr/wp-content/uploads/2026/10/ISSA-1258_RHM_edebiyatrotasi_kurkmantolu_370x250.webp"
+  },
+  {
+   "source": "issanat",
+   "key": "cengiz-ozdemir-ile-istanbul-sohbetleri-2",
+   "title": "Cengiz Özdemir ile İstanbul Sohbetleri",
+   "url": "https://issanat.com.tr/etkinlik/cengiz-ozdemir-ile-istanbul-sohbetleri-2/",
+   "sessions": [
+    {
+     "start": "2026-12-18T18:30+03:00",
+     "venue": "BlackBox"
+    }
+   ],
+   "venue": "BlackBox",
+   "category_hint": "Etkinlik",
+   "organizer": "İş Sanat",
+   "image": "https://issanat.com.tr/wp-content/uploads/2026/10/ISSA-1276_RHM_cengizozdemir_istanbul_levanten_YeniSite_370x250.webp"
   }
  ]
 }

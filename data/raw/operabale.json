@@ -1,21 +1,20 @@
 {
- "fetched_at": "2026-12-12T09:41+03:00",
+ "fetched_at": "2026-12-12T19:35+03:00",
  "items": [
   {
    "source": "operabale",
-   "key": "edusa-3263|ataturk kultur merkezi turk telekom opera salonu",
-   "title": "EDUSA",
-   "url": "https://www.operabale.gov.tr/shows/edusa-3263",
+   "key": "muzigin-parfumu-3421|ataturk kultur merkezi tiyatro sahnesi",
+   "title": "MÜZİĞİN PARFÜMÜ",
+   "url": "https://www.operabale.gov.tr/shows/muzigin-parfumu-3421",
    "sessions": [
     {
-     "start": "2026-12-12T15:00+03:00"
+     "start": "2026-12-13T20:00+03:00"
     }
    ],
-   "venue": "Atatürk Kültür Merkezi TÜRK TELEKOM OPERA SALONU",
-   "category_hint": "OPERA",
-   "description": "'BİR ANADOLU HİKAYESİ' Bugün üzerinde yaşadığımız Anadolu'nun toprakları, insanlık tarihinin en güçlü uygarlıklarına ev sahipliği yapmış, Hititlerden Friglere, Urartulardan İyon kentlerine uzanan büyük bir kültürel ve siyasal birikimin sahnesi olmuştur. Bu zengin tarihsel katmanlardan biri de, Batı Anadolu'da hüküm süren ve ekonomik gücüyle çağının kaderini değiştiren Lidya Krallığıdır. M.Ö. 6. yüzyılda, özellikle M.Ö. 549 - 546 yılları arasında en parlak dönemlerinden birini yaşayan ve bugünkü Manisa'nın Salihli ilçesi olarak bilinen Lidya'nın başkenti Sard, yalnızca bir yönetim merkezi değil, aynı zamanda ticaret yollarının kesiştiği, zenginliği ve kültürel canlılığıyla ün salmış bir…",
+   "venue": "Atatürk Kültür Merkezi TİYATRO SAHNESİ",
+   "category_hint": "KONSER",
    "organizer": "İstanbul Devlet Opera ve Balesi",
-   "ticket_url": "https://biletinial.com/opera-bale/edusa-idob-akm"
+   "ticket_url": "https://biletinial.com/opera-bale/muzigin-parfumu-idob-akm"
   }
  ]
 }

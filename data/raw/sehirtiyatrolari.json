@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T09:41+03:00",
+ "fetched_at": "2026-12-12T19:35+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -166,7 +166,8 @@
     },
     {
      "start": "2026-12-19T15:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-19T20:00+03:00",
@@ -391,7 +392,8 @@
     },
     {
      "start": "2026-12-13T13:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-13T16:00+03:00",
@@ -615,8 +617,7 @@
     },
     {
      "start": "2026-12-12T15:00+03:00",
-     "venue": "Müze Gazhane Meydan Sahne",
-     "status": "tukendi"
+     "venue": "Müze Gazhane Meydan Sahne"
     },
     {
      "start": "2026-12-12T20:00+03:00",
@@ -656,8 +657,7 @@
     },
     {
      "start": "2026-12-12T15:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-     "status": "tukendi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
     },
     {
      "start": "2026-12-12T20:00+03:00",
@@ -929,7 +929,8 @@
     },
     {
      "start": "2026-12-16T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-17T20:00+03:00",
@@ -1065,15 +1066,18 @@
    "sessions": [
     {
      "start": "2026-12-20T13:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-20T16:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-27T13:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-27T16:00+03:00",
@@ -1162,8 +1166,7 @@
     },
     {
      "start": "2026-12-30T20:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
-     "status": "tukendi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
     },
     {
      "start": "2027-01-02T15:00+03:00",

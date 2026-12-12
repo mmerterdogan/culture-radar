@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T09:45+03:00",
+ "fetched_at": "2026-12-12T19:39+03:00",
  "items": [
   {
    "source": "bugece",
@@ -134,22 +134,20 @@
   },
   {
    "source": "bugece",
-   "key": "6b07e7e6e1843745d3f3975a",
-   "title": "SATURDAY AT SUMA HAN",
-   "url": "https://bugece.co/event/saturday-at-suma-han-12-12-26--d86ba944",
+   "key": "6b1d5318f71dc847b6c10f06",
+   "title": "THE ELEMENT | KARAS-HILTON 🔥",
+   "url": "https://bugece.co/event/the-element-or-karas-hilton-12-12-26--3669b9ed",
    "sessions": [
     {
-     "start": "2026-12-12T22:30+03:00"
+     "start": "2026-12-12T22:00+03:00"
     }
    ],
-   "venue": "Suma Han",
-   "category_hint": "elektronik House, Minimal, Techno",
-   "description": "SATURDAY AT SUMA HAN · Suma Han · Istanbul · 2026-12-12T19:30:00.000Z · House, Minimal, Techno",
-   "organizer": "Suma Han",
-   "ticket_url": "https://bugece.co/event/saturday-at-suma-han-12-12-26--d86ba944",
-   "image": "https://cdn.bugece.co/34002f33-8737-4867-96c9-206a91a2a0f9",
-   "price_min": 450.0,
-   "price_max": 450.0
+   "venue": "Canopy by Hilton Istanbul Taksim",
+   "category_hint": "elektronik Melodic, Tech House, Indie",
+   "description": "THE ELEMENT | KARAS-HILTON 🔥 · Canopy by Hilton Istanbul Taksim · Istanbul · 2026-12-12T19:00:00.000Z · Melodic, Tech House, Indie",
+   "organizer": "Canopy by Hilton Istanbul Taksim",
+   "ticket_url": "https://bugece.co/event/the-element-or-karas-hilton-12-12-26--3669b9ed",
+   "image": "https://cdn.bugece.co/abaaf01b-9db2-4ef1-a62c-28daf0e66b5d"
   },
   {
    "source": "bugece",
@@ -167,6 +165,25 @@
    "organizer": "Joanna Istanbul",
    "ticket_url": "https://bugece.co/event/murat-uncuoglu-b2b-alican-the-dock-12-12-26--6932c33f",
    "image": "https://cdn.bugece.co/2a9ddc64-5552-46bf-b838-dc259f437e75"
+  },
+  {
+   "source": "bugece",
+   "key": "6b07e7e6e1843745d3f3975a",
+   "title": "SATURDAY AT SUMA HAN",
+   "url": "https://bugece.co/event/saturday-at-suma-han-12-12-26--d86ba944",
+   "sessions": [
+    {
+     "start": "2026-12-12T22:30+03:00"
+    }
+   ],
+   "venue": "Suma Han",
+   "category_hint": "elektronik House, Minimal, Techno",
+   "description": "SATURDAY AT SUMA HAN · Suma Han · Istanbul · 2026-12-12T19:30:00.000Z · House, Minimal, Techno",
+   "organizer": "Suma Han",
+   "ticket_url": "https://bugece.co/event/saturday-at-suma-han-12-12-26--d86ba944",
+   "image": "https://cdn.bugece.co/34002f33-8737-4867-96c9-206a91a2a0f9",
+   "price_min": 450.0,
+   "price_max": 450.0
   },
   {
    "source": "bugece",
@@ -202,7 +219,7 @@
    "description": "Opera & Iconic Melodies: Seda Taşpınar · Kastel · Istanbul · 2026-12-13T16:30:00.000Z · Classical Music",
    "organizer": "Kastel",
    "ticket_url": "https://bugece.co/event/opera-and-iconic-melodies-seda-taspinar-12-13-26--841db426",
-   "image": "https://cdn.bugece.co/0f521d71-b9b3-4a41-ac69-86746719816a",
+   "image": "https://cdn.bugece.co/c3ed1815-d315-4519-bd3b-144dd3712c3d",
    "price_min": 700.0,
    "price_max": 700.0
   },
@@ -221,7 +238,7 @@
    "description": "Dengin Ceyhan – Unforgettable Classics & Aerial Dance · Kastel · Istanbul · 2026-12-14T16:30:00.000Z · Classical Music",
    "organizer": "Kastel",
    "ticket_url": "https://bugece.co/event/dengin-ceyhan-unforgettable-classics-and-aerial-dance-12-14-26--d762e1f0",
-   "image": "https://cdn.bugece.co/e4961e50-3f11-4035-8f99-5b5899104325",
+   "image": "https://cdn.bugece.co/cf0b6946-08ad-4263-a0a8-56e9d54648eb",
    "price_min": 700.0,
    "price_max": 700.0
   },
@@ -355,8 +372,8 @@
    "organizer": "Klein Harbiye",
    "ticket_url": "https://bugece.co/event/jersey-night-or-klein-harbiye-12-18-26--5e176917",
    "image": "https://cdn.bugece.co/3c444b1b-df55-4a77-92c8-0906c8ecc7fb",
-   "price_min": 1000.0,
-   "price_max": 1000.0
+   "price_min": 800.0,
+   "price_max": 800.0
   },
   {
    "source": "bugece",
@@ -398,25 +415,6 @@
   },
   {
    "source": "bugece",
-   "key": "6aec5b7cd0e3de56800efd17",
-   "title": "NONSTOP TECHNO PRESENTS: AEREA LIVE",
-   "url": "https://bugece.co/event/nonstop-techno-presents-aerea-live-12-18-26--d1c3a613",
-   "sessions": [
-    {
-     "start": "2026-12-18T22:00+03:00"
-    }
-   ],
-   "venue": "Kastel",
-   "category_hint": "elektronik Techno",
-   "description": "NONSTOP TECHNO PRESENTS: AEREA LIVE · Kastel · Istanbul · 2026-12-18T19:00:00.000Z · Techno",
-   "organizer": "Kastel",
-   "ticket_url": "https://bugece.co/event/nonstop-techno-presents-aerea-live-12-18-26--d1c3a613",
-   "image": "https://cdn.bugece.co/acecd86e-efa5-48a2-8e60-f08225313204",
-   "price_min": 1250.0,
-   "price_max": 1250.0
-  },
-  {
-   "source": "bugece",
    "key": "6ae22a24c4c8ee804d306574",
    "title": "MaveraLAB Presents: Creeds / Dark Society Series",
    "url": "https://bugece.co/event/maveralab-presents-creeds-dark-society-series-12-18-26--20c1d7ae",
@@ -433,6 +431,25 @@
    "image": "https://cdn.bugece.co/9db100d8-51c9-4c43-8cb9-7f1e69a3f2b4",
    "price_min": 777.0,
    "price_max": 777.0
+  },
+  {
+   "source": "bugece",
+   "key": "6aec5b7cd0e3de56800efd17",
+   "title": "NONSTOP TECHNO PRESENTS: AEREA LIVE",
+   "url": "https://bugece.co/event/nonstop-techno-presents-aerea-live-12-18-26--d1c3a613",
+   "sessions": [
+    {
+     "start": "2026-12-18T22:00+03:00"
+    }
+   ],
+   "venue": "Kastel",
+   "category_hint": "elektronik Techno",
+   "description": "NONSTOP TECHNO PRESENTS: AEREA LIVE · Kastel · Istanbul · 2026-12-18T19:00:00.000Z · Techno",
+   "organizer": "Kastel",
+   "ticket_url": "https://bugece.co/event/nonstop-techno-presents-aerea-live-12-18-26--d1c3a613",
+   "image": "https://cdn.bugece.co/acecd86e-efa5-48a2-8e60-f08225313204",
+   "price_min": 1250.0,
+   "price_max": 1250.0
   },
   {
    "source": "bugece",
@@ -851,6 +868,25 @@
    "image": "https://cdn.bugece.co/40dcd17b-e0c3-408b-817d-45d3293b362c",
    "price_min": 1000.0,
    "price_max": 1000.0
+  },
+  {
+   "source": "bugece",
+   "key": "6b1d594658e57ed6eb550fb3",
+   "title": "TECHNODROP PRESENTS : LOCAL HARD 2",
+   "url": "https://bugece.co/event/technodrop-presents-local-hard-2-12-24-26--2fa4a1ab",
+   "sessions": [
+    {
+     "start": "2026-12-24T22:00+03:00"
+    }
+   ],
+   "venue": "Şahika Upperground",
+   "category_hint": "elektronik Hard Techno, Schranz Techno",
+   "description": "TECHNODROP PRESENTS : LOCAL HARD 2 · Şahika Upperground · Istanbul · 2026-12-24T19:00:00.000Z · Hard Techno, Schranz Techno",
+   "organizer": "Şahika Upperground",
+   "ticket_url": "https://bugece.co/event/technodrop-presents-local-hard-2-12-24-26--2fa4a1ab",
+   "image": "https://cdn.bugece.co/0107f83b-2409-47d3-b89d-975d9ae12fb0",
+   "price_min": 500.0,
+   "price_max": 500.0
   },
   {
    "source": "bugece",
@@ -2013,7 +2049,7 @@
    "source": "bugece",
    "key": "6b0587b652d87d20a8c33b55",
    "title": "GIØ - BOULEVARD",
-   "url": "https://bugece.co/event/gio-boulevard-x-no-more-silence-01-30-27--726c1049",
+   "url": "https://bugece.co/event/gio-boulevard-01-30-27--726c1049",
    "sessions": [
     {
      "start": "2027-01-30T22:00+03:00"
@@ -2023,7 +2059,7 @@
    "category_hint": "elektronik Techno, Bounce, Hardgroove",
    "description": "GIØ - BOULEVARD · Suma Han · Istanbul · 2027-01-30T19:00:00.000Z · Techno, Bounce, Hardgroove",
    "organizer": "Suma Han",
-   "ticket_url": "https://bugece.co/event/gio-boulevard-x-no-more-silence-01-30-27--726c1049",
+   "ticket_url": "https://bugece.co/event/gio-boulevard-01-30-27--726c1049",
    "image": "https://cdn.bugece.co/62919bb5-ba23-4e1a-98c0-044c2868df56",
    "price_min": 400.0,
    "price_max": 400.0
