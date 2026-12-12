@@ -2,9 +2,9 @@ name: Tarama
 
 on:
   schedule:
-    - cron: "40 2 * * *"      # 05:40 TR: tüm kaynaklar. Tam saat GitHub kuyruğunda saatlerce gecikebiliyor
-    - cron: "10 10 * * *"     # 13:10 TR: yalnız öncelikli kaynaklar
-    - cron: "10 16 * * *"     # 19:10 TR: yalnız öncelikli kaynaklar
+    - cron: "43 2 * * *"      # 05:43 TR: tüm kaynaklar. Tam saat GitHub kuyruğunda saatlerce gecikebiliyor
+    - cron: "17 10 * * *"     # 13:17 TR: yalnız öncelikli kaynaklar
+    - cron: "17 16 * * *"     # 19:17 TR: yalnız öncelikli kaynaklar
   workflow_dispatch:
 
 permissions:

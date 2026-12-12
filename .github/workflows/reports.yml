@@ -3,9 +3,9 @@ name: Raporlar
 # Cron hedef saatten ~30 dk önce tetiklenir; iş hedef saati bekler. Böylece GitHub gecikmesi rapora yansımaz.
 on:
   schedule:
-    - cron: "27 5 * * 1"      # haftalık: Pazartesi 09:00 TR
-    - cron: "27 13 * * 5"     # hafta sonu: Cuma 17:00 TR
-    - cron: "27 6 1 * *"      # aylık plan: ayın 1'i 10:00 TR
+    - cron: "23 5 * * 1"      # haftalık: Pazartesi 09:00 TR
+    - cron: "23 13 * * 5"     # hafta sonu: Cuma 17:00 TR
+    - cron: "23 6 1 * *"      # aylık plan: ayın 1'i 10:00 TR
   workflow_dispatch:
     inputs:
       kind:
@@ -40,9 +40,9 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
         run: |
           case "$SCHEDULE" in
-            "27 5 * * 1")  node bot/report.mjs weekly --at 09:00 ;;
-            "27 13 * * 5") node bot/report.mjs weekend --at 17:00 ;;
-            "27 6 1 * *")  node bot/report.mjs monthly --at 10:00 ;;
+            "23 5 * * 1")  node bot/report.mjs weekly --at 09:00 ;;
+            "23 13 * * 5") node bot/report.mjs weekend --at 17:00 ;;
+            "23 6 1 * *")  node bot/report.mjs monthly --at 10:00 ;;
             *)             node bot/report.mjs "$KIND" --force ;;
           esac
       - name: Hata bildirimi

@@ -2,7 +2,7 @@ name: Telegram bot
 
 on:
   schedule:
-    - cron: "3-59/10 * * * *"   # ~10 dakikada bir; GitHub yoğunken daha seyrek çalışabilir
+    - cron: "7-59/10 * * * *"   # ~10 dakikada bir; GitHub yoğunken daha seyrek çalışabilir
   workflow_dispatch:
 
 permissions:
