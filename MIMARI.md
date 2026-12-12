@@ -77,7 +77,9 @@ Kaynak başarı oranı, taranan / birleştirilen / çelişkili sayısı (`data/r
 
 ## Test raporu (2026-12-12)
 
-- `pytest` 17/17, `node --test` 16/16.
+- `pytest` 19/19, `node --test` 16/16.
+- Actions'ta elle tetiklenen tarama → veri commit'i → Pages yayını zinciri uçtan uca çalıştı. İlk denemede yayın adımı `workflow_call` ile iki kez düştü; yayın ayrı koşu olarak başlatılınca düzeldi.
+- Topluluk keşfi routine'i elle çalıştırıldı ve repoya push edebildi. Rehber routine'i henüz hiç çalışmadı.
 - 21 kaynaktan yerel canlı veri.
 - 14 etkinlik resmî sayfasıyla karşılaştırıldı: iki hata bulundu ve düzeltildi (Eventbrite liste tarihi bir gün erken; SALT sergi turu aralık sanılmıştı). Rastgele örnek; hepsi doğru demek değildir.
 - Site Chrome'da denendi: ana sayfa, keşif, takvim, harita, detay, rehber, topluluklar, plan, ayarlar; 390 px genişlikte yatay taşma yok.
