@@ -9,8 +9,7 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
+  actions: write
 
 concurrency:
   group: scan
@@ -41,6 +40,11 @@ jobs:
           git diff --cached --quiet || git commit -m "tarama $(date -u +%FT%H:%M)Z"
           git pull --rebase
           git push
+      # ayrı koşu: yayın, yeni veri commit'inin kimliğiyle yapılsın (aynı kimlik ikinci kez yayınlanamıyor)
+      - name: Siteyi yayınla
+        run: gh workflow run deploy.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Hata bildirimi
         if: failure()
         env:
@@ -52,7 +56,3 @@ jobs:
           curl -s -o /dev/null "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
             --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
             --data-urlencode "text=⚠️ Culture Radar taraması başarısız oldu. Ayrıntı: ${RUN_URL}"
-
-  deploy:
-    needs: scan
-    uses: ./.github/workflows/deploy.yml
