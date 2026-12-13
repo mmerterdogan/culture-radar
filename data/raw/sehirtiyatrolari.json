@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T19:35+03:00",
+ "fetched_at": "2026-12-13T19:39+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -929,16 +929,17 @@
     },
     {
      "start": "2026-12-16T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2026-12-17T20:00+03:00",
      "venue": "Üsküdar Musahipzade Celal Sahnesi",
      "status": "tukendi"
     },
     {
-     "start": "2026-12-17T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
-    },
-    {
      "start": "2026-12-18T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-19T15:00+03:00",
@@ -947,7 +948,8 @@
     },
     {
      "start": "2026-12-19T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     }
    ],
    "venue": "Üsküdar Musahipzade Celal Sahnesi",
@@ -1006,7 +1008,8 @@
     },
     {
      "start": "2026-12-19T15:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi"
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-19T20:00+03:00",
@@ -1107,8 +1110,7 @@
    "sessions": [
     {
      "start": "2026-12-20T15:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
-     "status": "tukendi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
     },
     {
      "start": "2026-12-27T15:00+03:00",
@@ -1166,7 +1168,8 @@
     },
     {
      "start": "2026-12-30T20:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-02T15:00+03:00",

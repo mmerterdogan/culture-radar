@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T19:35+03:00",
+ "fetched_at": "2026-12-13T19:39+03:00",
  "items": [
   {
    "source": "operabale",
@@ -15,6 +15,22 @@
    "category_hint": "KONSER",
    "organizer": "İstanbul Devlet Opera ve Balesi",
    "ticket_url": "https://biletinial.com/opera-bale/muzigin-parfumu-idob-akm"
+  },
+  {
+   "source": "operabale",
+   "key": "pinokyoexe-3257|kadikoy belediyesi sureyya operasi",
+   "title": "PİNOKYO.EXE",
+   "url": "https://www.operabale.gov.tr/shows/pinokyoexe-3257",
+   "sessions": [
+    {
+     "start": "2026-12-14T20:00+03:00"
+    }
+   ],
+   "venue": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI",
+   "category_hint": "MDT",
+   "description": "YENİ BİR KARANLIK MASAL Pinokyo.exe. Çarpık Zamanlar İçin Bir Kukla İstanbul Devlet Opera ve Balesi - MDTistanbul, 2025-2026 sezonunda izleyiciyle buluşacak yeni prodüksiyonu 'Pinokyo.exe'nin prömiyerini 23 Ocak 2026 akşamı Kadıköy Belediyesi Süreyya Opera Sahnesi'nde gerçekleştiriyor. Erika Silgoner'ın koreografisini yaptığı 'Pinokyo.exe. Çarpık Zamanlar için Bir Kukla', Carlo Collodi'nin klasik hikâyesini teknolojik, gölgeli ve çağdaş bir dünyada yeniden kurguluyor. Yalnız günlerini eski bir televizyonun karşısında geçiren yaşlı bir adam ile ona getirilen gizemli 'sentetik çocuk' arasında doğan beklenmedik bağ, bambaşka bir evrenin kapılarını aralıyor. Devreler ve kodlanmış anılarla…",
+   "organizer": "İstanbul Devlet Opera ve Balesi",
+   "ticket_url": "https://biletinial.com/opera-bale/pinokyo-istanbul-dob"
   }
  ]
 }
