@@ -1,21 +1,6 @@
 {
- "fetched_at": "2026-12-13T19:39+03:00",
+ "fetched_at": "2026-12-14T04:52+03:00",
  "items": [
-  {
-   "source": "operabale",
-   "key": "muzigin-parfumu-3421|ataturk kultur merkezi tiyatro sahnesi",
-   "title": "MÜZİĞİN PARFÜMÜ",
-   "url": "https://www.operabale.gov.tr/shows/muzigin-parfumu-3421",
-   "sessions": [
-    {
-     "start": "2026-12-13T20:00+03:00"
-    }
-   ],
-   "venue": "Atatürk Kültür Merkezi TİYATRO SAHNESİ",
-   "category_hint": "KONSER",
-   "organizer": "İstanbul Devlet Opera ve Balesi",
-   "ticket_url": "https://biletinial.com/opera-bale/muzigin-parfumu-idob-akm"
-  },
   {
    "source": "operabale",
    "key": "pinokyoexe-3257|kadikoy belediyesi sureyya operasi",

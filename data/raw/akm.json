@@ -1,38 +1,6 @@
 {
- "fetched_at": "2026-12-13T19:39+03:00",
+ "fetched_at": "2026-12-14T04:52+03:00",
  "items": [
-  {
-   "source": "akm",
-   "key": "milli-reasurans-oda-orkestrasi-30yil-konseri",
-   "title": "Milli Reasürans Oda Orkestrası 30.Yıl Konseri",
-   "url": "https://akmistanbul.gov.tr/tr/etkinlik/milli-reasurans-oda-orkestrasi-30yil-konseri",
-   "sessions": [
-    {
-     "start": "2026-12-13T20:30+03:00"
-    }
-   ],
-   "venue": "Atatürk Kültür Merkezi - Milli Reasürans Oda Orkestrası 30.Yıl Konseri",
-   "category_hint": "Konser",
-   "description": "Şef: Hakan Şensoy Solist : Giuseppe Gibboni, keman Program Niccolò Paganini Re Majör Keman Konçertosu Op.6, No.1 Allegro maestoso Adagio espressivo Rondo. Allegro spiritoso ara Johannes Brahms Re Majör Senfoni Op. 73, No. 2 Allegro non troppo Adagio non troppo Allegretto grazioso (Quasi Andantino) – Presto ma non assai Allegro con spirito Milli Reasürans Oda Orkestrası Çoğu solistlik kariyerlerini devam ettirmekte olan sanatçıların oluşturduğu Milli Reasürans Oda Orkestrası 1996 yılında kurulmuştur. İlk konserini 10 Nisan 1996 tarihinde veren Milli Reasürans Oda Orkestrası, kuruluşundan itibaren aralarında Gürer Aykal, Rengim Gökmen, Hakan Şensoy, Oğuzhan Kavruk, Ender Sakpınar, Cem Mansur,…",
-   "ticket_url": "https://biletinial.com/tr-tr/muzik/milli-reasurans-orkestrasi-30yil-konseri?cinemaBranchId=2302",
-   "image": "https://cdn.akmistanbul.gov.tr/other/milli-reasurans-oda-orkestrasi-30-yil-konseri-2-400x250-yatay.png"
-  },
-  {
-   "source": "akm",
-   "key": "dusbukey",
-   "title": "Düşbükey",
-   "url": "https://akmistanbul.gov.tr/tr/etkinlik/dusbukey",
-   "sessions": [
-    {
-     "start": "2026-12-14T00:00+03:00"
-    }
-   ],
-   "venue": "Atatürk Kültür Merkezi - Düşbükey",
-   "category_hint": "Sergi",
-   "description": "14 - 22 Aralık 2026 Ziyaret Saatleri: 12:00 - 20:00 Sanatçı: Hatice Altan, Yücel Erten Tiyatro yönetmeni Yücel Erten’in kırk yılı aşan rejilerinden doğan kolaj tasarımları, oyuncu Hatice Altan’ın fırçasıyla yağlıboya tablolara dönüştü. “Düşbükey” adlı sergi 14 Aralık’ta AKM’de açılıyor. Sergi, Yücel Erten’in 1983’te Ankara Devlet Tiyatrosu’nda sahnelediği Ak Tanrılar’dan 2012’deki Sezuan’ın İyi İnsanı’na uzanan rejilerinden yola çıkıyor. Erten, bu oyunların düşlerine sızan yansımalarından yola çıkan tasarımlar oluşturdu. Bahar Noktası’nda kervansaray avlusuna bir deve giriyor. Kafkas Tebeşir Dairesi’nde, kucağında bebeğiyle Gruşa’nın yanından bir lokomotif geçiyor, raylarda bir ceylan…",
-   "image": "https://cdn.akmistanbul.gov.tr/other/dusbukey-400x250-yatay.png",
-   "is_free": true
-  },
   {
    "source": "akm",
    "key": "lirik-ve-romantik-ezgiler",
@@ -1506,6 +1474,22 @@
    "ticket_url": "https://biletinial.com/tr-tr/muzik/tony-ann",
    "image": "https://cdn.akmistanbul.gov.tr/other/16-400x250-yatay.png",
    "duration_min": 90
+  },
+  {
+   "source": "akm",
+   "key": "dusbukey",
+   "title": "Düşbükey",
+   "url": "https://akmistanbul.gov.tr/tr/etkinlik/dusbukey",
+   "sessions": [
+    {
+     "start": "2026-12-14T00:00+03:00"
+    }
+   ],
+   "venue": "Atatürk Kültür Merkezi - Düşbükey",
+   "category_hint": "Sergi",
+   "description": "14 - 22 Aralık 2026 Ziyaret Saatleri: 12:00 - 20:00 Sanatçı: Hatice Altan, Yücel Erten Tiyatro yönetmeni Yücel Erten’in kırk yılı aşan rejilerinden doğan kolaj tasarımları, oyuncu Hatice Altan’ın fırçasıyla yağlıboya tablolara dönüştü. “Düşbükey” adlı sergi 14 Aralık’ta AKM’de açılıyor. Sergi, Yücel Erten’in 1983’te Ankara Devlet Tiyatrosu’nda sahnelediği Ak Tanrılar’dan 2012’deki Sezuan’ın İyi İnsanı’na uzanan rejilerinden yola çıkıyor. Erten, bu oyunların düşlerine sızan yansımalarından yola çıkan tasarımlar oluşturdu. Bahar Noktası’nda kervansaray avlusuna bir deve giriyor. Kafkas Tebeşir Dairesi’nde, kucağında bebeğiyle Gruşa’nın yanından bir lokomotif geçiyor, raylarda bir ceylan…",
+   "image": "https://cdn.akmistanbul.gov.tr/other/dusbukey-400x250-yatay.png",
+   "is_free": true
   }
  ]
 }

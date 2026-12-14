@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T19:39+03:00",
+ "fetched_at": "2026-12-14T04:53+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -929,7 +929,8 @@
     },
     {
      "start": "2026-12-16T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-17T20:00+03:00",
@@ -1110,7 +1111,8 @@
    "sessions": [
     {
      "start": "2026-12-20T15:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-27T15:00+03:00",
@@ -1298,8 +1300,7 @@
    "sessions": [
     {
      "start": "2026-12-23T20:00+03:00",
-     "venue": "Müze Gazhane Meydan Sahne",
-     "status": "tukendi"
+     "venue": "Müze Gazhane Meydan Sahne"
     },
     {
      "start": "2026-12-24T20:00+03:00",
