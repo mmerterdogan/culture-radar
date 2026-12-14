@@ -1,21 +1,21 @@
 {
- "fetched_at": "2026-12-14T09:30+03:00",
+ "fetched_at": "2026-12-14T20:58+03:00",
  "items": [
   {
    "source": "operabale",
-   "key": "pinokyoexe-3257|kadikoy belediyesi sureyya operasi",
-   "title": "PİNOKYO.EXE",
-   "url": "https://www.operabale.gov.tr/shows/pinokyoexe-3257",
+   "key": "opera-studio-kis-yolculugu-3379|kadikoy belediyesi sureyya operasi",
+   "title": "OPERA STUDIO - KIŞ YOLCULUĞU",
+   "url": "https://www.operabale.gov.tr/shows/opera-studio-kis-yolculugu-3379",
    "sessions": [
     {
-     "start": "2026-12-14T20:00+03:00"
+     "start": "2026-12-15T20:00+03:00"
     }
    ],
    "venue": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI",
-   "category_hint": "MDT",
-   "description": "YENİ BİR KARANLIK MASAL Pinokyo.exe. Çarpık Zamanlar İçin Bir Kukla İstanbul Devlet Opera ve Balesi - MDTistanbul, 2025-2026 sezonunda izleyiciyle buluşacak yeni prodüksiyonu 'Pinokyo.exe'nin prömiyerini 23 Ocak 2026 akşamı Kadıköy Belediyesi Süreyya Opera Sahnesi'nde gerçekleştiriyor. Erika Silgoner'ın koreografisini yaptığı 'Pinokyo.exe. Çarpık Zamanlar için Bir Kukla', Carlo Collodi'nin klasik hikâyesini teknolojik, gölgeli ve çağdaş bir dünyada yeniden kurguluyor. Yalnız günlerini eski bir televizyonun karşısında geçiren yaşlı bir adam ile ona getirilen gizemli 'sentetik çocuk' arasında doğan beklenmedik bağ, bambaşka bir evrenin kapılarını aralıyor. Devreler ve kodlanmış anılarla…",
+   "category_hint": "KONSER",
+   "description": "Opera Studio İstanbul'un genç sesleri, kışın dingin atmosferine operanın zengin dünyasında eşlik ediyor. Opera Stüdyo Projesi Genç Yeteneklerinin bir araya geldiği 'Kış Yolculuğu', opera ve operet repertuvarının seçkin eserlerinden oluşan özel bir konser programıyla sanatseverlerle buluşuyor. Mozart'ın zarif müzikal anlatımından Verdi'nin dramatik derinliğine, Puccini'nin lirik dünyasından Donizetti'nin bel canto geleneğine uzanan program; Gounod, Bizet, Çaykovski ve Johann Strauss II'un unutulmaz eserleriyle zenginleşiyor. Aşk, tutku, özlem ve yaşama sevincini konu alan eserler genç sanatçıların yorumlarıyla 15 Aralık 2026 Salı saat 20.00'de Kadıköy Belediyesi Süreyya Opera Sahnesi'nde…",
    "organizer": "İstanbul Devlet Opera ve Balesi",
-   "ticket_url": "https://biletinial.com/opera-bale/pinokyo-istanbul-dob"
+   "ticket_url": "https://biletinial.com/opera-bale/opera-studio-kis-yolculugu-istanbul-dob"
   }
  ]
 }

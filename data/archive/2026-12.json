@@ -742,5 +742,53 @@
   "date": "2026-12-13",
   "venue": "Online event",
   "url": "https://www.meetup.com/istanbul-english/events/317740771/"
+ },
+ {
+  "id": "11882738dae4",
+  "title": "Morning Meditation",
+  "category": "bilim.teknoloji",
+  "date": "2026-12-14",
+  "venue": "Online event",
+  "url": "https://www.meetup.com/inner-space-covent-garden/events/317352791/"
+ },
+ {
+  "id": "589100154ef1",
+  "title": "🌍 English Speaking Practice (Professional Host)",
+  "category": "sosyal.dil",
+  "date": "2026-12-14",
+  "venue": "Online event",
+  "url": "https://www.meetup.com/istanbul-english/events/317747033/"
+ },
+ {
+  "id": "6f5c63b61a36",
+  "title": "Yıldızların Altında Kültür Sanat | Konuk: Dr. Alparslan Babaoğlu",
+  "category": "dusunce.soylesi",
+  "date": "2026-12-14",
+  "venue": "Yıldız Teknik Üniversitesi - Tarihi Otağ-ı Hümayun",
+  "url": "https://www.yildiz.edu.tr/universite/ytu-etkinlik-takvimi/yildizlarin-altinda-kultur-sanat-konuk-dr-alparslan-babaoglu"
+ },
+ {
+  "id": "00cf427c1e3f",
+  "title": "İlham Veren Konuşmalar Serisi | Konuk: Millî voleybolcu Gizem Örge",
+  "category": "dusunce.soylesi",
+  "date": "2026-12-14",
+  "venue": "Yıldız Teknik Üniversitesi - Tarihi Hamam Kültür Merkezi",
+  "url": "https://www.yildiz.edu.tr/universite/ytu-etkinlik-takvimi/ilham-veren-konusmalar-serisi-konuk-milli-voleybolcu-gizem-orge"
+ },
+ {
+  "id": "bce0bcad730d",
+  "title": "Grace Board Games #5",
+  "category": "sosyal.oyun",
+  "date": "2026-12-14",
+  "venue": "Urfali İş Hanı",
+  "url": "https://www.meetup.com/table-talk-friends-board-games-communication/events/317810689/"
+ },
+ {
+  "id": "012e6d36d78b",
+  "title": "“BAYKAM on PICASSO” / Bir Başyapıtın Doğum ve İlk Adım Sancıları",
+  "category": "dusunce.soylesi",
+  "date": "2026-12-14",
+  "venue": "Çevrimiçi Platform – Zoom",
+  "url": "https://www.akbanksanat.com/etkinlik/baykam-on-picasso-bir-basyapitin-dogum-ve-ilk-adim-sancilari"
  }
 ]
