@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-14T20:58+03:00",
+ "fetched_at": "2026-12-15T10:37+03:00",
  "items": [
   {
    "source": "akm",
@@ -151,6 +151,22 @@
    "ticket_url": "https://biletinial.com/tr-tr/muzik/topragin-sesi-akm",
    "image": "https://cdn.akmistanbul.gov.tr/other/topragin-sesi-400x250-yatay.png",
    "duration_min": 80
+  },
+  {
+   "source": "akm",
+   "key": "fark-yok-sevgi-var",
+   "title": "Fark Yok, Sevgi Var",
+   "url": "https://akmistanbul.gov.tr/tr/etkinlik/fark-yok-sevgi-var",
+   "sessions": [
+    {
+     "start": "2026-12-17T00:00+03:00"
+    }
+   ],
+   "venue": "Atatürk Kültür Merkezi - Fark Yok, Sevgi Var",
+   "category_hint": "Sergi",
+   "description": "17 - 20 Aralık Ziyaret Saatleri: 11:00 - 18:00 Her fotoğrafın bir hikâyesi var. Bu karelerin hikâyesi, deklanşöre basılmadan önce başladı. 3 Aralık Dünya Engelliler Günü’nde başlayan fotoğrafçılık eğitimlerinin ardından otizmli fotoğrafçılarımız makinelerini ellerine aldı. İş dünyasından isimler ve toplumun farklı kesimlerinin sevdiği sanatçılar, onların objektifine poz verdi. Kimi bir gülüşü yakaladı, kimi içten bir bakışı. Her fotoğrafa, çekenle poz verenin birlikte geçirdiği güzel bir an sığdı. O gün tanışan, sohbet eden ve birlikte gülen insanlar olarak kendimize ne kadar çok ortak anı biriktirebildiğimizi gördük. ODEDDER olarak bu sergiyle otizm ve engellilik konusunda farkındalık…",
+   "image": "https://cdn.akmistanbul.gov.tr/other/fark-yok-sevgi-var-400x250-yatay.png",
+   "is_free": true
   },
   {
    "source": "akm",
@@ -351,6 +367,15 @@
     },
     {
      "start": "2026-12-26T14:00+03:00"
+    },
+    {
+     "start": "2027-01-03T12:00+03:00"
+    },
+    {
+     "start": "2027-01-10T12:00+03:00"
+    },
+    {
+     "start": "2027-01-17T12:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Hikaye Anlatıcılığı Ve Kukla Atölyesi",
@@ -368,6 +393,12 @@
    "sessions": [
     {
      "start": "2026-12-19T14:00+03:00"
+    },
+    {
+     "start": "2027-01-09T15:00+03:00"
+    },
+    {
+     "start": "2027-01-16T15:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Brezilya Ritimleri / Samba Dans Atölyesi",
@@ -391,6 +422,15 @@
     },
     {
      "start": "2026-12-26T13:00+03:00"
+    },
+    {
+     "start": "2027-01-03T13:00+03:00"
+    },
+    {
+     "start": "2027-01-10T13:00+03:00"
+    },
+    {
+     "start": "2027-01-17T13:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Hikaye Anlatıcılığı Ve Kukla Atölyesi",
