@@ -934,5 +934,21 @@
   "date": "2026-12-14",
   "venue": "Online event",
   "url": "https://www.meetup.com/istanbul-english/events/317753344/"
+ },
+ {
+  "id": "29f7b0309a71",
+  "title": "Go Business Summit",
+  "category": "diger",
+  "date": "2026-12-15",
+  "venue": "Yıldız Teknik Üniversitesi - Davutpaşa Kampüsü Kongre ve Kültür Merkezi",
+  "url": "https://www.yildiz.edu.tr/universite/ytu-etkinlik-takvimi/go-business-summit"
+ },
+ {
+  "id": "a336eb73e684",
+  "title": "🌍 English Speaking Practice (Professional Host)",
+  "category": "sosyal.dil",
+  "date": "2026-12-15",
+  "venue": "Online event",
+  "url": "https://www.meetup.com/istanbul-english/events/317760494/"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T10:37+03:00",
+ "fetched_at": "2026-12-15T15:47+03:00",
  "items": [
   {
    "source": "akm",
@@ -52,6 +52,18 @@
     },
     {
      "start": "2026-12-30T13:00+03:00"
+    },
+    {
+     "start": "2027-01-02T12:00+03:00"
+    },
+    {
+     "start": "2027-01-06T13:00+03:00"
+    },
+    {
+     "start": "2027-01-13T13:00+03:00"
+    },
+    {
+     "start": "2027-01-20T13:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Lego Ve Resimle Geleceği Tasarlıyorum",
@@ -81,6 +93,15 @@
     },
     {
      "start": "2026-12-30T15:00+03:00"
+    },
+    {
+     "start": "2027-01-02T15:00+03:00"
+    },
+    {
+     "start": "2027-01-09T15:00+03:00"
+    },
+    {
+     "start": "2027-01-16T15:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Ebru Atölyesi",
@@ -107,6 +128,21 @@
     },
     {
      "start": "2026-12-20T13:00+03:00"
+    },
+    {
+     "start": "2027-01-03T12:00+03:00"
+    },
+    {
+     "start": "2027-01-06T15:00+03:00"
+    },
+    {
+     "start": "2027-01-10T14:00+03:00"
+    },
+    {
+     "start": "2027-01-17T15:00+03:00"
+    },
+    {
+     "start": "2027-01-20T14:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Heykel Atölyesi",
@@ -126,6 +162,15 @@
     },
     {
      "start": "2026-12-30T14:00+03:00"
+    },
+    {
+     "start": "2027-01-03T13:00+03:00"
+    },
+    {
+     "start": "2027-01-10T16:00+03:00"
+    },
+    {
+     "start": "2027-01-17T14:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Suluboya İle Gölge Çalışması Atölyesi",
@@ -283,6 +328,12 @@
     },
     {
      "start": "2026-12-27T13:00+03:00"
+    },
+    {
+     "start": "2027-01-02T13:00+03:00"
+    },
+    {
+     "start": "2027-01-09T12:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Sihirli Fanus Atölyesi",
@@ -305,6 +356,18 @@
     },
     {
      "start": "2026-12-27T12:00+03:00"
+    },
+    {
+     "start": "2027-01-02T13:00+03:00"
+    },
+    {
+     "start": "2027-01-09T14:00+03:00"
+    },
+    {
+     "start": "2027-01-10T15:00+03:00"
+    },
+    {
+     "start": "2027-01-16T12:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Çizgi Roman Atölyesi",
@@ -325,6 +388,15 @@
     },
     {
      "start": "2026-12-26T13:00+03:00"
+    },
+    {
+     "start": "2027-01-02T12:00+03:00"
+    },
+    {
+     "start": "2027-01-09T13:00+03:00"
+    },
+    {
+     "start": "2027-01-16T13:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Anime Karakter Çizim Atölyesi",
@@ -348,6 +420,9 @@
     },
     {
      "start": "2026-12-27T15:00+03:00"
+    },
+    {
+     "start": "2027-01-16T12:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Hayalin Ritmi / Yaratıcı Drama",
@@ -448,6 +523,12 @@
    "sessions": [
     {
      "start": "2026-12-19T15:00+03:00"
+    },
+    {
+     "start": "2027-01-09T14:00+03:00"
+    },
+    {
+     "start": "2027-01-16T16:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Brezilya Ritimleri / Samba Dans Atölyesi",
@@ -468,6 +549,21 @@
     },
     {
      "start": "2026-12-26T15:00+03:00"
+    },
+    {
+     "start": "2027-01-02T14:00+03:00"
+    },
+    {
+     "start": "2027-01-02T16:00+03:00"
+    },
+    {
+     "start": "2027-01-09T14:00+03:00"
+    },
+    {
+     "start": "2027-01-16T14:00+03:00"
+    },
+    {
+     "start": "2027-01-16T16:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Ebru Atölyesi",
@@ -519,6 +615,18 @@
    "sessions": [
     {
      "start": "2026-12-19T16:00+03:00"
+    },
+    {
+     "start": "2027-01-02T16:00+03:00"
+    },
+    {
+     "start": "2027-01-02T17:00+03:00"
+    },
+    {
+     "start": "2027-01-16T13:00+03:00"
+    },
+    {
+     "start": "2027-01-16T14:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Piyano İle Tanışıyorum",
@@ -575,6 +683,9 @@
     },
     {
      "start": "2026-12-23T15:00+03:00"
+    },
+    {
+     "start": "2027-01-03T15:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Köpük Baskı Atölyesi",
@@ -592,6 +703,12 @@
    "sessions": [
     {
      "start": "2026-12-20T14:00+03:00"
+    },
+    {
+     "start": "2027-01-10T13:00+03:00"
+    },
+    {
+     "start": "2027-01-17T16:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Heykel Atölyesi",
@@ -612,6 +729,12 @@
     },
     {
      "start": "2026-12-27T15:00+03:00"
+    },
+    {
+     "start": "2027-01-03T16:00+03:00"
+    },
+    {
+     "start": "2027-01-10T16:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Minik Kuğular Bale Atölyesi",
@@ -714,6 +837,9 @@
     },
     {
      "start": "2026-12-27T14:00+03:00"
+    },
+    {
+     "start": "2027-01-10T15:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Çocuklar İçin Yaratıcı Dans Atölyesi",
@@ -906,6 +1032,12 @@
     },
     {
      "start": "2026-12-27T14:00+03:00"
+    },
+    {
+     "start": "2027-01-09T13:00+03:00"
+    },
+    {
+     "start": "2027-01-16T13:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Benim Manzaram / Dokulu Tuval Çalışması",
@@ -922,6 +1054,9 @@
    "sessions": [
     {
      "start": "2026-12-26T14:00+03:00"
+    },
+    {
+     "start": "2027-01-02T14:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Çaça Dans Atölyesi: Latin Ritimleri",
@@ -939,6 +1074,9 @@
    "sessions": [
     {
      "start": "2026-12-26T15:00+03:00"
+    },
+    {
+     "start": "2027-01-02T15:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Çaça Dans Atölyesi:Latin Ritimleri",
@@ -989,6 +1127,15 @@
    "sessions": [
     {
      "start": "2026-12-27T13:00+03:00"
+    },
+    {
+     "start": "2027-01-03T14:00+03:00"
+    },
+    {
+     "start": "2027-01-10T14:00+03:00"
+    },
+    {
+     "start": "2027-01-16T14:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Yaratıcı Yazarlık Atölyesi",
@@ -1228,6 +1375,23 @@
    "description": "Olena Şenol: Piyano İsmail Kaya: Viyolonsel Zafer Erdaş: Solist Rus ve Türk klasik müziğinin seçkin bestecilerinin eserlerinin yer aldığı anlatımlı bir konserimize tüm sanatseverleri bekliyoruz. Program; P.I.Tschaikowski: Mignon'un şarkısı P. I. Tschaikowski: Uzlaşma M.Glinka: Şüphe S. Rahmaninov: Aleko operası, Aleko Aria R. Korsakov: Sadko operası Vikingli'nin ariası M. Musorgski: Pire A. Saygun: Mavilim A. Saygun: Bozlak S. Yalçın: İstanbul Türküsü Y. Tura: Sevmek Nedir? Vsevolod Kuzmin: Sarı Gelin M. Sun: Çek Şarabı İ. Baran: Köroğlu",
    "ticket_url": "https://biletinial.com/tr-tr/muzik/turk-telekom-prime-kahve-konserleri-steplerden-bozkira-akm",
    "image": "https://cdn.akmistanbul.gov.tr/other/2-turk-telekom-kahve-konserleri-9-ocak-400x250-yatay.png"
+  },
+  {
+   "source": "akm",
+   "key": "modern-dans-atolyesi-rockn-roll-7-11",
+   "title": "Rock'n Roll / Modern Dans Atölyesi",
+   "url": "https://akmistanbul.gov.tr/tr/etkinlik/modern-dans-atolyesi-rockn-roll-7-11",
+   "sessions": [
+    {
+     "start": "2027-01-09T16:00+03:00"
+    }
+   ],
+   "venue": "Atatürk Kültür Merkezi - Rock'n Roll / Modern Dans Atölyesi",
+   "category_hint": "Çocuk",
+   "description": "Bu atölyede çocuklar, Rock’n Roll’un eğlenceli adımlarını öğrenirken hem ritim duygularını hem de grup uyumlarını geliştirirler. Dansın enerjisiyle özgüven kazanır, eğlenirken farkında olmadan sahne disiplini ve beden farkındalığı kazanırlar. Etkinlik İçeriği: • Isınma ve ritim çalışmaları • Temel Rock’n Roll adımları (tekli ve eşli denemeler) • Kısa koreografi öğrenimi Kazandırdıkları: • Ritim ve müzik algısını geliştirir • Duruş, denge ve koordinasyon becerilerini destekler • Takım çalışması ve sahne özgüveni kazandırır • 1950’ler müziğiyle kültürel farkındalık sağlar • Etkinlik öncesi kimlik kontrolü yapılmaktadır. • Etkinlik 7-11 yaş aralığı için uygun olup, 7 yaşını doldurmamış ve 11…",
+   "ticket_url": "https://biletinial.com/tr-tr/muzik/modern-dans-atolyesi-rockn-roll-8-11-yas-akm",
+   "image": "https://cdn.akmistanbul.gov.tr/other/2-modern-dans-atolyesi-rock-n-roll-400x25.png",
+   "duration_min": 45
   },
   {
    "source": "akm",
