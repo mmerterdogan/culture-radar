@@ -1,22 +1,6 @@
 {
- "fetched_at": "2026-12-15T15:47+03:00",
+ "fetched_at": "2026-12-16T01:06+03:00",
  "items": [
-  {
-   "source": "operabale",
-   "key": "opera-studio-kis-yolculugu-3379|kadikoy belediyesi sureyya operasi",
-   "title": "OPERA STUDIO - KIŞ YOLCULUĞU",
-   "url": "https://www.operabale.gov.tr/shows/opera-studio-kis-yolculugu-3379",
-   "sessions": [
-    {
-     "start": "2026-12-15T20:00+03:00"
-    }
-   ],
-   "venue": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI",
-   "category_hint": "KONSER",
-   "description": "Opera Studio İstanbul'un genç sesleri, kışın dingin atmosferine operanın zengin dünyasında eşlik ediyor. Opera Stüdyo Projesi Genç Yeteneklerinin bir araya geldiği 'Kış Yolculuğu', opera ve operet repertuvarının seçkin eserlerinden oluşan özel bir konser programıyla sanatseverlerle buluşuyor. Mozart'ın zarif müzikal anlatımından Verdi'nin dramatik derinliğine, Puccini'nin lirik dünyasından Donizetti'nin bel canto geleneğine uzanan program; Gounod, Bizet, Çaykovski ve Johann Strauss II'un unutulmaz eserleriyle zenginleşiyor. Aşk, tutku, özlem ve yaşama sevincini konu alan eserler genç sanatçıların yorumlarıyla 15 Aralık 2026 Salı saat 20.00'de Kadıköy Belediyesi Süreyya Opera Sahnesi'nde…",
-   "organizer": "İstanbul Devlet Opera ve Balesi",
-   "ticket_url": "https://biletinial.com/opera-bale/opera-studio-kis-yolculugu-istanbul-dob"
-  },
   {
    "source": "operabale",
    "key": "faust-1648|ataturk kultur merkezi turk telekom opera salonu",

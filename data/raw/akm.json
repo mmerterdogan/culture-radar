@@ -1,40 +1,6 @@
 {
- "fetched_at": "2026-12-15T15:47+03:00",
+ "fetched_at": "2026-12-16T01:06+03:00",
  "items": [
-  {
-   "source": "akm",
-   "key": "bir-cinarin-izinden-yucel-pasmakciya-vefa-konseri",
-   "title": "Bir Çınarın İzinden “Yücel Paşmakçı’ya Vefa Konseri”",
-   "url": "https://akmistanbul.gov.tr/tr/etkinlik/bir-cinarin-izinden-yucel-pasmakciya-vefa-konseri",
-   "sessions": [
-    {
-     "start": "2026-12-15T20:00+03:00"
-    }
-   ],
-   "venue": "Atatürk Kültür Merkezi - Bir Çınarın İzinden “Yücel Paşmakçı’ya Vefa Konseri”",
-   "category_hint": "Konser",
-   "description": "Türk halk müziğinin büyük duayeni; derlemeci, bağlama sanatçısı, koro şefi ve akademisyen Yücel Paşmakçı’yı saygı, sevgi ve minnetle anıyoruz. 1954 yılında İstanbul Radyosu’nda başlayan sanat yaşamı boyunca Anadolu’nun ezgilerini derleyip notaya alan Paşmakçı, Yurttan Sesler’den TRT’ye ve İTÜ Türk Musikisi Devlet Konservatuvarı’na uzanan çalışmalarıyla halk müziğimizin yaşatılmasına ve gelecek kuşaklara aktarılmasına büyük katkı sunmuştur. İstanbul Devlet Türk Halk Müziği Koromuz, Şef Uğur Kaya yönetiminde, kıymetli hocamızın aziz hatırası için hazırladığı bu vefa konserinde, onun iz bırakan derlemelerini seslendirecek. Bu anlamlı gecede sizleri de aramızda görmekten onur duyarız.…",
-   "ticket_url": "https://biletinial.com/tr-tr/muzik/bir-cinarin-izinden-yucel-pasmakciya-vefa-konseri-akm",
-   "image": "https://cdn.akmistanbul.gov.tr/other/bir-cinarin-izinden-yucel-pasmakciya-vefa-konseri-400x250-yatay.png",
-   "duration_min": 80
-  },
-  {
-   "source": "akm",
-   "key": "seb-i-arus-ozel-sema-mukabelesi",
-   "title": "Şeb-i Arûs Özel Semâ Mukâbelesi",
-   "url": "https://akmistanbul.gov.tr/tr/etkinlik/seb-i-arus-ozel-sema-mukabelesi",
-   "sessions": [
-    {
-     "start": "2026-12-15T20:00+03:00"
-    }
-   ],
-   "venue": "Atatürk Kültür Merkezi - Şeb-i Arûs Özel Semâ Mukâbelesi",
-   "category_hint": "Konser",
-   "description": "Postnişin: Mehmet Fatih ÇITLAK Sanat Yönetmeni: Yüce Gümüş İstanbul’da Şeb-i Arus Mevlevilik geleneğinin asırlardır yaşatılan mirası, İstanbul Meydan Meşkleri Topluluğu'nun icrasıyla Atatürk Kültür Merkezi'nde hayat buluyor. Mevlânâ Celâleddîn-i Rûmî'nin vefatını bir ayrılık değil, Hakk'a kavuşma olarak nitelendiren Şeb-i Arus anlayışı, yüzyıllar boyunca Mevlevi kültürünün en önemli sembollerinden biri olmuştur. Bu anlayış etrafında şekillenen Mevlevi mukabelesi ise musiki, sema ve kendine özgü merasim düzeniyle tasavvuf kültürünün en köklü gelenekleri arasında yer almaktadır. İstanbul Meydan Meşkleri Topluluğu, 15 Aralık Salı günü saat 20.00'de AKM Türk Telekom Opera Salonu'nda…",
-   "ticket_url": "https://biletinial.com/tr-tr/muzik/seb-i-arus-ozel-sema-mukabelesi-akm",
-   "image": "https://cdn.akmistanbul.gov.tr/other/seb-i-arus-ozel-sema-mukabelesi-400x250-yatay.png",
-   "duration_min": 75
-  },
   {
    "source": "akm",
    "key": "lego-ve-resimle-hikaye-ve-masal-anlaticiligi-guzel-dusun-guzellikler-yayilsin 4-7",
@@ -581,6 +547,24 @@
    "sessions": [
     {
      "start": "2026-12-19T15:00+03:00"
+    },
+    {
+     "start": "2027-01-02T14:00+03:00"
+    },
+    {
+     "start": "2027-01-03T16:00+03:00"
+    },
+    {
+     "start": "2027-01-09T12:00+03:00"
+    },
+    {
+     "start": "2027-01-13T14:00+03:00"
+    },
+    {
+     "start": "2027-01-17T14:00+03:00"
+    },
+    {
+     "start": "2027-01-20T15:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Minik Eller Ukulele İle Tanışıyor",
@@ -598,6 +582,18 @@
    "sessions": [
     {
      "start": "2026-12-19T16:00+03:00"
+    },
+    {
+     "start": "2027-01-02T13:00+03:00"
+    },
+    {
+     "start": "2027-01-03T15:00+03:00"
+    },
+    {
+     "start": "2027-01-09T13:00+03:00"
+    },
+    {
+     "start": "2027-01-17T15:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Minik Yogiler / Yoga Atölyesi",
@@ -685,7 +681,13 @@
      "start": "2026-12-23T15:00+03:00"
     },
     {
-     "start": "2027-01-03T15:00+03:00"
+     "start": "2027-01-03T14:00+03:00"
+    },
+    {
+     "start": "2027-01-10T13:00+03:00"
+    },
+    {
+     "start": "2027-01-17T13:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Köpük Baskı Atölyesi",
@@ -758,6 +760,15 @@
     },
     {
      "start": "2026-12-27T13:00+03:00"
+    },
+    {
+     "start": "2027-01-03T13:00+03:00"
+    },
+    {
+     "start": "2027-01-10T15:00+03:00"
+    },
+    {
+     "start": "2027-01-17T13:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Sesimi ve Müzik Yeteneğimi Keşfediyorum",
@@ -778,6 +789,15 @@
     },
     {
      "start": "2026-12-27T15:00+03:00"
+    },
+    {
+     "start": "2027-01-03T16:00+03:00"
+    },
+    {
+     "start": "2027-01-10T16:00+03:00"
+    },
+    {
+     "start": "2027-01-17T16:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Müziğin Kalbine Yolculuk / Oyun ve Ritim Atölyesi",
@@ -817,6 +837,15 @@
     },
     {
      "start": "2026-12-27T14:00+03:00"
+    },
+    {
+     "start": "2027-01-03T14:00+03:00"
+    },
+    {
+     "start": "2027-01-10T14:00+03:00"
+    },
+    {
+     "start": "2027-01-17T15:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Sesim Benim Enstürmanım / Ebeveyn Katılımlı Atölye",
@@ -866,6 +895,9 @@
     },
     {
      "start": "2026-12-27T17:00+03:00"
+    },
+    {
+     "start": "2027-01-17T16:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Cam Boncuk Atölyesi",
@@ -886,6 +918,9 @@
     },
     {
      "start": "2026-12-27T16:00+03:00"
+    },
+    {
+     "start": "2027-01-03T15:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Ritim, Ses ve Hareket / Yaratıcı Müzik Atölyesi",
@@ -906,6 +941,15 @@
     },
     {
      "start": "2026-12-27T17:00+03:00"
+    },
+    {
+     "start": "2027-01-03T17:00+03:00"
+    },
+    {
+     "start": "2027-01-10T17:00+03:00"
+    },
+    {
+     "start": "2027-01-17T17:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Ebeveyn-Çocuk Müzik Atölyesi",
@@ -1265,6 +1309,35 @@
   },
   {
    "source": "akm",
+   "key": "kopuk-baski-atolyesi-4-6",
+   "title": "Köpük Baskı Atölyesi",
+   "url": "https://akmistanbul.gov.tr/tr/etkinlik/kopuk-baski-atolyesi-4-6",
+   "sessions": [
+    {
+     "start": "2027-01-03T15:00+03:00"
+    },
+    {
+     "start": "2027-01-06T14:00+03:00"
+    },
+    {
+     "start": "2027-01-10T12:00+03:00"
+    },
+    {
+     "start": "2027-01-13T15:00+03:00"
+    },
+    {
+     "start": "2027-01-17T12:00+03:00"
+    }
+   ],
+   "venue": "Atatürk Kültür Merkezi - Köpük Baskı Atölyesi",
+   "category_hint": "Çocuk",
+   "description": "Bu atölyede çocuklar, köpük baskı tekniğini kullanarak kendi özgün desen ve kompozisyonlarını oluşturacaklardır. Öncelikle köpük yüzeylere kalem yardımıyla çeşitli çizimler yapılacak, ardından bu yüzeyler boyanarak kâğıda baskı alınacaktır. Her baskıda farklı dokular ve sürpriz desenler ortaya çıkarak çocukların yaratıcılıklarını keşfetmeleri desteklenecektir. Atölye süresince katılımcılar baskı sanatının temel mantığını deneyimleyecek, tekrar eden desenler oluşturmayı öğrenecek ve renklerin uyumunu keşfedeceklerdir. İnce motor becerileri, el-göz koordinasyonu, dikkat ve planlama becerileri gelişirken; özgün tasarımlar üretmenin keyfini yaşayacaklardır. Atölye Kazanımları: Baskı sanatının…",
+   "ticket_url": "https://biletinial.com/tr-tr/muzik/kopuk-baski-atolyesi-yas-grubu-4-6-akm",
+   "image": "https://cdn.akmistanbul.gov.tr/other/4-6-kopuk-baski-atolyesi-400x25.png",
+   "duration_min": 45
+  },
+  {
+   "source": "akm",
    "key": "destanlarin-dansi",
    "title": "Destanların Dansı",
    "url": "https://akmistanbul.gov.tr/tr/etkinlik/destanlarin-dansi",
@@ -1459,6 +1532,23 @@
    "ticket_url": "https://biletinial.com/tr-tr/muzik/turk-telekom-prime-kahve-konserleri-can-sakkaoglu-piyano-resitali-akm",
    "image": "https://cdn.akmistanbul.gov.tr/other/turk-telekom-kahve-konserleri-16-ocak-400x250-yatay.png",
    "duration_min": 60
+  },
+  {
+   "source": "akm",
+   "key": "sesimi-ve-muzik-yetenegimi-kesfediyorum-6-9",
+   "title": "Sesimi ve Müzik Yeteneğimi Keşfediyorum",
+   "url": "https://akmistanbul.gov.tr/tr/etkinlik/sesimi-ve-muzik-yetenegimi-kesfediyorum-6-9",
+   "sessions": [
+    {
+     "start": "2027-01-17T14:00+03:00"
+    }
+   ],
+   "venue": "Atatürk Kültür Merkezi - Sesimi ve Müzik Yeteneğimi Keşfediyorum",
+   "category_hint": "Çocuk",
+   "description": "Atölye de çocuklarımız doğru ve güzel şarkı söyleme tekniklerini öğrenerek kendi seslerini keşfederken, ritim, duyum, nefes, heyecan kontrolü ve odaklanmalarını da geliştirecekler. Ayrıca doğru konuşma tekniklerini öğrenirken diksiyon eğitimiyle ilk kez tanışacaklar. Şarkı söylemenin aslında müzikli konuşma olduğunu, doğru yerden konuşmanın ne kadar önemli olduğunu ilk kez eğlenerek deneyimleyecekler. İçerik: * Doğru yerden şarkı söylemek ve doğru yerden konuşmak için gerekli olan tüm kas sistemini nasıl çalıştıracağını öğrenmek * Nefes tekniğini ve postür ( dik duruş) öğrenmek * Kendi ses rengiyle tanışmak ve daha güzel şarkı söylemek * Müzik cümlelerini algılamak, * Şarkı söylerken doğru…",
+   "ticket_url": "https://biletinial.com/tr-tr/muzik/sesimi-ve-muzik-yetenegimi-kesfediyorum-6-9-akm",
+   "image": "https://cdn.akmistanbul.gov.tr/other/sesimi-ve-muzik-yetenegimi-kesfediyorum-6-9-400x25.png",
+   "duration_min": 45
   },
   {
    "source": "akm",
