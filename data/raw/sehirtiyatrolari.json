@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T22:55+03:00",
+ "fetched_at": "2026-12-17T02:06+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -829,7 +829,8 @@
     },
     {
      "start": "2026-12-19T15:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-19T20:00+03:00",
