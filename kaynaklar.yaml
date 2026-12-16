@@ -58,3 +58,4 @@ kaynaklar:
   instagram:    {ad: "Instagram / Facebook / LinkedIn etkinlikleri", url: "https://www.instagram.com/", modul: false, durum: "Hesapsız ve kullanım koşullarına uygun toplu okuma yok; kapsam dışı."}
   reddit:       {ad: "Reddit r/istanbul ve Discord/Telegram grupları", url: "https://www.reddit.com/r/istanbul/", modul: false, durum: "Topluluk keşfi routine'i web aramasıyla bakar."}
   luma:         {ad: "Luma İstanbul", url: "https://luma.com/istanbul", modul: false, durum: "Herkese açık HTML liste (başlık, tarih, mekân, düzenleyen); RSS/iCal/API bağlantısı yok, etkinlik ekleme girişli. Topluluk ve girişim etkinlikleri için aday."}
+  kommunity:    {ad: "Kommunity", url: "https://kommunity.com/", modul: false, durum: "Topluluk etkinlik platformu (ör. kitap kulüpleri); ana sayfada İstanbul listesi görünmedi, RSS/iCal/API bağlantısı yok. Topluluk sayfaları herkese açık; keşif için aday (2026-12-16)."}
