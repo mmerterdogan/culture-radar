@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T07:44+03:00",
+ "fetched_at": "2026-12-16T10:43+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -159,7 +159,8 @@
     },
     {
      "start": "2026-12-17T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-18T20:00+03:00",
@@ -915,7 +916,8 @@
     },
     {
      "start": "2026-12-18T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-19T15:00+03:00",
@@ -955,13 +957,11 @@
     },
     {
      "start": "2026-12-19T15:00+03:00",
-     "venue": "Ümraniye Sahnesi",
-     "status": "tukendi"
+     "venue": "Ümraniye Sahnesi"
     },
     {
      "start": "2026-12-19T20:00+03:00",
-     "venue": "Ümraniye Sahnesi",
-     "status": "tukendi"
+     "venue": "Ümraniye Sahnesi"
     }
    ],
    "venue": "Ümraniye Sahnesi",
@@ -1189,7 +1189,8 @@
     },
     {
      "start": "2026-12-26T15:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-26T20:00+03:00",

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T07:44+03:00",
+ "fetched_at": "2026-12-16T10:43+03:00",
  "items": [
   {
    "source": "akm",
@@ -109,6 +109,9 @@
     },
     {
      "start": "2027-01-20T14:00+03:00"
+    },
+    {
+     "start": "2027-01-09T17:00+03:00"
     }
    ],
    "venue": "Atatürk Kültür Merkezi - Heykel Atölyesi",
@@ -954,7 +957,7 @@
    ],
    "venue": "Atatürk Kültür Merkezi - Ebeveyn-Çocuk Müzik Atölyesi",
    "category_hint": "Çocuk",
-   "description": "Ebeveyn Çocuk Müzik Atölyesi Ritim, hareket ve oyunu merkeze alan bu atölye; çocukların ve ebeveynlerin içsel yaratıcılıklarını özgürce sergileyebilecekleri dinamik bir alan sunar. Müziğin bedensel bir deneyime dönüştüğü bu eğlenceli yolculukta çocuklar ile ebeveynleri ortak bir ritimde buluşarak aralarındaki bağı derinleştirir ve grup içerisinde uyumla var olmanın keyifli yollarını keşfederler. • Ebeveyn çocuk atölyelerinde sadece 1 adet bilet alınması yeterlidir. • Etkinlik öncesi kimlik kontrolü yapılmaktadır. • Etkinlik 3-5 yaş aralığı için uygun olup, 3 yaşını doldurmamış ve 5 yaşından büyük çocuklar etkinliğe alınmayacaktır. • Etkinlikte belirtilen yaş aralığında yaşı uygun olmayan…",
+   "description": "Ebeveyn Çocuk Müzik Atölyesi Ritim, hareket ve oyunu merkeze alan bu atölye; çocukların ve ebeveynlerin içsel yaratıcılıklarını özgürce sergileyebilecekleri dinamik bir alan sunar. Müziğin bedensel bir deneyime dönüştüğü bu eğlenceli yolculukta çocuklar ile ebeveynleri ortak bir ritimde buluşarak aralarındaki bağı derinleştirir ve grup içerisinde uyumla var olmanın keyifli yollarını keşfederler. • Ebeveyn çocuk atölyelerinde sadece 1 adet bilet alınması yeterlidir. • Etkinlik öncesi kimlik kontrolü yapılmaktadır. • Etkinlik 3-4 yaş aralığı için uygun olup, 3 yaşını doldurmamış ve 4 yaşından büyük çocuklar etkinliğe alınmayacaktır. • Etkinlikte belirtilen yaş aralığında yaşı uygun olmayan…",
    "ticket_url": "https://biletinial.com/tr-tr/muzik/ebeveyn-cocuk-muzik-atolyesi-yas-grubu-3-4-akm",
    "image": "https://cdn.akmistanbul.gov.tr/other/1-ebeveyn-cocuk-muzik-atolyesi-400x25.png",
    "duration_min": 45
@@ -1338,6 +1341,23 @@
   },
   {
    "source": "akm",
+   "key": "ebeveyn-cocuk-ritim-ve-dans-atolyesi-3-5",
+   "title": "Ebeveyn Çocuk Ritim ve Dans Atölyesi",
+   "url": "https://akmistanbul.gov.tr/tr/etkinlik/ebeveyn-cocuk-ritim-ve-dans-atolyesi-3-5",
+   "sessions": [
+    {
+     "start": "2027-01-03T17:00+03:00"
+    }
+   ],
+   "venue": "Atatürk Kültür Merkezi - Ebeveyn Çocuk Ritim ve Dans Atölyesi",
+   "category_hint": "Çocuk",
+   "description": "Yaratıcı dans atölyesi, çocukların sevdiği güncel müzikler eşliğinde basit hareket kombinasyonları ve dans cümlelerini doğaçlama ve hayal güçleri ile birleştirerek, sanat ve eğlence yolu ile zihinsel ve fiziksel gelişimlerini destekleyen bir atölyedir.. • Ebeveyn çocuk atölyelerinde 1 adet bilet alınması yeterlidir. • Etkinlik öncesi kimlik kontrolü yapılmaktadır. • Etkinlik 3-5 yaş aralığı için uygun olup, 3 yaşını doldurmamış ve 5 yaşından büyük çocuklar etkinliğe alınmayacaktır. • Etkinlikte belirtilen yaş aralığında yaşı uygun olmayan misafirlerimiz etkinliğe giriş yapamayacaktır. Satın alınan biletlerde iptal ve iade etkinlik saatinden 48 saat öncesine kadar yapılabilmektedir.",
+   "ticket_url": "https://biletinial.com/tr-tr/muzik/ebeveyn-cocuk-ritim-ve-dans-atolyesi-yas-grubu-3-5-akm",
+   "image": "https://cdn.akmistanbul.gov.tr/other/ebeveyn-cocuk-ritim-ve-dans-atolyesi-400x25.png",
+   "duration_min": 45
+  },
+  {
+   "source": "akm",
    "key": "destanlarin-dansi",
    "title": "Destanların Dansı",
    "url": "https://akmistanbul.gov.tr/tr/etkinlik/destanlarin-dansi",
@@ -1502,6 +1522,22 @@
   },
   {
    "source": "akm",
+   "key": "kayahan-sarkilarla-yazilan-bir-hayat",
+   "title": "KAYAHAN \"ŞARKILARLA YAZILAN BİR HAYAT\"",
+   "url": "https://akmistanbul.gov.tr/tr/etkinlik/kayahan-sarkilarla-yazilan-bir-hayat",
+   "sessions": [
+    {
+     "start": "2027-01-12T20:00+03:00"
+    }
+   ],
+   "venue": "Atatürk Kültür Merkezi - KAYAHAN \"ŞARKILARLA YAZILAN BİR HAYAT\"",
+   "category_hint": "Konser",
+   "description": "Sanat Yönetmeni: Bora Kayalar Sanat Yönetmen Yardımcısı: Emre Merallı Solistler: Ezgi Eyüboğlu, Mehmet Kılınç, İrem Sağer Misafir Sanatçı: Fatma Turgut Kayahan, şarkılarında sevgiyi, özlemi, umudu ve hayatın en yalın hâllerini anlatırken, milyonların ortak duygularına ses oldu. Zamana meydan okuyan eserleriyle yalnızca müziğimize değil, hayatlarımıza da iz bıraktı. Kayahan'ın notalara dönüşen hikâyesini ve müzik geçmişini anacağımız bu özel saygı gecesinde solistlerimiz Ezgi Eyüboğlu, İrem Sağer ve Mehmet Kılınç. Gecenin misafir sanatçısı, Türk rock müziğinin güçlü sesi Fatma Turgut",
+   "image": "https://cdn.akmistanbul.gov.tr/other/kayahan-sarkilarla-yazilan-bir-hayat-400x250-yatay.png",
+   "duration_min": 90
+  },
+  {
+   "source": "akm",
    "key": "yola-talip-ol-davut-sulariye-saygiyla",
    "title": "Yola Talip Ol “Davut Sulari’ye Saygıyla”",
    "url": "https://akmistanbul.gov.tr/tr/etkinlik/yola-talip-ol-davut-sulariye-saygiyla",
@@ -1515,6 +1551,21 @@
    "description": "Solist: Çiğdem Elmas Sunum: Aynur Can Konuk Sanatçı: Öznur Ağbaba Proje Koordinatörü: Kenan Elmas Yol ulusu bir bilge, âşıklık geleneğinin Evliyâ Çelebisi’dir Âşık Davut Sulari. Tanışık olmadığı kültürler ve dillerde geleneklerle batındaki bilinmeyen gerçekleri sazına ve sözüne dökmüş hakikat eridir. Sulari’nin sesi Anadolu’nun kadim inançlarının ve tasavvufun birleşimidir. Alevi-Bektaşi inancının en önemli temsilcisi ve yol bilgesi Âşık Davut Sulari’nin gönül defterinden seçilmiş farklı ezgilerini, İstanbul Devlet Türk Halk Müziği Korosu ses sanatçısı Çiğdem Elmas’tan dinleyeceğimiz bu yolculukta sizlerle olmaktan mutluluk duyarız.",
    "ticket_url": "https://biletinial.com/tr-tr/muzik/yola-talip-ol-davut-sulariye-saygiyla-akm",
    "image": "https://cdn.akmistanbul.gov.tr/other/yola-talip-ol-400x250-yatay.png"
+  },
+  {
+   "source": "akm",
+   "key": "istanbul-devlet-senfoni-orkestrasi-denizbank-konserleri-tutku-ve-guc",
+   "title": "İstanbul Devlet Senfoni Orkestrası DenizBank Konserleri Tutku ve Güç",
+   "url": "https://akmistanbul.gov.tr/tr/etkinlik/istanbul-devlet-senfoni-orkestrasi-denizbank-konserleri-tutku-ve-guc",
+   "sessions": [
+    {
+     "start": "2027-01-15T20:00+03:00"
+    }
+   ],
+   "venue": "Atatürk Kültür Merkezi - İstanbul Devlet Senfoni Orkestrası DenizBank Konserleri Tutku ve Güç",
+   "category_hint": "Konser",
+   "description": "Şef : Anna Raki̇ti̇na Soli̇st: Ki̇an Soltani̇ (Vi̇yolonsel) Program: S.Prokofi̇ev Senfoni̇ Konçertant Op.125 Ara A.Dvorak Senfoni̇ No.7 Re Mi̇nör Op.70 İstanbul Devlet Senfoni Orkestrası DenizBank Konserleri’nde bu hafta, S. Prokofiev’in çello virtüözü M. Rostropovich ile bir eseri üzerinde yaptığı revizyonlar sonucu ortaya çıkan Senfoni Konçertant adlı yapıtını, İran asıllı Avusturyalı çellist Kian Soltani’nin yorumuyla dinleyeceğiz. Konserin ikinci yarısında ise genç ve başarılı şef Anna Rakitina yönetimindeki orkestramız, A. Dvořák’ın en melankolik senfonisi olarak değerlendirilen Yedinci Senfonisi’nin seslendirecek.",
+   "image": "https://cdn.akmistanbul.gov.tr/other/istanbul-devlet-senfoni-orkestrasi-denizbank-konserleri-15-ocak-400x250-yatay.png"
   },
   {
    "source": "akm",
@@ -1670,6 +1721,21 @@
    "ticket_url": "https://www.bubilet.com.tr/istanbul/etkinlik/wicked-the-musical",
    "image": "https://cdn.akmistanbul.gov.tr/other/wicked-the-musical-400x250-yatay.png",
    "duration_min": 45
+  },
+  {
+   "source": "akm",
+   "key": "istanbul-devlet-senfoni-orkestrasi-denizbank-konserleri-zamanlar-arasinda",
+   "title": "İstanbul Devlet Senfoni Orkestrası DenizBank Konserleri Zamanlar Arasında",
+   "url": "https://akmistanbul.gov.tr/tr/etkinlik/istanbul-devlet-senfoni-orkestrasi-denizbank-konserleri-zamanlar-arasinda",
+   "sessions": [
+    {
+     "start": "2027-01-29T20:00+03:00"
+    }
+   ],
+   "venue": "Atatürk Kültür Merkezi - İstanbul Devlet Senfoni Orkestrası DenizBank Konserleri Zamanlar Arasında",
+   "category_hint": "Konser",
+   "description": "Şef : Di̇onysi̇os Grammenos Soli̇st: Quatuor Arod Program : J.Adam, Absolute Jest Ara W.A.Mozart, Orkestra için Serenad No. 9 Re Major, K.320 “Posthorn” İstanbul Devlet Senfoni Orkestrası DenizBank Konserleri’nde bu hafta dinleyicileri oldukça renkli bir repertuvar bekliyor. 2013 yılında Fransa’da kurulan genç ve dinamik bir klasik müzik topluluğu olan Quatuor Arod Yaylı Çalgılar Dörtlüsü sahnedeyken yükselen enerjiyi hissetmemek imkânsız… Dörtlü, Amerikalı besteci J. Adams’ın, L.v.Beethoven'ın senfonilerive geç dönem yaylı kuartetlerinin scherzo temalarından yola çıkarak bestelediği Absolute Jest adlı eserini yorumlayacak. Konserimizin ikinci yarısında ise Yunan şef Dionysios Grammenos…",
+   "is_free": true
   },
   {
    "source": "akm",
