@@ -1118,5 +1118,149 @@
   "date": "2026-12-16",
   "venue": "Online event",
   "url": "https://www.meetup.com/istanbul-english/events/317773669/"
+ },
+ {
+  "id": "64f609638780",
+  "title": "📢 Discovery Day \"Cloud Practitioner Essentials\"",
+  "category": "bilim.teknoloji",
+  "date": "2026-12-16",
+  "venue": "Online event",
+  "url": "https://www.meetup.com/aws-egitim-training-group-turkey/events/317786982/"
+ },
+ {
+  "id": "b3d40bec6f72",
+  "title": "Learning C++: Getting the Job vs. Doing the Job",
+  "category": "bilim.teknoloji",
+  "date": "2026-12-16",
+  "venue": "Online event",
+  "url": "https://www.meetup.com/meeting-cpp-online/events/317556589/"
+ },
+ {
+  "id": "73a42043e388",
+  "title": "Edebiyat Rotası",
+  "category": "dusunce.edebiyat",
+  "date": "2026-12-16",
+  "venue": "BlackBox",
+  "url": "https://issanat.com.tr/etkinlik/edebiyat-rotasi-9/"
+ },
+ {
+  "id": "b80accc11716",
+  "title": "Kitap Lansmanı ve Söyleşi: Bize Yalan Söylediler: Mimarlıkta Emek Üzerine",
+  "category": "dusunce.soylesi",
+  "date": "2026-12-16",
+  "venue": "Salt Galata",
+  "url": "https://saltonline.org/tr/kitap-lansmani-ve-soylesi-bize-yalan-soylediler-mimarlikta-emek-uzerine-3131"
+ },
+ {
+  "id": "07657e37e4c2",
+  "title": "Sunum-Performans: Hung Tongue [Bela Dili] Slavs and Tatars",
+  "category": "sahne.performans",
+  "date": "2026-12-16",
+  "venue": "Salt Beyoğlu",
+  "url": "https://saltonline.org/tr/sunum-performans-hung-tongue-bela-dili-slavs-and-tatars-3129"
+ },
+ {
+  "id": "7a60252d6fab",
+  "title": "Agentic Talks Vol. 21",
+  "category": "bilim.teknoloji",
+  "date": "2026-12-16",
+  "venue": "Online event",
+  "url": "https://www.meetup.com/agentic-talks-the-new-paradigm/events/317739817/"
+ },
+ {
+  "id": "78cd233b4fbe",
+  "title": "Language Exchange in Kadikoy",
+  "category": "sosyal.dil",
+  "date": "2026-12-16",
+  "venue": "Rock’n Rolla Gastro Pub",
+  "url": "https://www.meetup.com/istanbul-socialising-networking-group/events/317777563/"
+ },
+ {
+  "id": "4532368e8c44",
+  "title": "Language Exchange in Umraniye",
+  "category": "sosyal.dil",
+  "date": "2026-12-16",
+  "venue": "Atolye Aposkal",
+  "url": "https://www.meetup.com/marmaray-meetups/events/317777699/"
+ },
+ {
+  "id": "dcfed84a5ad6",
+  "title": "SPEAK EASY | Istanbul’s Weekly Language & Culture Night",
+  "category": "sahne.dogaclama",
+  "date": "2026-12-16",
+  "venue": "Rock’n Rolla Gastro Pub",
+  "url": "https://www.meetup.com/speakeasy-istanbul/events/317165831/"
+ },
+ {
+  "id": "7b129bc390ea",
+  "title": "Birlikte Üretmek Üzerine Konuşmak — Genel Buluşma -3-",
+  "category": "dusunce.soylesi",
+  "date": "2026-12-16",
+  "venue": "Netywork [Club, Hub, Studio]",
+  "url": "https://www.meetup.com/joinnetywork/events/317632694/"
+ },
+ {
+  "id": "499cd78ff143",
+  "title": "Turkish Food & Culture Pub Quiz w/ Sofra the Game",
+  "category": "sosyal.oyun",
+  "date": "2026-12-16",
+  "venue": "Yabangee Base Cihangir Pub & Cafe",
+  "url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/events/317790478/"
+ },
+ {
+  "id": "c867db1dcfad",
+  "title": "**A NOSTALGIC VINYL NIGHT FEATURING FERDİ ÖZBEĞEN** 🎶",
+  "category": "sosyal.bulusma",
+  "date": "2026-12-16",
+  "venue": "InterNations Istanbul",
+  "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317811453/"
+ },
+ {
+  "id": "002ef2ba4aeb",
+  "title": "CRR Symphony Orchestra Feat Sax Solo",
+  "category": "muzik.klasik",
+  "date": "2026-12-16",
+  "venue": "InterNations Istanbul",
+  "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317806268/"
+ },
+ {
+  "id": "de46ce9c079e",
+  "title": "DEAR NEW YEAR: ÖNER KARAÇUHA QUARTET FEAT DİPNOT",
+  "category": "muzik.klasik",
+  "date": "2026-12-16",
+  "venue": "Zorlu PSM - VESTEL AMFİ",
+  "url": "https://www.zorlupsm.com/etkinlikler/dear-new-year-oner-karacuha-quartet-feat-dipnot"
+ },
+ {
+  "id": "2c7d5ae1cba1",
+  "title": "Istanbul Internationals Day & Night: Coffee, Drinks & Connections",
+  "category": "sosyal.bulusma",
+  "date": "2026-12-16",
+  "venue": "Yabangee Base Cihangir Pub & Cafe",
+  "url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/events/317591206/"
+ },
+ {
+  "id": "671a3c718b60",
+  "title": "THE CLUB ISTANBUL | International Social Community",
+  "category": "sosyal.bulusma",
+  "date": "2026-12-16",
+  "venue": "Istanbul",
+  "url": "https://www.meetup.com/the-club-connect-share-explore-enjoy-repeat/events/317595727/"
+ },
+ {
+  "id": "b0f22d0686ee",
+  "title": "Toprağın Sesi",
+  "category": "sahne.dans",
+  "date": "2026-12-16",
+  "venue": "Atatürk Kültür Merkezi - Toprağın Sesi",
+  "url": "https://akmistanbul.gov.tr/tr/etkinlik/topragin-sesi"
+ },
+ {
+  "id": "54157850047d",
+  "title": "🌍Founders for Founders (F4F): Meetup for Entrepreneurs",
+  "category": "bilim.girisim",
+  "date": "2026-12-16",
+  "venue": "Online event",
+  "url": "https://www.meetup.com/istanbul-english/events/317778111/"
  }
 ]

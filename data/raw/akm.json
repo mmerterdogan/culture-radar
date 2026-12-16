@@ -1,23 +1,6 @@
 {
- "fetched_at": "2026-12-16T16:44+03:00",
+ "fetched_at": "2026-12-16T22:54+03:00",
  "items": [
-  {
-   "source": "akm",
-   "key": "topragin-sesi",
-   "title": "Toprağın Sesi",
-   "url": "https://akmistanbul.gov.tr/tr/etkinlik/topragin-sesi",
-   "sessions": [
-    {
-     "start": "2026-12-16T20:00+03:00"
-    }
-   ],
-   "venue": "Atatürk Kültür Merkezi - Toprağın Sesi",
-   "category_hint": "Dans",
-   "description": "Sanat Yönetmeni: Feryal Sadıkoğlu “Toprağın Sesi”, Anadolu halk danslarını lirik bir sahne anlatımıyla buluşturan disiplinlerarası bir projedir. Eserde toprak; duyan, saklayan ve anlatan bir varlık olarak ele alınır. Adımlar ve ritimler, geçmişten bugüne uzanan izlere dönüşür ve bu kadim hafızayı sahneye taşır. Hayatın döngüsü; emek, üretim, göç ve paylaşım temalarıyla sahnede karşılık bulur. Farklı yörelere ait danslar, bu döngü içinde birleşerek ortak bir anlatı kurar ve insan ile toprak arasındaki bağı görünür kılar. Geleneksel halk dansları, lirik ara sahnelerle bütünleşerek hem korunur hem de çağdaş bir yorumla yeniden hayat bulur. “Toprağın Sesi”, kültürel mirası yalnızca hatırlatmayı…",
-   "ticket_url": "https://biletinial.com/tr-tr/muzik/topragin-sesi-akm",
-   "image": "https://cdn.akmistanbul.gov.tr/other/topragin-sesi-400x250-yatay.png",
-   "duration_min": 80
-  },
   {
    "source": "akm",
    "key": "fark-yok-sevgi-var",

@@ -1,36 +1,6 @@
 {
- "fetched_at": "2026-12-16T16:44+03:00",
+ "fetched_at": "2026-12-16T22:55+03:00",
  "items": [
-  {
-   "source": "salt",
-   "key": "sunum-performans-hung-tongue-bela-dili-slavs-and-tatars-3129",
-   "title": "Sunum-Performans: Hung Tongue [Bela Dili] Slavs and Tatars",
-   "url": "https://saltonline.org/tr/sunum-performans-hung-tongue-bela-dili-slavs-and-tatars-3129",
-   "sessions": [
-    {
-     "start": "2026-12-16T18:30+03:00"
-    }
-   ],
-   "venue": "Salt Beyoğlu",
-   "category_hint": "Açık Sinema Konuşma Performans",
-   "organizer": "Salt",
-   "image": "https://saltonline.org/assets/1c061ece-ce95-4631-a910-e784a3a8977b?fit=contain&width=3840&quality=75&format=webp"
-  },
-  {
-   "source": "salt",
-   "key": "kitap-lansmani-ve-soylesi-bize-yalan-soylediler-mimarlikta-emek-uzerine-3131",
-   "title": "Kitap Lansmanı ve Söyleşi: Bize Yalan Söylediler: Mimarlıkta Emek Üzerine",
-   "url": "https://saltonline.org/tr/kitap-lansmani-ve-soylesi-bize-yalan-soylediler-mimarlikta-emek-uzerine-3131",
-   "sessions": [
-    {
-     "start": "2026-12-16T18:30+03:00"
-    }
-   ],
-   "venue": "Salt Galata",
-   "category_hint": "Konuşma Ev Sahipliği",
-   "organizer": "Salt",
-   "image": "https://saltonline.org/assets/6b84f018-ee67-43ca-a7e6-c5f422470676?fit=contain&width=3840&quality=75&format=webp"
-  },
   {
    "source": "salt",
    "key": "asli-odman-ve-gorkem-akgoz-ile-sergi-turu-isi-olmayan-giremez-3108",
@@ -236,6 +206,36 @@
   },
   {
    "source": "salt",
+   "key": "kitap-lansmani-ve-soylesi-bize-yalan-soylediler-mimarlikta-emek-uzerine-3131",
+   "title": "Kitap Lansmanı ve Söyleşi: Bize Yalan Söylediler: Mimarlıkta Emek Üzerine",
+   "url": "https://saltonline.org/tr/kitap-lansmani-ve-soylesi-bize-yalan-soylediler-mimarlikta-emek-uzerine-3131",
+   "sessions": [
+    {
+     "start": "2026-12-16T18:30+03:00"
+    }
+   ],
+   "venue": "Salt Galata",
+   "category_hint": "Konuşma Ev Sahipliği",
+   "organizer": "Salt",
+   "image": "https://saltonline.org/assets/6b84f018-ee67-43ca-a7e6-c5f422470676?fit=contain&width=3840&quality=75&format=webp"
+  },
+  {
+   "source": "salt",
+   "key": "sunum-performans-hung-tongue-bela-dili-slavs-and-tatars-3129",
+   "title": "Sunum-Performans: Hung Tongue [Bela Dili] Slavs and Tatars",
+   "url": "https://saltonline.org/tr/sunum-performans-hung-tongue-bela-dili-slavs-and-tatars-3129",
+   "sessions": [
+    {
+     "start": "2026-12-16T18:30+03:00"
+    }
+   ],
+   "venue": "Salt Beyoğlu",
+   "category_hint": "Açık Sinema Konuşma Performans",
+   "organizer": "Salt",
+   "image": "https://saltonline.org/assets/1c061ece-ce95-4631-a910-e784a3a8977b?fit=contain&width=3840&quality=75&format=webp"
+  },
+  {
+   "source": "salt",
    "key": "2026-salt-arastirma-fonlari-proje-sunumlari-3122",
    "title": "2026 Salt Araştırma Fonları Proje Sunumları",
    "url": "https://saltonline.org/tr/2026-salt-arastirma-fonlari-proje-sunumlari-3122",
@@ -263,36 +263,6 @@
    "category_hint": "Performans",
    "organizer": "Salt",
    "image": "https://saltonline.org/assets/76670351-ccda-45f7-9174-e7415a60ca40?fit=contain&width=3840&quality=75&format=webp"
-  },
-  {
-   "source": "salt",
-   "key": "konusma-robert-kolej-den-bogazici-ne-bir-kultur-ortaminin-izinde-semih-firinciog-3124",
-   "title": "Konuşma: Robert Kolej’den Boğaziçi’ne: Bir Kültür Ortamının İzinde",
-   "url": "https://saltonline.org/tr/konusma-robert-kolej-den-bogazici-ne-bir-kultur-ortaminin-izinde-semih-firinciog-3124",
-   "sessions": [
-    {
-     "start": "2026-12-01T18:30+03:00"
-    }
-   ],
-   "venue": "Salt Beyoğlu",
-   "category_hint": "Konuşma Açık Sinema",
-   "organizer": "Salt",
-   "image": "https://saltonline.org/assets/3838825a-91d4-48a5-baf7-96fd041c8191?fit=contain&width=3840&quality=75&format=webp"
-  },
-  {
-   "source": "salt",
-   "key": "laszlo-moholy-nagy-80-macaristan-dan-bauhaus-a-esra-alicavusoglu-zoran-vukoszavl-3123",
-   "title": "László Moholy-Nagy 80: Macaristan’dan Bauhaus’a",
-   "url": "https://saltonline.org/tr/laszlo-moholy-nagy-80-macaristan-dan-bauhaus-a-esra-alicavusoglu-zoran-vukoszavl-3123",
-   "sessions": [
-    {
-     "start": "2026-11-26T18:00+03:00"
-    }
-   ],
-   "venue": "Salt Beyoğlu",
-   "category_hint": "Açık Sinema Gösterim İş Birliği Konuşma",
-   "organizer": "Salt",
-   "image": "https://saltonline.org/assets/a6c3261d-e1d7-4878-a1a0-c786adaacb3b?fit=contain&width=3840&quality=75&format=webp"
   }
  ]
 }
