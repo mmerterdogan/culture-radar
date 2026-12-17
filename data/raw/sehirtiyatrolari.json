@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T02:06+03:00",
+ "fetched_at": "2026-12-17T11:51+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -154,7 +154,8 @@
     },
     {
      "start": "2026-12-16T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-17T20:00+03:00",
@@ -443,8 +444,7 @@
     },
     {
      "start": "2026-12-20T16:00+03:00",
-     "venue": "Ümraniye Sahnesi",
-     "status": "tukendi"
+     "venue": "Ümraniye Sahnesi"
     },
     {
      "start": "2026-12-27T13:00+03:00",
@@ -829,8 +829,7 @@
     },
     {
      "start": "2026-12-19T15:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
-     "status": "tukendi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
     },
     {
      "start": "2026-12-19T20:00+03:00",
@@ -890,7 +889,8 @@
    "sessions": [
     {
      "start": "2026-12-16T15:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-16T20:00+03:00",
@@ -930,7 +930,8 @@
    "sessions": [
     {
      "start": "2026-12-16T20:00+03:00",
-     "venue": "Ümraniye Sahnesi"
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-17T20:00+03:00",
@@ -964,7 +965,8 @@
    "sessions": [
     {
      "start": "2026-12-16T20:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi"
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-17T20:00+03:00",
@@ -1047,8 +1049,7 @@
     },
     {
      "start": "2026-12-27T13:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
     },
     {
      "start": "2026-12-27T16:00+03:00",
@@ -1078,8 +1079,7 @@
    "sessions": [
     {
      "start": "2026-12-20T15:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
-     "status": "tukendi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
     },
     {
      "start": "2026-12-27T15:00+03:00",
@@ -1297,8 +1297,7 @@
     },
     {
      "start": "2026-12-30T20:00+03:00",
-     "venue": "Müze Gazhane Meydan Sahne",
-     "status": "tukendi"
+     "venue": "Müze Gazhane Meydan Sahne"
     },
     {
      "start": "2027-01-02T15:00+03:00",
