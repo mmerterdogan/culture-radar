@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T19:30+03:00",
+ "fetched_at": "2026-12-17T23:37+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -168,7 +168,8 @@
     },
     {
      "start": "2026-12-19T15:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-19T20:00+03:00",
@@ -353,7 +354,8 @@
     },
     {
      "start": "2026-12-20T16:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi"
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-27T13:00+03:00",
@@ -901,7 +903,8 @@
     },
     {
      "start": "2026-12-17T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-18T20:00+03:00",
@@ -1040,7 +1043,8 @@
    "sessions": [
     {
      "start": "2026-12-20T13:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-20T16:00+03:00",
@@ -1345,8 +1349,7 @@
     },
     {
      "start": "2026-12-26T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-     "status": "tukendi"
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
     },
     {
      "start": "2026-12-30T20:00+03:00",
