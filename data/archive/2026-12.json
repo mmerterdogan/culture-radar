@@ -1518,5 +1518,61 @@
   "date": "2026-12-17",
   "venue": "Online event",
   "url": "https://www.meetup.com/istanbul-english/events/316993084/"
+ },
+ {
+  "id": "e826a2fe56c1",
+  "title": "Let’s Get Social Istanbul",
+  "category": "sosyal.bulusma",
+  "date": "2026-12-17",
+  "venue": "RocknRolla Gastro Pub",
+  "url": "https://www.eventbrite.com/e/lets-get-social-istanbul-tickets-2005598074831"
+ },
+ {
+  "id": "1ec0bfdacf6a",
+  "title": "Fark Yok, Sevgi Var",
+  "category": "gorsel.sergi",
+  "date": "2026-12-17",
+  "venue": "Atatürk Kültür Merkezi - Fark Yok, Sevgi Var",
+  "url": "https://akmistanbul.gov.tr/tr/etkinlik/fark-yok-sevgi-var"
+ },
+ {
+  "id": "bf7fe1b5f7bb",
+  "title": "Jawshing Arthur Liou: Kora",
+  "category": "gorsel.sergi",
+  "date": "2026-12-17",
+  "venue": "Arter",
+  "url": "https://www.arter.org.tr/sergi/jawshing-arthur-liou-kora/22525"
+ },
+ {
+  "id": "1ecf23b5cf04",
+  "title": "THURSDAY – NOIR",
+  "category": "muzik.elektronik",
+  "date": "2026-12-17",
+  "venue": "Kastel Flow",
+  "url": "https://bugece.co/event/thursday-noir-12-17-26--9a3fe416"
+ },
+ {
+  "id": "bf33f57ae7ab",
+  "title": "🌍 English Practice | Meet Friends (Professional Host)",
+  "category": "sosyal.dil",
+  "date": "2026-12-17",
+  "venue": "Online event",
+  "url": "https://www.meetup.com/istanbul-english/events/317793503/"
+ },
+ {
+  "id": "eccc82905df4",
+  "title": "2 Hours to Freedom: Build Your Personal Brand with AI",
+  "category": "bilim.teknoloji",
+  "date": "2026-12-18",
+  "venue": "Online event",
+  "url": "https://www.meetup.com/istanbul-startup-idea-to-ipo/events/317640650/"
+ },
+ {
+  "id": "a1a559477061",
+  "title": "2 Hours to Freedom: Build Your Personal Brand with AI",
+  "category": "bilim.teknoloji",
+  "date": "2026-12-18",
+  "venue": "Online event",
+  "url": "https://www.meetup.com/istanbul-startup-idea-to-ipo/events/317640803/"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T23:38+03:00",
+ "fetched_at": "2026-12-18T11:45+03:00",
  "items": [
   {
    "source": "meetup",
@@ -20,19 +20,16 @@
   },
   {
    "source": "meetup",
-   "key": "317713552",
-   "title": "Online German (A2-B1) | Games & Story Making",
-   "url": "https://www.meetup.com/german-a2-b1-speaking-games-club/events/317713552/",
+   "key": "317548421",
+   "title": "KASKET x Artem Social - Sanat ve Hisler Üzerine",
+   "url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548421/",
    "sessions": [
     {
-     "start": "2027-01-06T17:00+03:00"
+     "start": "2026-12-18T19:30+03:00"
     }
    ],
-   "venue": "Online event",
-   "description": "This speaking group is free and welcomes all German learners from levels A2 to B1 who want to practice speaking in a relaxed and fun way. Please note: To avoid disruptions and ensure the event runs smoothly, entry will close at 15:10. Kindly make sure to join on time. Thank you for your understanding!",
-   "organizer": "Online German (A2-B1) Speaking Club | Games & Story Making",
-   "ticket_url": "https://www.meetup.com/german-a2-b1-speaking-games-club/events/317713552/",
-   "online": true,
+   "organizer": "Kasket Etkinlik Kulübü",
+   "ticket_url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548421/",
    "registration": true
   },
   {
@@ -52,6 +49,23 @@
   },
   {
    "source": "meetup",
+   "key": "317816458",
+   "title": "Cumartesi Buluşmaları / Kadıköy Zemin Art",
+   "url": "https://www.meetup.com/istanbul-psikoloji-atolye-ve-soyle%C5%9Fileri/events/317816458/",
+   "sessions": [
+    {
+     "start": "2026-12-19T16:30+03:00"
+    }
+   ],
+   "venue": "Zemin art kolektif",
+   "address": "Osmanağa mahallesi, Sakız sokak, no:22",
+   "description": "Kavramlar Atölyesi yeni sezonda yeniden bir araya geliyor. 2024 yılının Ocak ayında bir masa etrafında başlayan Kavramlar Atölyesi, bu sezon yeni katılımcılarıyla yeniden buluşuyor. Kendilik, birlikte yaşamanın anlamı, gündelik hayat, yaratıcılık ve insan deneyiminin farklı boyutları üzerine serbest çağrışım ve kolektif düşünme yoluyla ilerleyeceğimiz bu buluşmalarda belirli bir doğruya ulaşmaktan çok, soruların peşinden gitmeyi önemsiyoruz. Katılımcılar diledikleri zaman düşüncelerini paylaşabilir, tartışmalara dahil olabilir ya da yalnızca dinleyici olarak bu ortak düşünme alanının bir parçası olabilirler. Mehmet Tolga’nın moderatörlüğünde gerçekleşecek ilk buluşmamızda yeniden aynı masa…",
+   "organizer": "Istanbul Psikoloji, Felsefe ve Sinema Buluşmaları",
+   "ticket_url": "https://www.meetup.com/istanbul-psikoloji-atolye-ve-soyle%C5%9Fileri/events/317816458/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317632698",
    "title": "Founders: Girişimcilik, Ölçekleme ve İş Geliştirme",
    "url": "https://www.meetup.com/joinnetywork/events/317632698/",
@@ -65,6 +79,23 @@
    "description": "Bir fikri sıfırdan alıp yaşayan, nefes alan bir girişime dönüştürme cesaretini gösteren vizyonerleri ve liderleri Netywork Founders Kulübü buluşmamıza davet ediyoruz! Netywork ekosisteminin çekirdeğini oluşturan bu kulübümüzde, start-up dünyasının inişli çıkışlı yolculuğunu konuşmak, iş modellerini ölçeklendirmek ve küresel vizyona sahip projelerin temellerini atmak için bir araya geliyoruz. Sadece başarı hikayelerini değil, büyüme sancılarını, pivot süreçlerini ve pazardaki gerçekçi zorlukları da masaya yatırıyoruz. Neler Konuşacağız? / Neden Katılmalısın? Strateji ve Ölçekleme (Scale-up): Fikir aşamasından ticarileşmeye, ekip kurmaktan operasyonel süreçlerin yönetimine kadar…",
    "organizer": "Netywork",
    "ticket_url": "https://www.meetup.com/joinnetywork/events/317632698/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317583282",
+   "title": "GenAI Hacks for Founders and Startups",
+   "url": "https://www.meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282/",
+   "sessions": [
+    {
+     "start": "2026-12-18T20:00+03:00"
+    }
+   ],
+   "venue": "Online event",
+   "description": "https://meet.google.com/xyi-sagc-jwf **AI moves fast — how to stand out and be ahead of everyone** Bring your favorite tools, your latest discoveries, and your questions — this meetup is all about sharing what really works in practice. Alongside other startup founders, we’ll exchange up-to-date insights on AI trends, challenges, and customer stories — helping each other stay current, learn faster, and maybe even get a step ahead of the curve.",
+   "organizer": "GenAI Hacks for Founders and Startup Teams",
+   "ticket_url": "https://www.meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282/",
+   "online": true,
    "registration": true
   },
   {
@@ -103,97 +134,86 @@
   },
   {
    "source": "meetup",
-   "key": "317816458",
-   "title": "Cumartesi Buluşmaları / Kadıköy Zemin Art",
-   "url": "https://www.meetup.com/istanbul-psikoloji-atolye-ve-soyle%C5%9Fileri/events/317816458/",
-   "sessions": [
-    {
-     "start": "2026-12-19T16:30+03:00"
-    }
-   ],
-   "venue": "Zemin art kolektif",
-   "address": "Osmanağa mahallesi, Sakız sokak, no:22",
-   "description": "Kavramlar Atölyesi yeni sezonda yeniden bir araya geliyor. 2024 yılının Ocak ayında bir masa etrafında başlayan Kavramlar Atölyesi, bu sezon yeni katılımcılarıyla yeniden buluşuyor. Kendilik, birlikte yaşamanın anlamı, gündelik hayat, yaratıcılık ve insan deneyiminin farklı boyutları üzerine serbest çağrışım ve kolektif düşünme yoluyla ilerleyeceğimiz bu buluşmalarda belirli bir doğruya ulaşmaktan çok, soruların peşinden gitmeyi önemsiyoruz. Katılımcılar diledikleri zaman düşüncelerini paylaşabilir, tartışmalara dahil olabilir ya da yalnızca dinleyici olarak bu ortak düşünme alanının bir parçası olabilirler. Mehmet Tolga’nın moderatörlüğünde gerçekleşecek ilk buluşmamızda yeniden aynı masa…",
-   "organizer": "Istanbul Psikoloji, Felsefe ve Sinema Buluşmaları",
-   "ticket_url": "https://www.meetup.com/istanbul-psikoloji-atolye-ve-soyle%C5%9Fileri/events/317816458/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317548421",
-   "title": "KASKET x Artem Social - Sanat ve Hisler Üzerine",
-   "url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548421/",
+   "key": "317618817",
+   "title": "KADIKÖY ENGLISH CORNER",
+   "url": "https://www.meetup.com/entalk-com/events/317618817/",
    "sessions": [
     {
      "start": "2026-12-18T19:30+03:00"
     }
    ],
-   "organizer": "Kasket Etkinlik Kulübü",
-   "ticket_url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548421/",
+   "venue": "Kadıköy",
+   "address": "Kadıköy",
+   "description": "**💰 Attendance & Booking:** All bookings must be made through our website. Please check the current event price and available package options there, and book your spot first: **entalkclub.com/events** After that, you can click **“Going”** on Meetup as well. **🎁 First time at Entalk?** Your first event is free — just book your first spot through our website. 🔴 **Who Can Join?** English speakers and learners of all levels—whether you're a beginner or advanced, everyone is welcome! 🔴 **What We Do:** We create a friendly English-speaking environment where we discuss general topics like culture, language, experiences, and more. ⭕ **Rules to Follow:** * No discussions about politics or religion.…",
+   "organizer": "EnTalk English Club",
+   "ticket_url": "https://www.meetup.com/entalk-com/events/317618817/",
    "registration": true
   },
   {
    "source": "meetup",
-   "key": "317713077",
-   "title": "Earthlings from Istanbul - Kadikoy Weekly 🍻",
-   "url": "https://www.meetup.com/earthlings-from-istanbul/events/317713077/",
-   "sessions": [
-    {
-     "start": "2026-12-19T19:30+03:00"
-    }
-   ],
-   "venue": "London Pub",
-   "address": "Caferağa, No, Piri Çvş. Sk No:13, 34714 Kadıköy/İstanbul, Türkiye",
-   "description": "Welcome everyone 🤝🏻 The only language of the community is English. Every Saturday starts at **7:30 pm** 🕖 **Whatsapp:** **[Earthlings from Istanbul](https://chat.whatsapp.com/KGa4zkXcV9VF1GjvVhwdQ8)** **Instagram:** **[@earthlingsglobal](https://www.instagram.com/earthlingsglobal/)** (sharing weekly) We have our own floor for this event at: Kadıkoy Ziya Bey (Umbrella) Street - London Pub 🍹 [London Pub - Umbrella Street ](https://maps.app.goo.gl/M5KSKgBcrUdCgtDz8) there is your link 🧭 Their Instagram: [London Pub](https://www.instagram.com/londonpub_kadikoy?igsh=MXB1Z3ZmMmk5NjR0Yg==) check it out Good place, nice chats and special discounts for Earthlings. Cheers! 🍻 Come and join us…",
-   "organizer": "Earthlings From Istanbul",
-   "ticket_url": "https://www.meetup.com/earthlings-from-istanbul/events/317713077/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317583282",
-   "title": "GenAI Hacks for Founders and Startups",
-   "url": "https://www.meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282/",
+   "key": "317619179",
+   "title": "Kadikoy Weekly Meetup",
+   "url": "https://www.meetup.com/kadikoyweekly/events/317619179/",
    "sessions": [
     {
      "start": "2026-12-18T20:00+03:00"
     }
    ],
+   "venue": "Miralay Nazım Sk. 26/A",
+   "address": "Caferağa, Miralay Nazım Sk. 26/A, 34710 Kadıköy/İstanbul, Türkiye",
+   "description": "Casual Fridays for the bold and feckless. We’re a rotating cast of locals, expats, and misfits who take over an entire floor of **MOTTO PUB** every Friday for drinks, conversation, and the kind of debauchery Kadikoy is known for. It’s casual, it’s fun, and no one’s keeping tabs. Come when you want, leave when you feel like it. **MOTTO PUB** Caferağa, Miralay Nazım Sk. No:26/A, 34710 Kadıköy/İstanbul, Türkiye We will be upstairs. [Google Maps](https://www.google.com/maps/place/Motto+Pub+%26+Sahne/@40.9877811,29.0250686,17z/data=!3m1!4b1!4m6!3m5!1s0x14cab90017c7ea99:0x9f66ad958ebb0272!8m2!3d40.9877811!4d29.0276489!16s%2Fg%2F11qg9_xrvx?entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D)…",
+   "organizer": "Kadikoy Weekly (Official)",
+   "ticket_url": "https://www.meetup.com/kadikoyweekly/events/317619179/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317450994",
+   "title": "Women’s C.O.R.E. Circle (Online):Come as You Are, Connect & Reflect on your year",
+   "url": "https://www.meetup.com/corecollectiveinternationalsisterhood/events/317450994/",
+   "sessions": [
+    {
+     "start": "2026-12-29T20:00+03:00"
+    }
+   ],
    "venue": "Online event",
-   "description": "https://meet.google.com/xyi-sagc-jwf **AI moves fast — how to stand out and be ahead of everyone** Bring your favorite tools, your latest discoveries, and your questions — this meetup is all about sharing what really works in practice. Alongside other startup founders, we’ll exchange up-to-date insights on AI trends, challenges, and customer stories — helping each other stay current, learn faster, and maybe even get a step ahead of the curve.",
-   "organizer": "GenAI Hacks for Founders and Startup Teams",
-   "ticket_url": "https://www.meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282/",
+   "description": "The year went by so fast and maybe you didn't really took the time to have a good look at what all happened. 🧡 You did a lot, carried a lot. In this circle, we look back and decide what comes with us. Women’s C.O.R.E. Circle is an online circle for women who are done shrinking. 💗 Filled with music, real conversations and **a room where you don’t have to perform.** 🎟 Free to join, donation based. Every woman has a seat, whether she gives or not. If the circle touches you, you can give any amount that feels right for attending it [with this link.](https://buy.stripe.com/fZueV58okf0EdYa0yM4wM00) Your gift keeps this circle open for the next woman who needs it. 🤍 You’re not too much. Just were…",
+   "organizer": "The C.O.R.E. Collective International Sisterhood",
+   "ticket_url": "https://www.meetup.com/corecollectiveinternationalsisterhood/events/317450994/",
    "online": true,
    "registration": true
   },
   {
    "source": "meetup",
-   "key": "317548439",
-   "title": "KASKET Samimi Sohbetler: Ayrılık Üzerine",
-   "url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548439/",
+   "key": "317832353",
+   "title": "Practice English Socially in Üsküdar",
+   "url": "https://www.meetup.com/socialenglish1/events/317832353/",
    "sessions": [
     {
-     "start": "2026-12-25T19:30+03:00"
+     "start": "2026-12-26T16:00+03:00"
     }
    ],
-   "organizer": "Kasket Etkinlik Kulübü",
-   "ticket_url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548439/",
+   "venue": "Hemhal Cafe",
+   "address": "Mimar Sinan, İmam Nasır Sk. no:12, 34660 Üsküdar/İstanbul",
+   "description": "It's time to speak up!🥳 Follow our Instagram for exclusive content ;) Whether you're a beginner or an advanced speaker, join us for an interactive language event that encourages you to connect with others and take your English skills to new heights. Engage in thought-provoking conversations, participate in fun language activities, and gain valuable feedback from beautiful friends",
+   "organizer": "Social English",
+   "ticket_url": "https://www.meetup.com/socialenglish1/events/317832353/",
    "registration": true
   },
   {
    "source": "meetup",
-   "key": "317193524",
-   "title": "Workplace Ninjas User Group Finland -etätapahtuma #22",
-   "url": "https://www.meetup.com/wpninjasfi/events/317193524/",
+   "key": "317800777",
+   "title": "İnsan Doğası İyi Mi, Kötü Mü? (Online)",
+   "url": "https://www.meetup.com/du%C5%9Fun-ve-konu%C5%9F/events/317800777/",
    "sessions": [
     {
-     "start": "2026-12-18T10:00+03:00"
+     "start": "2026-12-27T19:00+03:00"
     }
    ],
    "venue": "Online event",
-   "description": "Moikka ninjaseni! Tässä joulukuun tapahtuman agenda. **Both technical talks are in English. You don’t need to speak Finnish to follow them.** **🕘 Ohjelma** * 9.00–9.10 Tervetuloa ja ajankohtaiset WPNinjasFI-asiat * 9.10–10.00 Windows Resiliency: Is Your WinRE Healthy?, Martin Himken * 10.00–10.10 Lyhyt tauko * 10.10–11.00 Windows Application allow listing – Notes from the field, Kim Oppalfens and Tom Degreef * 11.00–11.15 Kysy ninjoilta – yhteistä keskustelua ja kysymyksiä **Windows Resiliency: Is Your WinRE Healthy?** Is your recovery environment ready when Windows won't boot? The Windows Recovery Environment (WinRE) is easy to overlook until you need it. In this 50-minute session, you…",
-   "organizer": "Workplace Ninja User Group Finland",
-   "ticket_url": "https://www.meetup.com/wpninjasfi/events/317193524/",
+   "description": "Buluşma online (Zoom üzerinden) gerçekleşir ve yaklaşık 2 saat sürer. Düşünmeyi, sorgulamayı ve fikirler üzerine rasyonel şekilde konuşmayı seven insanlar için düzenlenmektedir. Katılımcılar, ilgilerini çeken kısa metinleri, alıntıları ya da kendi düşüncelerini paylaşabilirler. Her ay farklı bir konu seçilir ve bu konu etrafında açık, saygılı ve mantıklı bir tartışma ortamı oluşturulur. Amaç; farklı bakış açılarını görmek, varsayımları sorgulamak ve birlikte daha tutarlı sonuçlara ulaşmaktır. (**Kontenjan 6 kişi ile sınırlıdır.** Katılım için önceden kayıt yapılması gerekir. Yanında 1 arkadaşını da getirebilirsin! Uygulama üzerinden kayıt yaptıranlara katılım teyidi için özel mesaj…",
+   "organizer": "Düşün & Konuş",
+   "ticket_url": "https://www.meetup.com/du%C5%9Fun-ve-konu%C5%9F/events/317800777/",
    "online": true,
    "registration": true
   },
@@ -230,23 +250,6 @@
   },
   {
    "source": "meetup",
-   "key": "317800777",
-   "title": "İnsan Doğası İyi Mi, Kötü Mü? (Online)",
-   "url": "https://www.meetup.com/du%C5%9Fun-ve-konu%C5%9F/events/317800777/",
-   "sessions": [
-    {
-     "start": "2026-12-27T19:00+03:00"
-    }
-   ],
-   "venue": "Online event",
-   "description": "Buluşma online (Zoom üzerinden) gerçekleşir ve yaklaşık 2 saat sürer. Düşünmeyi, sorgulamayı ve fikirler üzerine rasyonel şekilde konuşmayı seven insanlar için düzenlenmektedir. Katılımcılar, ilgilerini çeken kısa metinleri, alıntıları ya da kendi düşüncelerini paylaşabilirler. Her ay farklı bir konu seçilir ve bu konu etrafında açık, saygılı ve mantıklı bir tartışma ortamı oluşturulur. Amaç; farklı bakış açılarını görmek, varsayımları sorgulamak ve birlikte daha tutarlı sonuçlara ulaşmaktır. (**Kontenjan 6 kişi ile sınırlıdır.** Katılım için önceden kayıt yapılması gerekir. Yanında 1 arkadaşını da getirebilirsin! Uygulama üzerinden kayıt yaptıranlara katılım teyidi için özel mesaj…",
-   "organizer": "Düşün & Konuş",
-   "ticket_url": "https://www.meetup.com/du%C5%9Fun-ve-konu%C5%9F/events/317800777/",
-   "online": true,
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "317802912",
    "title": "Vita Poetica (şiirsel Yaşam) Şiirsel Düşünme Denemeleri #1 — Romantikler",
    "url": "https://www.meetup.com/vita-poetica-%C5%9Fiirsel-ya%C5%9Fam/events/317802912/",
@@ -264,23 +267,6 @@
   },
   {
    "source": "meetup",
-   "key": "317814511",
-   "title": "After Work Rest Day Chilling",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317814511/",
-   "sessions": [
-    {
-     "start": "2026-12-18T13:00+03:00"
-    }
-   ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** The best way to leave the busy work schedule for a moment is coffee and conversation. Your hosts: Tahir M. KİRAS, Ali Demir",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317814511/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "317838020",
    "title": "Monday Yoga At Fenerbahçe Park",
    "url": "https://www.meetup.com/flowbysmileys/events/317838020/",
@@ -294,6 +280,23 @@
    "description": "This summer, we meet every week outdoors for yoga and breathing exercises. In fresh air and nature, we’ll balance our chakras, stretch and strengthen the body, and reconnect with ourselves. These practices support both physical and mental well-being. Classes are suitable for beginners and regular yoga practitioners. Come and enjoy the benefits of movement, breath, and being together 🧘🏻‍♀️ Yoga session at Fenerbahçe Park",
    "organizer": "FLOW | Wellness by Smileys",
    "ticket_url": "https://www.meetup.com/flowbysmileys/events/317838020/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317814511",
+   "title": "After Work Rest Day Chilling",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317814511/",
+   "sessions": [
+    {
+     "start": "2026-12-18T13:00+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** The best way to leave the busy work schedule for a moment is coffee and conversation. Your hosts: Tahir M. KİRAS, Ali Demir",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317814511/",
    "registration": true
   },
   {
@@ -332,36 +335,36 @@
   },
   {
    "source": "meetup",
-   "key": "317619179",
-   "title": "Kadikoy Weekly Meetup",
-   "url": "https://www.meetup.com/kadikoyweekly/events/317619179/",
+   "key": "317713077",
+   "title": "Earthlings from Istanbul - Kadikoy Weekly 🍻",
+   "url": "https://www.meetup.com/earthlings-from-istanbul/events/317713077/",
    "sessions": [
     {
-     "start": "2026-12-18T20:00+03:00"
+     "start": "2026-12-19T19:30+03:00"
     }
    ],
-   "venue": "Miralay Nazım Sk. 26/A",
-   "address": "Caferağa, Miralay Nazım Sk. 26/A, 34710 Kadıköy/İstanbul, Türkiye",
-   "description": "Casual Fridays for the bold and feckless. We’re a rotating cast of locals, expats, and misfits who take over an entire floor of **MOTTO PUB** every Friday for drinks, conversation, and the kind of debauchery Kadikoy is known for. It’s casual, it’s fun, and no one’s keeping tabs. Come when you want, leave when you feel like it. **MOTTO PUB** Caferağa, Miralay Nazım Sk. No:26/A, 34710 Kadıköy/İstanbul, Türkiye We will be upstairs. [Google Maps](https://www.google.com/maps/place/Motto+Pub+%26+Sahne/@40.9877811,29.0250686,17z/data=!3m1!4b1!4m6!3m5!1s0x14cab90017c7ea99:0x9f66ad958ebb0272!8m2!3d40.9877811!4d29.0276489!16s%2Fg%2F11qg9_xrvx?entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D)…",
-   "organizer": "Kadikoy Weekly (Official)",
-   "ticket_url": "https://www.meetup.com/kadikoyweekly/events/317619179/",
+   "venue": "London Pub",
+   "address": "Caferağa, No, Piri Çvş. Sk No:13, 34714 Kadıköy/İstanbul, Türkiye",
+   "description": "Welcome everyone 🤝🏻 The only language of the community is English. Every Saturday starts at **7:30 pm** 🕖 **Whatsapp:** **[Earthlings from Istanbul](https://chat.whatsapp.com/KGa4zkXcV9VF1GjvVhwdQ8)** **Instagram:** **[@earthlingsglobal](https://www.instagram.com/earthlingsglobal/)** (sharing weekly) We have our own floor for this event at: Kadıkoy Ziya Bey (Umbrella) Street - London Pub 🍹 [London Pub - Umbrella Street ](https://maps.app.goo.gl/M5KSKgBcrUdCgtDz8) there is your link 🧭 Their Instagram: [London Pub](https://www.instagram.com/londonpub_kadikoy?igsh=MXB1Z3ZmMmk5NjR0Yg==) check it out Good place, nice chats and special discounts for Earthlings. Cheers! 🍻 Come and join us…",
+   "organizer": "Earthlings From Istanbul",
+   "ticket_url": "https://www.meetup.com/earthlings-from-istanbul/events/317713077/",
    "registration": true
   },
   {
    "source": "meetup",
-   "key": "317832353",
-   "title": "Practice English Socially in Üsküdar",
-   "url": "https://www.meetup.com/socialenglish1/events/317832353/",
+   "key": "317820029",
+   "title": "Play, Connect, eat Pizza",
+   "url": "https://www.meetup.com/marmaray-meetups/events/317820029/",
    "sessions": [
     {
-     "start": "2026-12-26T16:00+03:00"
+     "start": "2026-12-19T16:00+03:00"
     }
    ],
-   "venue": "Hemhal Cafe",
-   "address": "Mimar Sinan, İmam Nasır Sk. no:12, 34660 Üsküdar/İstanbul",
-   "description": "It's time to speak up!🥳 Follow our Instagram for exclusive content ;) Whether you're a beginner or an advanced speaker, join us for an interactive language event that encourages you to connect with others and take your English skills to new heights. Engage in thought-provoking conversations, participate in fun language activities, and gain valuable feedback from beautiful friends",
-   "organizer": "Social English",
-   "ticket_url": "https://www.meetup.com/socialenglish1/events/317832353/",
+   "venue": "Bafetto Limonlu Cadde",
+   "address": "Yamanevler mahallesi, Alemdağ Caddesi NO:171 HK, Yamanevler, LİMONLU CADDE, 34000 Ümraniye/İstanbul, Türkiye",
+   "description": "Join us next Saturday at Baffeto Pizza for board games, pizza, and new friends! *(🇹🇷 Türkçesi aşağıda 👇)* **On the table:** Dixit, Settlers of Catan, Exploding Kittens, and Codenames. Feel free to bring your own favorite game too. Never played these before? No worries, we'll teach you. Just come and have fun. **Location:** Baffeto Pizza, next to Yamanevler metro station (M5) [https://share.google/AbTUMgOXHjM2Rkv6S](https://share.google/AbTUMgOXHjM2Rkv6S) **Minimum spend:** 350 TL. This covers half a pizza (or an equivalent item from the menu). Order a full pizza and get 10% off. *** Bu Cumartesi Baffeto Pizza'da buluşuyoruz: kutu oyunları, pizza ve yeni arkadaşlıklar! **Masada:** Dixit,…",
+   "organizer": "Marmaray Meetups",
+   "ticket_url": "https://www.meetup.com/marmaray-meetups/events/317820029/",
    "registration": true
   },
   {
@@ -516,6 +519,20 @@
   },
   {
    "source": "meetup",
+   "key": "317548439",
+   "title": "KASKET Samimi Sohbetler: Ayrılık Üzerine",
+   "url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548439/",
+   "sessions": [
+    {
+     "start": "2026-12-25T19:30+03:00"
+    }
+   ],
+   "organizer": "Kasket Etkinlik Kulübü",
+   "ticket_url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548439/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317847855",
    "title": "Movie Together",
    "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317847855/",
@@ -529,23 +546,6 @@
    "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 2 of 6 spots left. Hello all! We will watch \"2 Aile Arasında\" (Between Two Families), a Turkish comedy, together. The film starts at 18:15 and lasts 2 hours and 17 minutes. We will meet on the cinema hall floor at 18:00 for a quick coffee together. After the movie we will enjoy the new year decorations on Bagdat Caddesi and pick a restaurant together for dinner/drinks. Here is the link for the tickets: ([Join InterNations](https://www.internations.org/creator/istanbul_meetup) to see the final location) Your host: Sebnem…",
    "organizer": "InterNations Istanbul Expat Community",
    "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317847855/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317618817",
-   "title": "KADIKÖY ENGLISH CORNER",
-   "url": "https://www.meetup.com/entalk-com/events/317618817/",
-   "sessions": [
-    {
-     "start": "2026-12-18T19:30+03:00"
-    }
-   ],
-   "venue": "Kadıköy",
-   "address": "Kadıköy",
-   "description": "**💰 Attendance & Booking:** All bookings must be made through our website. Please check the current event price and available package options there, and book your spot first: **entalkclub.com/events** After that, you can click **“Going”** on Meetup as well. **🎁 First time at Entalk?** Your first event is free — just book your first spot through our website. 🔴 **Who Can Join?** English speakers and learners of all levels—whether you're a beginner or advanced, everyone is welcome! 🔴 **What We Do:** We create a friendly English-speaking environment where we discuss general topics like culture, language, experiences, and more. ⭕ **Rules to Follow:** * No discussions about politics or religion.…",
-   "organizer": "EnTalk English Club",
-   "ticket_url": "https://www.meetup.com/entalk-com/events/317618817/",
    "registration": true
   },
   {
@@ -580,6 +580,23 @@
    "description": "Looking to meet new people, practice languages, and make friends from all over the world? You are in the right place! Welcome to Wildpack! 🌍 **✨ Event Details:** **Fee**: **Free Event** **Time**: 07:00 PM **Location**: Arsen Lüpen Taksim📍 https://share.google/DU9dWA9hdqaWImrHv 👉[ Click this Whatsapp group chat link to joi](https://chat.whatsapp.com/K8GiXXyIMgIGwD7rX5d3uJ)n 👉 Want to see what our events look like before joining? Check ou[r](http://%5Bhttps//www.instagram.com/wildpack.talk/%5D(https://www.instagram.com/wildpack.talk/))[ Instagram pag](https://www.instagram.com/reel/DOJVRERiFRR/?igsh=MXJwcG85ZTdzMWR3dQ==)e Whether you are an expat living in İstanbul, a traveler passing…",
    "organizer": "Social Meetup Group by Wildpack",
    "ticket_url": "https://www.meetup.com/antalya-social-meetup-group-by-wildpack/events/317827802/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317862784",
+   "title": "Language Exchange in Umraniye",
+   "url": "https://www.meetup.com/marmaray-meetups/events/317862784/",
+   "sessions": [
+    {
+     "start": "2026-12-23T19:00+03:00"
+    }
+   ],
+   "venue": "Atolye Aposkal",
+   "address": "Atatürk, Hilal Sk. 12/A, 34764 Ümraniye/İstanbul",
+   "description": "Another Wednesday, another cozy meet up in our favorite cafe in Umraniye! We usually meet at 7pm, chat, play games and make friends and as we are doing them all we exchange cultures, languages and a different perspective of life at times. Human beings are born social. We are not built for a mechanical life of work, food, sleep and repeat. And nobody can break that cycle but ourselves. This event is free! Break the cycle! 🙂 Let's get social... Follow us on whatsapp for more activites [https://chat.whatsapp.com/LvPcbd2n89vBCfKESPmGXd](https://chat.whatsapp.com/LvPcbd2n89vBCfKESPmGXd)",
+   "organizer": "Marmaray Meetups",
+   "ticket_url": "https://www.meetup.com/marmaray-meetups/events/317862784/",
    "registration": true
   },
   {
@@ -620,19 +637,19 @@
   },
   {
    "source": "meetup",
-   "key": "317820029",
-   "title": "Play, Connect, eat Pizza",
-   "url": "https://www.meetup.com/marmaray-meetups/events/317820029/",
+   "key": "317862568",
+   "title": "Language Exchange in Kadikoy",
+   "url": "https://www.meetup.com/istanbul-socialising-networking-group/events/317862568/",
    "sessions": [
     {
-     "start": "2026-12-19T16:00+03:00"
+     "start": "2026-12-23T19:00+03:00"
     }
    ],
-   "venue": "Bafetto Limonlu Cadde",
-   "address": "Yamanevler mahallesi, Alemdağ Caddesi NO:171 HK, Yamanevler, LİMONLU CADDE, 34000 Ümraniye/İstanbul, Türkiye",
-   "description": "Join us next Saturday at Baffeto Pizza for board games, pizza, and new friends! *(🇹🇷 Türkçesi aşağıda 👇)* **On the table:** Dixit, Settlers of Catan, Exploding Kittens, and Codenames. Feel free to bring your own favorite game too. Never played these before? No worries, we'll teach you. Just come and have fun. **Location:** Baffeto Pizza, next to Yamanevler metro station (M5) [https://share.google/AbTUMgOXHjM2Rkv6S](https://share.google/AbTUMgOXHjM2Rkv6S) **Minimum spend:** 350 TL. This covers half a pizza (or an equivalent item from the menu). Order a full pizza and get 10% off. *** Bu Cumartesi Baffeto Pizza'da buluşuyoruz: kutu oyunları, pizza ve yeni arkadaşlıklar! **Masada:** Dixit,…",
-   "organizer": "Marmaray Meetups",
-   "ticket_url": "https://www.meetup.com/marmaray-meetups/events/317820029/",
+   "venue": "Rock’n Rolla Gastro Pub",
+   "address": "Caferağa Mah. Moda Cad. No:20, Kadikoy",
+   "description": "Join us every Wednesday for a vibrant language exchange night where our Spanish , Italian , Portuguese , American English , French , German , and British English groups each take over a cozy table at one of Kadıköy’s coolest bars. ✨ Meet native speakers and language enthusiasts in a relaxed, friendly atmosphere. Practice your favorite languages, switch between tables, and discover new phrases along the way. Drinks are à la carte — just grab yours at the bar and join the conversations. Whether you’re coming solo or with friends, you’ll leave with new connections. After the language exchange… the party begins! Stay with us as we turn up the music, mingle across tables, and dance into the…",
+   "organizer": "Smileys Community | Digital Nomads, Expats & Travelers",
+   "ticket_url": "https://www.meetup.com/istanbul-socialising-networking-group/events/317862568/",
    "registration": true
   },
   {
@@ -650,24 +667,6 @@
    "description": "Join us at Yabangee Base for an easygoing evening built around language exchange, cultural exchange, and meeting new people. The format is intentionally free-flowing. Come practice a language you’re learning, share your own language with someone else, or simply meet people from different backgrounds. Whether you’re just starting out in your target language or already comfortable speaking it, there’s no required level and no pressure to speak perfectly. We’ll help get things moving with language and social tables, but you’re free to move around, change languages, join different conversations, and socialize however you like. Stay up to date with Yabangee! Follow @yabangee on Instagram or join…",
    "organizer": "Istanbul Community for Foreigners and English Speakers",
    "ticket_url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/events/317851729/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317848043",
-   "title": "Top Secret Network Night: Complete your mission & don't get caught",
-   "url": "https://www.meetup.com/university-students-istanbul/events/317848043/",
-   "sessions": [
-    {
-     "start": "2026-12-22T20:00+03:00"
-    }
-   ],
-   "venue": "Yabangee Base Cihangir Pub & Cafe",
-   "address": "Cihangir, Kazancı Yokuşu Sok. 52A, 34310 Beyoğlu/İstanbul, Türkiye",
-   "description": "Your mission, should you choose to accept it... Upon arrival, every guest will receive a sealed envelope containing a Top Secret Mission. Your objective? Complete it naturally through conversation over the course of the evening without anyone figuring out what you're up to. For example, your mission might be to discover six people's hometowns or uncover other seemingly impossible pieces of information. The catch? If people work out what your mission is before the final reveal, you've been compromised. At the end of the evening, selected participants will be invited to reveal their missions. If the audience can't correctly guess what you were trying to achieve, you've successfully completed…",
-   "organizer": "University Students in Istanbul (International & Turkish)",
-   "ticket_url": "https://www.meetup.com/university-students-istanbul/events/317848043/",
-   "price_min": 350.0,
    "registration": true
   },
   {
@@ -707,23 +706,6 @@
   },
   {
    "source": "meetup",
-   "key": "317862568",
-   "title": "Language Exchange in Kadikoy",
-   "url": "https://www.meetup.com/istanbul-socialising-networking-group/events/317862568/",
-   "sessions": [
-    {
-     "start": "2026-12-23T19:00+03:00"
-    }
-   ],
-   "venue": "Rock’n Rolla Gastro Pub",
-   "address": "Caferağa Mah. Moda Cad. No:20, Kadikoy",
-   "description": "Join us every Wednesday for a vibrant language exchange night where our Spanish , Italian , Portuguese , American English , French , German , and British English groups each take over a cozy table at one of Kadıköy’s coolest bars. ✨ Meet native speakers and language enthusiasts in a relaxed, friendly atmosphere. Practice your favorite languages, switch between tables, and discover new phrases along the way. Drinks are à la carte — just grab yours at the bar and join the conversations. Whether you’re coming solo or with friends, you’ll leave with new connections. After the language exchange… the party begins! Stay with us as we turn up the music, mingle across tables, and dance into the…",
-   "organizer": "Smileys Community | Digital Nomads, Expats & Travelers",
-   "ticket_url": "https://www.meetup.com/istanbul-socialising-networking-group/events/317862568/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "317851719",
    "title": "Language Exchange: Multilanguage & Cultural Social Club",
    "url": "https://www.meetup.com/university-students-istanbul/events/317851719/",
@@ -737,6 +719,23 @@
    "description": "Join us at Yabangee Base for an easygoing evening built around language exchange, cultural exchange, and meeting new people. The format is intentionally free-flowing. Come practice a language you’re learning, share your own language with someone else, or simply meet people from different backgrounds. Whether you’re just starting out in your target language or already comfortable speaking it, there’s no required level and no pressure to speak perfectly. We’ll help get things moving with language and social tables, but you’re free to move around, change languages, join different conversations, and socialize however you like. Stay up to date with Yabangee! Follow @yabangee on Instagram or join…",
    "organizer": "University Students in Istanbul (International & Turkish)",
    "ticket_url": "https://www.meetup.com/university-students-istanbul/events/317851719/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317803762",
+   "title": "🌍 English Practice | Meet Friends (Professional Host)",
+   "url": "https://www.meetup.com/istanbul-english/events/317803762/",
+   "sessions": [
+    {
+     "start": "2026-12-18T23:00+03:00"
+    }
+   ],
+   "venue": "Online event",
+   "description": "**Practice English online in a fun, supportive space, for free!** Get real-time speaking experience, meet new people, and improve fast with guided feedback. 🔑 **What to Expect:** ✅ **Live 1-on-1 Conversations** * Chat with different partners at your level * Each round = 3-5 min vocab warmup + 12 min speaking * Repeat and improve with every session! ✅ **AI Matching + Feedback** * Our smart system pairs you with learners at the same level * Get instant tips & corrections on pronunciation, vocabulary and grammar. ✅ **Come & Go Anytime** * Stay for one round or all four, you’re always welcome! 💬 Why Learners Love This: \\> “It’s like having English\\-speaking friends every night\\.” \\> \\-\\- \\>…",
+   "organizer": "🌎 Istanbul Conversation Exchange | Daily",
+   "ticket_url": "https://www.meetup.com/istanbul-english/events/317803762/",
+   "online": true,
    "registration": true
   },
   {
@@ -758,52 +757,18 @@
   },
   {
    "source": "meetup",
-   "key": "317862784",
-   "title": "Language Exchange in Umraniye",
-   "url": "https://www.meetup.com/marmaray-meetups/events/317862784/",
-   "sessions": [
-    {
-     "start": "2026-12-23T19:00+03:00"
-    }
-   ],
-   "venue": "Atolye Aposkal",
-   "address": "Atatürk, Hilal Sk. 12/A, 34764 Ümraniye/İstanbul",
-   "description": "Another Wednesday, another cozy meet up in our favorite cafe in Umraniye! We usually meet at 7pm, chat, play games and make friends and as we are doing them all we exchange cultures, languages and a different perspective of life at times. Human beings are born social. We are not built for a mechanical life of work, food, sleep and repeat. And nobody can break that cycle but ourselves. This event is free! Break the cycle! 🙂 Let's get social... Follow us on whatsapp for more activites [https://chat.whatsapp.com/LvPcbd2n89vBCfKESPmGXd](https://chat.whatsapp.com/LvPcbd2n89vBCfKESPmGXd)",
-   "organizer": "Marmaray Meetups",
-   "ticket_url": "https://www.meetup.com/marmaray-meetups/events/317862784/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317778109",
+   "key": "317864365",
    "title": "💭 Deep Conversation - All Welcome",
-   "url": "https://www.meetup.com/istanbul-english/events/317778109/",
+   "url": "https://www.meetup.com/istanbul-english/events/317864365/",
    "sessions": [
     {
-     "start": "2026-12-30T21:00+03:00"
+     "start": "2026-12-23T21:00+03:00"
     }
    ],
    "venue": "Online event",
    "description": "Ready for something more meaningful? Welcome to Deep Conversation, where we focus on one question, taken seriously together. We'll start with some light-hearted trivia before proposing some deeper conversations. You'll meet 4 different people to debate it out! Join whenever and leave whenever. See you soon! 🤝 🚀 **Join the event directly here:** [https://speakduo.onelink.me/DlwG/meetup](https://speakduo.onelink.me/DlwG/meetup) ✨ **What to expect:** * 🎥 **Live Video Only:** Because faces say what typing can't. * ⏱️ **One Hour:** Long enough to share a proper laugh and hear something you'll still be thinking about tomorrow. * 😌 **Hosted Rooms:** Every event has someone guiding the space. * 🆓…",
    "organizer": "🌎 Istanbul Conversation Exchange | Daily",
-   "ticket_url": "https://www.meetup.com/istanbul-english/events/317778109/",
-   "online": true,
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317803762",
-   "title": "🌍 English Practice | Meet Friends (Professional Host)",
-   "url": "https://www.meetup.com/istanbul-english/events/317803762/",
-   "sessions": [
-    {
-     "start": "2026-12-18T23:00+03:00"
-    }
-   ],
-   "venue": "Online event",
-   "description": "**Practice English online in a fun, supportive space, for free!** Get real-time speaking experience, meet new people, and improve fast with guided feedback. 🔑 **What to Expect:** ✅ **Live 1-on-1 Conversations** * Chat with different partners at your level * Each round = 3-5 min vocab warmup + 12 min speaking * Repeat and improve with every session! ✅ **AI Matching + Feedback** * Our smart system pairs you with learners at the same level * Get instant tips & corrections on pronunciation, vocabulary and grammar. ✅ **Come & Go Anytime** * Stay for one round or all four, you’re always welcome! 💬 Why Learners Love This: \\> “It’s like having English\\-speaking friends every night\\.” \\> \\-\\- \\>…",
-   "organizer": "🌎 Istanbul Conversation Exchange | Daily",
-   "ticket_url": "https://www.meetup.com/istanbul-english/events/317803762/",
+   "ticket_url": "https://www.meetup.com/istanbul-english/events/317864365/",
    "online": true,
    "registration": true
   },
@@ -826,18 +791,52 @@
   },
   {
    "source": "meetup",
-   "key": "317799154",
+   "key": "317801574",
    "title": "🌍 English Speaking Practice (Professional Host)",
-   "url": "https://www.meetup.com/istanbul-english/events/317799154/",
+   "url": "https://www.meetup.com/istanbul-english/events/317801574/",
    "sessions": [
     {
-     "start": "2026-12-18T13:00+03:00"
+     "start": "2026-12-18T19:00+03:00"
     }
    ],
    "venue": "Online event",
    "description": "**Practice English online in a fun, supportive space, for free!** Get real-time speaking experience, meet new people, and improve fast with guided feedback. 🔑 **What to Expect:** ✅ **Live 1-on-1 Conversations** * Chat with different partners at your level * Each round = 3-5 min vocab warmup + 12 min speaking * Repeat and improve with every session! ✅ **AI Matching + Feedback** * Our smart system pairs you with learners at the same level * Get instant tips & corrections on pronunciation, vocabulary and grammar. ✅ **Come & Go Anytime** * Stay for one round or all four, you’re always welcome! 💬 Why Learners Love This: \\> “It’s like having English\\-speaking friends every night\\.” \\> \\-\\- \\>…",
    "organizer": "🌎 Istanbul Conversation Exchange | Daily",
-   "ticket_url": "https://www.meetup.com/istanbul-english/events/317799154/",
+   "ticket_url": "https://www.meetup.com/istanbul-english/events/317801574/",
+   "online": true,
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317644704",
+   "title": "Act in English: Improv, Acting Games & New Friends",
+   "url": "https://www.meetup.com/entalk-com/events/317644704/",
+   "sessions": [
+    {
+     "start": "2026-12-20T18:30+03:00"
+    }
+   ],
+   "venue": "Nevada Coffee",
+   "address": "Mimar Sinan, Karagazi Sokağı No:14/1, 34672 Üsküdar/İstanbul, Türkiye",
+   "description": "💰 Attendance & Booking: All bookings must be made through our website. Please check the current event price and available package options there, and book your spot first: https://entalkclub.com/events One drink purchase from the café is required. 🎭 Welcome to the one and only English Acting Club of İstanbul. This is not a classroom. This is not another boring speaking circle. This is where English meets emotion, confidence, creativity, and real human connection. Every Sunday, we gather to: ✨ Play improvs 🎬 Perform scenes 😂 Laugh together 🗣 Speak English naturally 🎭 Step out of our comfort zones and onto the stage Whether you are an actor, a complete beginner, an expat, a student, or simply…",
+   "organizer": "EnTalk English Club",
+   "ticket_url": "https://www.meetup.com/entalk-com/events/317644704/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317802478",
+   "title": "☕ Casual Conversation - All Welcome",
+   "url": "https://www.meetup.com/istanbul-english/events/317802478/",
+   "sessions": [
+    {
+     "start": "2026-12-18T21:00+03:00"
+    }
+   ],
+   "venue": "Online event",
+   "description": "Looking for a low-pressure way to meet people? Join us for our Casual Conversation! We'll start with a fun trivia quiz and you'll all meet 4 different people for casual conversation. The event officially opens with a short trivia icebreaker to get the laughs going. Join whenever and leave whenever. See you soon! 👋 🚀 **Join the event directly here:** [https://speakduo.onelink.me/DlwG/meetup](https://speakduo.onelink.me/DlwG/meetup) ✨ **What to expect:** * 🎥 **Live Video Only:** Because faces say what typing can't. * ⏱️ **One Hour:** Long enough to connect, short enough to fit your life. * 😌 **Zero Prep:** Show up as you are in our hosted rooms. * 🆓 **Cost:** Your first 3 events every month…",
+   "organizer": "🌎 Istanbul Conversation Exchange | Daily",
+   "ticket_url": "https://www.meetup.com/istanbul-english/events/317802478/",
    "online": true,
    "registration": true
   },
@@ -998,23 +997,6 @@
   },
   {
    "source": "meetup",
-   "key": "317736661",
-   "title": "Free English Game Night: Vampir Köylü + Taboo",
-   "url": "https://www.meetup.com/istanbul-recommended-boardgames-meetup-group/events/317736661/",
-   "sessions": [
-    {
-     "start": "2026-12-18T19:00+03:00"
-    }
-   ],
-   "venue": "Dozze Kadıköy",
-   "address": "Hasanpaşa, Kurbağalıdere Cd. No:14/A, 34722 Kadıköy/İstanbul",
-   "description": "This Friday we will get together to play Vampir Köylü and Taboo in ENGLISH We will.. 🎲 Play & have fun 🗣️ Practice our English 🍺 Meet new people & hang out afterwards 📍 Location: Kadıköy 🕒 Time: Friday at 19:00 💸 Fee: 200 TRY",
-   "organizer": "Board to Death Istanbul",
-   "ticket_url": "https://www.meetup.com/istanbul-recommended-boardgames-meetup-group/events/317736661/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "316644950",
    "title": "İSTANBUL - KUTU OYUNLARI BULUŞMASI",
    "url": "https://www.meetup.com/masaba%C5%9F%C4%B1-oyun-kulubu/events/316644950/",
@@ -1117,22 +1099,6 @@
   },
   {
    "source": "meetup",
-   "key": "317858950",
-   "title": "KADIKOY Match 26/7",
-   "url": "https://www.meetup.com/eatprayfootball/events/317858950/",
-   "sessions": [
-    {
-     "start": "2026-12-19T20:00+03:00"
-    }
-   ],
-   "description": "Match in Fikirtepe, stadi is 6 min walking from UNALAN metro, EXIT 4. Download App and register there www.eatprayfootball.com",
-   "organizer": "Eat Pray Football",
-   "ticket_url": "https://www.meetup.com/eatprayfootball/events/317858950/",
-   "price_min": 11.0,
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "317850676",
    "title": "Uludağ’a kayağa 🎿",
    "url": "https://www.meetup.com/i%CC%87stanbul-seyahat-kulubu/events/317850676/",
@@ -1146,6 +1112,23 @@
    "description": "Selam 👋 Kış sezonunu 19-20 Aralık hafta sonu Uludağ’da açma keyfi ❄️🏔️ Cumartesi sabah İstanbul’dan yola çıkıp 1 gece konaklamalı keyifli bir kar kaçamağı yapalım. İster kayak/snowboard yapın, ister şömine başında kar manzarasının ve akşam eğlencesinin tadını çıkarın",
    "organizer": "İstanbul seyahat kulübü",
    "ticket_url": "https://www.meetup.com/i%CC%87stanbul-seyahat-kulubu/events/317850676/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317735461",
+   "title": "Istanbul /Beginner Sailing Experience VII",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317735461/",
+   "sessions": [
+    {
+     "start": "2026-12-26T14:00+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 5 of 6 spots left. Ever dreamed of catching the wind and gliding across the Bosphorus like a sea whisperer? 🌊✨ Now’s your moment! Join us for “Yelkene Merhaba” — your magical first hello to sailing, brought to life by the seasoned mariners at a sailing Academy. 🧭 No sailing shoes? No clue how to tie a knot? Perfect. This experience is tailored for curious first-timers looking to dip their toes (and maybe hearts) into the world of sailing. 🫧🛟 💡 Here’s what’s aboard: ⚓ A breeze-through intro to sailing theory — short, sharp,…",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317735461/",
    "registration": true
   },
   {
@@ -1168,36 +1151,37 @@
   },
   {
    "source": "meetup",
-   "key": "317735461",
-   "title": "Istanbul /Beginner Sailing Experience VII",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317735461/",
+   "key": "317704414",
+   "title": "A Taste of Anatolia: Kebabs & Baklava",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317704414/",
    "sessions": [
     {
-     "start": "2026-12-26T14:00+03:00"
+     "start": "2026-12-18T16:00+03:00"
     }
    ],
    "venue": "InterNations Istanbul",
    "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 5 of 6 spots left. Ever dreamed of catching the wind and gliding across the Bosphorus like a sea whisperer? 🌊✨ Now’s your moment! Join us for “Yelkene Merhaba” — your magical first hello to sailing, brought to life by the seasoned mariners at a sailing Academy. 🧭 No sailing shoes? No clue how to tie a knot? Perfect. This experience is tailored for curious first-timers looking to dip their toes (and maybe hearts) into the world of sailing. 🫧🛟 💡 Here’s what’s aboard: ⚓ A breeze-through intro to sailing theory — short, sharp,…",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 7 of 8 spots left. Dear All, Join us at a lively restaurant offering delicious flavors from Anatolian cuisine, including traditional kebabs and baklava. With its inviting outdoor seating area, the restaurant provides a relaxed and enjoyable way to experience authentic Turkish cuisine ([Join InterNations](https://www.internations.org/creator/istanbul_meetup) to see the final location) . Loves, Your host: Aysen Surmen",
    "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317735461/",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317704414/",
    "registration": true
   },
   {
    "source": "meetup",
-   "key": "317844835",
-   "title": "Sips, Stories & New Beginnings Beylikdüzü",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317844835/",
+   "key": "317848043",
+   "title": "Top Secret Network Night: Complete your mission & don't get caught",
+   "url": "https://www.meetup.com/university-students-istanbul/events/317848043/",
    "sessions": [
     {
-     "start": "2026-12-26T14:00+03:00"
+     "start": "2026-12-22T20:00+03:00"
     }
    ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Let’s come together for a relaxing international gathering over tea and coffee, surrounded by a beautiful park view and nature. Whether you’re new to the city or have lived here for years, this is a chance to meet people from different backgrounds, share stories and enjoy a friendly conversation. We’ll look back on 2026, talk about our experiences and share our hopes and plans for 2027. Come as you are, bring a smile and join us for a warm conversation and a peaceful time in nature. Everyone is welcome! 🌍✨ Your host: Maksut. A. LEMAR",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317844835/",
+   "venue": "Yabangee Base Cihangir Pub & Cafe",
+   "address": "Cihangir, Kazancı Yokuşu Sok. 52A, 34310 Beyoğlu/İstanbul, Türkiye",
+   "description": "Your mission, should you choose to accept it... Upon arrival, every guest will receive a sealed envelope containing a Top Secret Mission. Your objective? Complete it naturally through conversation over the course of the evening without anyone figuring out what you're up to. For example, your mission might be to discover six people's hometowns or uncover other seemingly impossible pieces of information. The catch? If people work out what your mission is before the final reveal, you've been compromised. At the end of the evening, selected participants will be invited to reveal their missions. If the audience can't correctly guess what you were trying to achieve, you've successfully completed…",
+   "organizer": "University Students in Istanbul (International & Turkish)",
+   "ticket_url": "https://www.meetup.com/university-students-istanbul/events/317848043/",
+   "price_min": 350.0,
    "registration": true
   },
   {
@@ -1219,23 +1203,6 @@
   },
   {
    "source": "meetup",
-   "key": "317644704",
-   "title": "Act in English: Improv, Acting Games & New Friends",
-   "url": "https://www.meetup.com/entalk-com/events/317644704/",
-   "sessions": [
-    {
-     "start": "2026-12-20T18:30+03:00"
-    }
-   ],
-   "venue": "Nevada Coffee",
-   "address": "Mimar Sinan, Karagazi Sokağı No:14/1, 34672 Üsküdar/İstanbul, Türkiye",
-   "description": "💰 Attendance & Booking: All bookings must be made through our website. Please check the current event price and available package options there, and book your spot first: https://entalkclub.com/events One drink purchase from the café is required. 🎭 Welcome to the one and only English Acting Club of İstanbul. This is not a classroom. This is not another boring speaking circle. This is where English meets emotion, confidence, creativity, and real human connection. Every Sunday, we gather to: ✨ Play improvs 🎬 Perform scenes 😂 Laugh together 🗣 Speak English naturally 🎭 Step out of our comfort zones and onto the stage Whether you are an actor, a complete beginner, an expat, a student, or simply…",
-   "organizer": "EnTalk English Club",
-   "ticket_url": "https://www.meetup.com/entalk-com/events/317644704/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "317746465",
    "title": "Cello Concert-Çellistanbul",
    "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317746465/",
@@ -1253,6 +1220,23 @@
   },
   {
    "source": "meetup",
+   "key": "317844835",
+   "title": "Sips, Stories & New Beginnings Beylikdüzü",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317844835/",
+   "sessions": [
+    {
+     "start": "2026-12-26T14:00+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Let’s come together for a relaxing international gathering over tea and coffee, surrounded by a beautiful park view and nature. Whether you’re new to the city or have lived here for years, this is a chance to meet people from different backgrounds, share stories and enjoy a friendly conversation. We’ll look back on 2026, talk about our experiences and share our hopes and plans for 2027. Come as you are, bring a smile and join us for a warm conversation and a peaceful time in nature. Everyone is welcome! 🌍✨ Your host: Maksut. A. LEMAR",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317844835/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317693972",
    "title": "The Ultimate Christmas Celebratıon in İstanbul",
    "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317693972/",
@@ -1266,6 +1250,40 @@
    "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** ✨ THE ULTIMATE CHRISTMAS CELEBRATION IN ISTANBUL! 🎄🥂 An Exclusive Christmas Night at SPAGO Istanbul Get ready for an unforgettable Christmas celebration in one of Istanbul's most iconic lifestyle destinations! This December, we're bringing together international vibes, sophisticated entertainment, great music, laughter, and exceptional company for a spectacular night at SPAGO Istanbul Join us for an extraordinary evening where festive glamour meets international networking and pure entertainment! 🎧 LIVE DJ PERFORMANCE Feel the rhythm,…",
    "organizer": "InterNations Istanbul Expat Community",
    "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317693972/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317763974",
+   "title": "New Generation Tavern - Yeni Nesil Meyhane Near Bomonti Ada",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317763974/",
+   "sessions": [
+    {
+     "start": "2026-12-18T20:15+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** New generation taverns in Türkey are known as meyhanes with Turkish 80s and 90s Pop Music places sometimes combined with stage cabaret and dance shows, where you can eat, drink and dance around your table. This time we plan to do it @ Bomonti Hakin, which is an elegant and cozy restaurant / club. It’s a fixed menu event. Price and menu details are at the 2nd picture. There is a fix fee and owner wants guaranteed attendance by collecting pre deposits of 50% of the price 1100 TL IBAN TR65 0011 1000 0000 0123 4114 68 Vibe Fine Restoran Ve Bar…",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317763974/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317311901",
+   "title": "Fazıl Say’s Year-End Concert – A Magical Evening of Music",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317311901/",
+   "sessions": [
+    {
+     "start": "2026-12-26T20:30+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Join Us for a Special Evening of Music! Let’s celebrate the end of 2026 with an unforgettable concert by Fazıl Say, the internationally acclaimed Turkish pianist and composer. Accompanied by the Özyeğin Philharmonic Orchestra, Fazıl Say will perform a wonderful selection of works by Mozart and his own compositions. 🎟️ Concert Details & Tickets: https://www.bubilet.com.tr/istanbul/etkinlik/fazil-say-geleneksel-yil-sonu-konseri Tickets are also available through Biletix. And may be on other sites. Please purchase your tickets individually.…",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317311901/",
    "registration": true
   },
   {
@@ -1288,6 +1306,24 @@
   },
   {
    "source": "meetup",
+   "key": "317848057",
+   "title": "Top Secret Network Night: Complete your mission & don't get caught",
+   "url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/events/317848057/",
+   "sessions": [
+    {
+     "start": "2026-12-22T20:00+03:00"
+    }
+   ],
+   "venue": "Yabangee Base Cihangir Pub & Cafe",
+   "address": "Cihangir, Kazancı Yokuşu Sok. 52A, 34310 Beyoğlu/İstanbul, Türkiye",
+   "description": "Your mission, should you choose to accept it... Upon arrival, every guest will receive a sealed envelope containing a Top Secret Mission. Your objective? Complete it naturally through conversation over the course of the evening without anyone figuring out what you're up to. For example, your mission might be to discover six people's hometowns or uncover other seemingly impossible pieces of information. The catch? If people work out what your mission is before the final reveal, you've been compromised. At the end of the evening, selected participants will be invited to reveal their missions. If the audience can't correctly guess what you were trying to achieve, you've successfully completed…",
+   "organizer": "Istanbul Community for Foreigners and English Speakers",
+   "ticket_url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/events/317848057/",
+   "price_min": 350.0,
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317237014",
    "title": "🇹🇷 Turkish Speaking Club | Speak, Practice & Connect",
    "url": "https://www.meetup.com/istanbul-turkish-speaking-culture-club/events/317237014/",
@@ -1301,23 +1337,6 @@
    "description": "Join us for a relaxed **Turkish Speaking Club in Istanbul**, where you can practice everyday Turkish, meet new people, and enjoy a friendly social atmosphere. 🗣️ This is **not a traditional Turkish class**. Our goal is to help you use the Turkish you already know through guided conversations, fun activities, and real-life topics. ### ✨ What to expect 🗣️ **Guided Turkish conversations** We’ll provide topics and questions to keep conversations flowing and help everyone participate. 👥 **Small-group conversations** You’ll speak with different people throughout the event, so you won’t spend the whole session talking to the same person. 🎯 **Real-life Turkish** We’ll focus on Turkish you can…",
    "organizer": "Istanbul Turkish Speaking & Culture Club",
    "ticket_url": "https://www.meetup.com/istanbul-turkish-speaking-culture-club/events/317237014/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317311901",
-   "title": "Fazıl Say’s Year-End Concert – A Magical Evening of Music",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317311901/",
-   "sessions": [
-    {
-     "start": "2026-12-26T20:30+03:00"
-    }
-   ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Join Us for a Special Evening of Music! Let’s celebrate the end of 2026 with an unforgettable concert by Fazıl Say, the internationally acclaimed Turkish pianist and composer. Accompanied by the Özyeğin Philharmonic Orchestra, Fazıl Say will perform a wonderful selection of works by Mozart and his own compositions. 🎟️ Concert Details & Tickets: https://www.bubilet.com.tr/istanbul/etkinlik/fazil-say-geleneksel-yil-sonu-konseri Tickets are also available through Biletix. And may be on other sites. Please purchase your tickets individually.…",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317311901/",
    "registration": true
   },
   {
@@ -1357,7 +1376,7 @@
   {
    "source": "meetup",
    "key": "317861203",
-   "title": "Latin Dance Class",
+   "title": "Free Latin Dance Class for Beginners",
    "url": "https://www.meetup.com/friends-dance-club/events/317861203/",
    "sessions": [
     {
@@ -1366,7 +1385,7 @@
    ],
    "venue": "Dance&More",
    "address": "Ataşehir, İstanbul Barbaros, Başak Cengiz Sok. Varyap Meridian 2C3 B Blok 34746 Ataşehir/İstanbul",
-   "description": "Location: https://maps.app.goo.gl/j9n9429apAtaQVuM9?g_st=ic Whatsapp: https://chat.whatsapp.com/ItW9eySCjrNEVj4BrbKfpi?s=cl&p=i&iam=2",
+   "description": "Join us for a fun and relaxed free **Latin dance session**, led by an experienced instructor with **over 20 years of teaching experience**! Meet new people, enjoy great music, learn some moves, and dance together. No experience or partner needed, just bring your good vibes! Whatsapp: https://chat.whatsapp.com/ItW9eySCjrNEVj4BrbKfpi?s=cl&p=i&iam=2 Location: https://maps.app.goo.gl/j9n9429apAtaQVuM9?g_st=ic Venue: https://danceandmore.com.tr/studyolar/",
    "organizer": "Friends Dance Club",
    "ticket_url": "https://www.meetup.com/friends-dance-club/events/317861203/",
    "registration": true
@@ -1441,18 +1460,18 @@
   },
   {
    "source": "meetup",
-   "key": "317797945",
-   "title": "How to Get Unstuck in Your 2027 Job Search",
-   "url": "https://www.meetup.com/istanbul-startup-idea-to-ipo/events/317797945/",
+   "key": "317827902",
+   "title": "Find a Cofounder, Help or Join a Tech Startup",
+   "url": "https://www.meetup.com/bucharest-startup-founder-101/events/317827902/",
    "sessions": [
     {
-     "start": "2026-12-23T02:00+03:00"
+     "start": "2027-01-08T04:00+03:00"
     }
    ],
    "venue": "Online event",
-   "description": "This event is being promoted by many groups. Our meetup group is participating by promoting this event. This event is organized by Albert's List. Our meetup group is collaborating by promoting this event. This is an online event. Attendees can be located anywhere in the world! This event is FREE to attend! In order to attend, please register here: [https://www.eventbrite.com/e/how-to-get-unstuck-in-your-2027-job-search-tickets-2006239652808?aff=oddtdtcreator&keep_tld=true](https://www.eventbrite.com/e/how-to-get-unstuck-in-your-2027-job-search-tickets-2006239652808?aff=oddtdtcreator&keep_tld=true) The New Year is coming. Don't go into the holidays wondering what will be - set your destiny…",
-   "organizer": "Istanbul Startup: Idea to IPO",
-   "ticket_url": "https://www.meetup.com/istanbul-startup-idea-to-ipo/events/317797945/",
+   "description": "**Welcome to Startup Oasis in collaboration with Founder Institute!** We've made it to the **Champions League Grand Final**! In this specific meeting, we are featuring the founders who were voted the winners from our Division Championships. Everything else will function the same as our regular virtual event. If you are a startup founder, developer, UX designer, marketer, or anyone else in the tech ecosystem looking to start, join, or help a tech startup, this event is for you! Startup founders pitch their business or idea to the audience like on Shark Tank. The audience votes on a winner, then the founders get their own breakout room to continue building, workshopping, and/or onboarding the…",
+   "organizer": "Bucharest Startup Founder 101",
+   "ticket_url": "https://www.meetup.com/bucharest-startup-founder-101/events/317827902/",
    "online": true,
    "registration": true
   },
@@ -1471,6 +1490,23 @@
    "description": "Serbest Kürsü’de herkese bir kez söz veriyoruz. Bildiğin bir konuyu kısaca öğretebilir, geliştirdiğin uygulamanın demosunu gösterebilir ya da girişimcilikle ilgili aklındaki bir konuyu masaya koyabilirsin. Sıra herkese bir kez gelir; söz sendeyken kürsü senin. **Neler paylaşabilirsin?** * Bildiğin bir şeyi öğret: bir araç, bir yöntem, bir beceri * Uygulamanın, ürününün ya da yan projenin demosunu göster * Girişimcilikle ilgili bir deneyimi, soruyu ya da fikri paylaş **Nasıl işliyor?** Herkes sırayla bir kez söz alıyor. Konuşmak istemezsen dinleyebilir, sorularınla katkıda bulunabilirsin. Hazırlanmış bir sunum şart değil; demo göstereceksen bilgisayarını getirebilirsin. **Kimler…",
    "organizer": "Netywork",
    "ticket_url": "https://www.meetup.com/joinnetywork/events/317632945/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317797945",
+   "title": "How to Get Unstuck in Your 2027 Job Search",
+   "url": "https://www.meetup.com/istanbul-startup-idea-to-ipo/events/317797945/",
+   "sessions": [
+    {
+     "start": "2026-12-23T02:00+03:00"
+    }
+   ],
+   "venue": "Online event",
+   "description": "This event is being promoted by many groups. Our meetup group is participating by promoting this event. This event is organized by Albert's List. Our meetup group is collaborating by promoting this event. This is an online event. Attendees can be located anywhere in the world! This event is FREE to attend! In order to attend, please register here: [https://www.eventbrite.com/e/how-to-get-unstuck-in-your-2027-job-search-tickets-2006239652808?aff=oddtdtcreator&keep_tld=true](https://www.eventbrite.com/e/how-to-get-unstuck-in-your-2027-job-search-tickets-2006239652808?aff=oddtdtcreator&keep_tld=true) The New Year is coming. Don't go into the holidays wondering what will be - set your destiny…",
+   "organizer": "Istanbul Startup: Idea to IPO",
+   "ticket_url": "https://www.meetup.com/istanbul-startup-idea-to-ipo/events/317797945/",
+   "online": true,
    "registration": true
   },
   {
@@ -1509,18 +1545,18 @@
   },
   {
    "source": "meetup",
-   "key": "317777429",
+   "key": "317863324",
    "title": "🌍Founders for Founders (F4F): Meetup for Entrepreneurs",
-   "url": "https://www.meetup.com/istanbul-english/events/317777429/",
+   "url": "https://www.meetup.com/istanbul-english/events/317863324/",
    "sessions": [
     {
-     "start": "2026-12-30T20:00+03:00"
+     "start": "2026-12-23T20:00+03:00"
     }
    ],
    "venue": "Online event",
    "description": "**Founders for Founders (F4F): one hour, four founders, real conversations. Every Wednesday.** *Talk it out, build it better.* * This is a special FREE weekly event for founders all over the world. Building something is a rollercoaster, and it's a whole lot better with people who *get it*. Founders for Founders is our weekly get-together where you meet other entrepreneurs, talk through what you're working on, and leave with fresh ideas and new connections. Here's how it works: * **⏱️ One hour, once a week:** an easy, energising break in your week * **🤝 Meet 4 different founders:** we personally put you in touch with four others, so every conversation counts * **💬 Real talk (English):**…",
    "organizer": "🌎 Istanbul Conversation Exchange | Daily",
-   "ticket_url": "https://www.meetup.com/istanbul-english/events/317777429/",
+   "ticket_url": "https://www.meetup.com/istanbul-english/events/317863324/",
    "online": true,
    "registration": true
   },
@@ -1573,24 +1609,6 @@
    "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Dear Internations members, If you want to unwind right after the New Year rush, enjoy wonderful food and exquisite wines accompanied by jazz music, and simply breathe, this evening is perfect for you. Step into an atmosphere where elegance, warmth, and tranquility prevail as we celebrate the cozy spirit of the holiday season just a little late. From our cozy, enclosed rooftop terrace offering sunset views on three sides, let the soft sounds of a jazz selection curated by me and a rich feast of wine and food transport you to a peaceful…",
    "organizer": "InterNations Istanbul Expat Community",
    "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317789541/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317848057",
-   "title": "Top Secret Network Night: Complete your mission & don't get caught",
-   "url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/events/317848057/",
-   "sessions": [
-    {
-     "start": "2026-12-22T20:00+03:00"
-    }
-   ],
-   "venue": "Yabangee Base Cihangir Pub & Cafe",
-   "address": "Cihangir, Kazancı Yokuşu Sok. 52A, 34310 Beyoğlu/İstanbul, Türkiye",
-   "description": "Your mission, should you choose to accept it... Upon arrival, every guest will receive a sealed envelope containing a Top Secret Mission. Your objective? Complete it naturally through conversation over the course of the evening without anyone figuring out what you're up to. For example, your mission might be to discover six people's hometowns or uncover other seemingly impossible pieces of information. The catch? If people work out what your mission is before the final reveal, you've been compromised. At the end of the evening, selected participants will be invited to reveal their missions. If the audience can't correctly guess what you were trying to achieve, you've successfully completed…",
-   "organizer": "Istanbul Community for Foreigners and English Speakers",
-   "ticket_url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/events/317848057/",
-   "price_min": 350.0,
    "registration": true
   }
  ]
