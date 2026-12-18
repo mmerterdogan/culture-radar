@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T11:45+03:00",
+ "fetched_at": "2026-12-18T19:14+03:00",
  "items": [
   {
    "source": "meetup",
@@ -30,6 +30,40 @@
    ],
    "organizer": "Kasket Etkinlik Kulübü",
    "ticket_url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548421/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317450994",
+   "title": "Women’s C.O.R.E. Circle (Online):Come as You Are, Connect & Reflect on your year",
+   "url": "https://www.meetup.com/corecollectiveinternationalsisterhood/events/317450994/",
+   "sessions": [
+    {
+     "start": "2026-12-29T20:00+03:00"
+    }
+   ],
+   "venue": "Online event",
+   "description": "The year went by so fast and maybe you didn't really took the time to have a good look at what all happened. 🧡 You did a lot, carried a lot. In this circle, we look back and decide what comes with us. Women’s C.O.R.E. Circle is an online circle for women who are done shrinking. 💗 Filled with music, real conversations and **a room where you don’t have to perform.** 🎟 Free to join, donation based. Every woman has a seat, whether she gives or not. If the circle touches you, you can give any amount that feels right for attending it [with this link.](https://buy.stripe.com/fZueV58okf0EdYa0yM4wM00) Your gift keeps this circle open for the next woman who needs it. 🤍 You’re not too much. Just were…",
+   "organizer": "The C.O.R.E. Collective International Sisterhood",
+   "ticket_url": "https://www.meetup.com/corecollectiveinternationalsisterhood/events/317450994/",
+   "online": true,
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "316941889",
+   "title": "International Social Night 🌙 in Istanbul",
+   "url": "https://www.meetup.com/istanbul-big-social-and-activities/events/316941889/",
+   "sessions": [
+    {
+     "start": "2026-12-19T19:30+03:00"
+    }
+   ],
+   "venue": "Art Stage Collective",
+   "address": "Kazancı Yokuşu, 52/A",
+   "description": "Welcome People in their 20s and 30s from all over. [Click this to join whatsapp groupchat](https://chat.whatsapp.com/DxC1q7YnZM246UBZHHdRP5) We meet every Saturday at 7:30 PM to 2am. It’s a space for conversation, not just connection. entrance fee : free ( but from 8:30pm, there is entrance fee 200lira If you want real talk, real friends, and real fun, come through. This is not dating event and just for friendly vibe and socialize We also have Song Quiz Game with Kahoot at 9:30 pm and Cuban DJ performance starts at 10 pm The venue has non-smoking and smoking area Let’s create a new story, together. Girişte, doğrulanmış bir üye tarafından davet edilmemiş veya bir kadın eşliğinde olmayan…",
+   "organizer": "Istanbul Big Social and Activities",
+   "ticket_url": "https://www.meetup.com/istanbul-big-social-and-activities/events/316941889/",
    "registration": true
   },
   {
@@ -79,40 +113,6 @@
    "description": "Bir fikri sıfırdan alıp yaşayan, nefes alan bir girişime dönüştürme cesaretini gösteren vizyonerleri ve liderleri Netywork Founders Kulübü buluşmamıza davet ediyoruz! Netywork ekosisteminin çekirdeğini oluşturan bu kulübümüzde, start-up dünyasının inişli çıkışlı yolculuğunu konuşmak, iş modellerini ölçeklendirmek ve küresel vizyona sahip projelerin temellerini atmak için bir araya geliyoruz. Sadece başarı hikayelerini değil, büyüme sancılarını, pivot süreçlerini ve pazardaki gerçekçi zorlukları da masaya yatırıyoruz. Neler Konuşacağız? / Neden Katılmalısın? Strateji ve Ölçekleme (Scale-up): Fikir aşamasından ticarileşmeye, ekip kurmaktan operasyonel süreçlerin yönetimine kadar…",
    "organizer": "Netywork",
    "ticket_url": "https://www.meetup.com/joinnetywork/events/317632698/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317583282",
-   "title": "GenAI Hacks for Founders and Startups",
-   "url": "https://www.meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282/",
-   "sessions": [
-    {
-     "start": "2026-12-18T20:00+03:00"
-    }
-   ],
-   "venue": "Online event",
-   "description": "https://meet.google.com/xyi-sagc-jwf **AI moves fast — how to stand out and be ahead of everyone** Bring your favorite tools, your latest discoveries, and your questions — this meetup is all about sharing what really works in practice. Alongside other startup founders, we’ll exchange up-to-date insights on AI trends, challenges, and customer stories — helping each other stay current, learn faster, and maybe even get a step ahead of the curve.",
-   "organizer": "GenAI Hacks for Founders and Startup Teams",
-   "ticket_url": "https://www.meetup.com/genai-hacks-for-founders-and-startup-teams/events/317583282/",
-   "online": true,
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "316941889",
-   "title": "International Social Night 🌙 in Istanbul",
-   "url": "https://www.meetup.com/istanbul-big-social-and-activities/events/316941889/",
-   "sessions": [
-    {
-     "start": "2026-12-19T19:30+03:00"
-    }
-   ],
-   "venue": "Art Stage Collective",
-   "address": "Kazancı Yokuşu, 52/A",
-   "description": "Welcome People in their 20s and 30s from all over. [Click this to join whatsapp groupchat](https://chat.whatsapp.com/DxC1q7YnZM246UBZHHdRP5) We meet every Saturday at 7:30 PM to 2am. It’s a space for conversation, not just connection. entrance fee : free ( but from 8:30pm, there is entrance fee 200lira If you want real talk, real friends, and real fun, come through. This is not dating event and just for friendly vibe and socialize We also have Song Quiz Game with Kahoot at 9:30 pm and Cuban DJ performance starts at 10 pm The venue has non-smoking and smoking area Let’s create a new story, together. Girişte, doğrulanmış bir üye tarafından davet edilmemiş veya bir kadın eşliğinde olmayan…",
-   "organizer": "Istanbul Big Social and Activities",
-   "ticket_url": "https://www.meetup.com/istanbul-big-social-and-activities/events/316941889/",
    "registration": true
   },
   {
@@ -168,36 +168,19 @@
   },
   {
    "source": "meetup",
-   "key": "317450994",
-   "title": "Women’s C.O.R.E. Circle (Online):Come as You Are, Connect & Reflect on your year",
-   "url": "https://www.meetup.com/corecollectiveinternationalsisterhood/events/317450994/",
+   "key": "317713077",
+   "title": "Earthlings from Istanbul - Kadikoy Weekly 🍻",
+   "url": "https://www.meetup.com/earthlings-from-istanbul/events/317713077/",
    "sessions": [
     {
-     "start": "2026-12-29T20:00+03:00"
+     "start": "2026-12-19T19:30+03:00"
     }
    ],
-   "venue": "Online event",
-   "description": "The year went by so fast and maybe you didn't really took the time to have a good look at what all happened. 🧡 You did a lot, carried a lot. In this circle, we look back and decide what comes with us. Women’s C.O.R.E. Circle is an online circle for women who are done shrinking. 💗 Filled with music, real conversations and **a room where you don’t have to perform.** 🎟 Free to join, donation based. Every woman has a seat, whether she gives or not. If the circle touches you, you can give any amount that feels right for attending it [with this link.](https://buy.stripe.com/fZueV58okf0EdYa0yM4wM00) Your gift keeps this circle open for the next woman who needs it. 🤍 You’re not too much. Just were…",
-   "organizer": "The C.O.R.E. Collective International Sisterhood",
-   "ticket_url": "https://www.meetup.com/corecollectiveinternationalsisterhood/events/317450994/",
-   "online": true,
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317832353",
-   "title": "Practice English Socially in Üsküdar",
-   "url": "https://www.meetup.com/socialenglish1/events/317832353/",
-   "sessions": [
-    {
-     "start": "2026-12-26T16:00+03:00"
-    }
-   ],
-   "venue": "Hemhal Cafe",
-   "address": "Mimar Sinan, İmam Nasır Sk. no:12, 34660 Üsküdar/İstanbul",
-   "description": "It's time to speak up!🥳 Follow our Instagram for exclusive content ;) Whether you're a beginner or an advanced speaker, join us for an interactive language event that encourages you to connect with others and take your English skills to new heights. Engage in thought-provoking conversations, participate in fun language activities, and gain valuable feedback from beautiful friends",
-   "organizer": "Social English",
-   "ticket_url": "https://www.meetup.com/socialenglish1/events/317832353/",
+   "venue": "London Pub",
+   "address": "Caferağa, No, Piri Çvş. Sk No:13, 34714 Kadıköy/İstanbul, Türkiye",
+   "description": "Welcome everyone 🤝🏻 The only language of the community is English. Every Saturday starts at **7:30 pm** 🕖 **Whatsapp:** **[Earthlings from Istanbul](https://chat.whatsapp.com/KGa4zkXcV9VF1GjvVhwdQ8)** **Instagram:** **[@earthlingsglobal](https://www.instagram.com/earthlingsglobal/)** (sharing weekly) We have our own floor for this event at: Kadıkoy Ziya Bey (Umbrella) Street - London Pub 🍹 [London Pub - Umbrella Street ](https://maps.app.goo.gl/M5KSKgBcrUdCgtDz8) there is your link 🧭 Their Instagram: [London Pub](https://www.instagram.com/londonpub_kadikoy?igsh=MXB1Z3ZmMmk5NjR0Yg==) check it out Good place, nice chats and special discounts for Earthlings. Cheers! 🍻 Come and join us…",
+   "organizer": "Earthlings From Istanbul",
+   "ticket_url": "https://www.meetup.com/earthlings-from-istanbul/events/317713077/",
    "registration": true
   },
   {
@@ -284,19 +267,19 @@
   },
   {
    "source": "meetup",
-   "key": "317814511",
-   "title": "After Work Rest Day Chilling",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317814511/",
+   "key": "317642981",
+   "title": "Leading the AI-Native Organization | İstanbul · 21 Aralık",
+   "url": "https://www.meetup.com/ai-chill/events/317642981/",
    "sessions": [
     {
-     "start": "2026-12-18T13:00+03:00"
+     "start": "2026-12-21T09:00+03:00"
     }
    ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** The best way to leave the busy work schedule for a moment is coffee and conversation. Your hosts: Tahir M. KİRAS, Ali Demir",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317814511/",
+   "venue": "Mövenpick Hotel Istanbul Bosphorus",
+   "address": "Balmumcu, Barbaros Blv. No:165, 34349 Beşiktaş/İstanbul, Türkiye",
+   "description": "Yöneticiler ve dönüşüm liderleri için bir günlük çalışma. Yapay zekâ önceliklerini, yatırım kararlarını ve yönetişim sorumluluklarını ele alın. AI Money Map ile yatırımları sahiplik ve ölçülebilir sonuçlarla ilişkilendirin. 21 Aralık 2026, 09:00–17:00 (İstanbul saati). Eğitim dili: Türkçe / İngilizce. Mövenpick Hotel Istanbul Bosphorus Eğitim ücreti €980 + KDV. Meetup üzerinden ücretsiz RSVP ile ilginizi bildirebilirsiniz. Kesin kayıt ve ödeme HimerAgile üzerinden yapılır. [Eğitim detayları ve kayıt](https://www.himeragile.com/event-details/leading-the-ai-native-organization)",
+   "organizer": "AI & Chill",
+   "ticket_url": "https://www.meetup.com/ai-chill/events/317642981/",
    "registration": true
   },
   {
@@ -335,19 +318,19 @@
   },
   {
    "source": "meetup",
-   "key": "317713077",
-   "title": "Earthlings from Istanbul - Kadikoy Weekly 🍻",
-   "url": "https://www.meetup.com/earthlings-from-istanbul/events/317713077/",
+   "key": "317832353",
+   "title": "Practice English Socially in Üsküdar",
+   "url": "https://www.meetup.com/socialenglish1/events/317832353/",
    "sessions": [
     {
-     "start": "2026-12-19T19:30+03:00"
+     "start": "2026-12-26T16:00+03:00"
     }
    ],
-   "venue": "London Pub",
-   "address": "Caferağa, No, Piri Çvş. Sk No:13, 34714 Kadıköy/İstanbul, Türkiye",
-   "description": "Welcome everyone 🤝🏻 The only language of the community is English. Every Saturday starts at **7:30 pm** 🕖 **Whatsapp:** **[Earthlings from Istanbul](https://chat.whatsapp.com/KGa4zkXcV9VF1GjvVhwdQ8)** **Instagram:** **[@earthlingsglobal](https://www.instagram.com/earthlingsglobal/)** (sharing weekly) We have our own floor for this event at: Kadıkoy Ziya Bey (Umbrella) Street - London Pub 🍹 [London Pub - Umbrella Street ](https://maps.app.goo.gl/M5KSKgBcrUdCgtDz8) there is your link 🧭 Their Instagram: [London Pub](https://www.instagram.com/londonpub_kadikoy?igsh=MXB1Z3ZmMmk5NjR0Yg==) check it out Good place, nice chats and special discounts for Earthlings. Cheers! 🍻 Come and join us…",
-   "organizer": "Earthlings From Istanbul",
-   "ticket_url": "https://www.meetup.com/earthlings-from-istanbul/events/317713077/",
+   "venue": "Hemhal Cafe",
+   "address": "Mimar Sinan, İmam Nasır Sk. no:12, 34660 Üsküdar/İstanbul",
+   "description": "It's time to speak up!🥳 Follow our Instagram for exclusive content ;) Whether you're a beginner or an advanced speaker, join us for an interactive language event that encourages you to connect with others and take your English skills to new heights. Engage in thought-provoking conversations, participate in fun language activities, and gain valuable feedback from beautiful friends",
+   "organizer": "Social English",
+   "ticket_url": "https://www.meetup.com/socialenglish1/events/317832353/",
    "registration": true
   },
   {
@@ -533,23 +516,6 @@
   },
   {
    "source": "meetup",
-   "key": "317847855",
-   "title": "Movie Together",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317847855/",
-   "sessions": [
-    {
-     "start": "2026-12-19T18:00+03:00"
-    }
-   ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 2 of 6 spots left. Hello all! We will watch \"2 Aile Arasında\" (Between Two Families), a Turkish comedy, together. The film starts at 18:15 and lasts 2 hours and 17 minutes. We will meet on the cinema hall floor at 18:00 for a quick coffee together. After the movie we will enjoy the new year decorations on Bagdat Caddesi and pick a restaurant together for dinner/drinks. Here is the link for the tickets: ([Join InterNations](https://www.internations.org/creator/istanbul_meetup) to see the final location) Your host: Sebnem…",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317847855/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "317674050",
    "title": "EnTalk Üsküdar Corner",
    "url": "https://www.meetup.com/entalk-com/events/317674050/",
@@ -563,6 +529,23 @@
    "description": "**💰 Attendance & Booking:** All bookings must be made through our website. Please check the current event price and available package options there, and book your spot first: **entalkclub.com/events** After that, you can click **“Going”** on Meetup as well. **🎁 First time at Entalk?** Your first event is free — just book your first spot through our website. 🔴 **Who Can Join?** English speakers and learners of all levels—whether you're a beginner or advanced, everyone is welcome! 🔴 **What We Do:** We create a friendly English-speaking environment where we discuss general topics like culture, language, experiences, and more. ⭕ **Rules to Follow:** * No discussions about politics or religion.…",
    "organizer": "EnTalk English Club",
    "ticket_url": "https://www.meetup.com/entalk-com/events/317674050/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317847855",
+   "title": "Movie Together",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317847855/",
+   "sessions": [
+    {
+     "start": "2026-12-19T18:00+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 2 of 6 spots left. Hello all! We will watch \"2 Aile Arasında\" (Between Two Families), a Turkish comedy, together. The film starts at 18:15 and lasts 2 hours and 17 minutes. We will meet on the cinema hall floor at 18:00 for a quick coffee together. After the movie we will enjoy the new year decorations on Bagdat Caddesi and pick a restaurant together for dinner/drinks. Here is the link for the tickets: ([Join InterNations](https://www.internations.org/creator/istanbul_meetup) to see the final location) Your host: Sebnem…",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317847855/",
    "registration": true
   },
   {
@@ -1151,19 +1134,19 @@
   },
   {
    "source": "meetup",
-   "key": "317704414",
-   "title": "A Taste of Anatolia: Kebabs & Baklava",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317704414/",
+   "key": "317844835",
+   "title": "Sips, Stories & New Beginnings Beylikdüzü",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317844835/",
    "sessions": [
     {
-     "start": "2026-12-18T16:00+03:00"
+     "start": "2026-12-26T14:00+03:00"
     }
    ],
    "venue": "InterNations Istanbul",
    "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 7 of 8 spots left. Dear All, Join us at a lively restaurant offering delicious flavors from Anatolian cuisine, including traditional kebabs and baklava. With its inviting outdoor seating area, the restaurant provides a relaxed and enjoyable way to experience authentic Turkish cuisine ([Join InterNations](https://www.internations.org/creator/istanbul_meetup) to see the final location) . Loves, Your host: Aysen Surmen",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Let’s come together for a relaxing international gathering over tea and coffee, surrounded by a beautiful park view and nature. Whether you’re new to the city or have lived here for years, this is a chance to meet people from different backgrounds, share stories and enjoy a friendly conversation. We’ll look back on 2026, talk about our experiences and share our hopes and plans for 2027. Come as you are, bring a smile and join us for a warm conversation and a peaceful time in nature. Everyone is welcome! 🌍✨ Your host: Maksut. A. LEMAR",
    "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317704414/",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317844835/",
    "registration": true
   },
   {
@@ -1203,36 +1186,19 @@
   },
   {
    "source": "meetup",
-   "key": "317746465",
-   "title": "Cello Concert-Çellistanbul",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317746465/",
+   "key": "317873298",
+   "title": "📢 Discovery Day \"Cloud Practitioner Essentials\"",
+   "url": "https://www.meetup.com/aws-egitim-training-group-turkey/events/317873298/",
    "sessions": [
     {
-     "start": "2026-12-19T20:00+03:00"
+     "start": "2026-12-23T16:00+03:00"
     }
    ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Dear friend's Who ever interested the mesmerizing sound of Cello here is the wonderful concert. The Ensemble named \"Çellistanbul\" going to present a concert at Yeldeğirmeni-Kadıköy. They will be playing works by Vivaldi, Schubert, Saint-saens, Piazzola, Gershwin, Popper. Incorporating a wide range of musical genres into its repertoire, the ensemble has presented tango programmes with bandoneon player Tolga Salman and pianist Orçun Orçunsel. It has further broadened its musical horizons through collaborations and concerts with artists from…",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317746465/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317844835",
-   "title": "Sips, Stories & New Beginnings Beylikdüzü",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317844835/",
-   "sessions": [
-    {
-     "start": "2026-12-26T14:00+03:00"
-    }
-   ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Let’s come together for a relaxing international gathering over tea and coffee, surrounded by a beautiful park view and nature. Whether you’re new to the city or have lived here for years, this is a chance to meet people from different backgrounds, share stories and enjoy a friendly conversation. We’ll look back on 2026, talk about our experiences and share our hopes and plans for 2027. Come as you are, bring a smile and join us for a warm conversation and a peaceful time in nature. Everyone is welcome! 🌍✨ Your host: Maksut. A. LEMAR",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317844835/",
+   "venue": "Online event",
+   "description": "**[Kayıt İçin Tıklayınız!](https://us06web.zoom.us/meeting/register/lcIKb1rnRqGFYaqZD7Q2MA)** Değerli Katılımcımız, \\*\\**Discovery Day \"Cloud Practitioner Essentials (Bulut Bilişim Temelleri ) etkinliğimiz* Yönetim Academy \\| Cloud and Cloud \\| Callie \\- Founder AWS Ambassador AWS Trainer - Champion AWS Authorized Training Partner Founder AWS Authorized Consulting Partner Founder ünvanlarına sahip kurucumuz Barış Bilen Vural tarafından verilecektir. Temel seviyede,bulut bilişime giriş yapmak isteyenler için düzenlediğimiz **Discovery Day \"*Cloud Practitioner Essentials*\" (Bulut Bilişim Temelleri )** etkinliğimize davetlisiniz. Bu etkinlik; * Bulut bilişim dünyasına adım atmak isteyen * AWS…",
+   "organizer": "AWS Eğitim Grubu - Türkiye (AWS Training Group - Turkey)",
+   "ticket_url": "https://www.meetup.com/aws-egitim-training-group-turkey/events/317873298/",
+   "online": true,
    "registration": true
   },
   {
@@ -1254,40 +1220,6 @@
   },
   {
    "source": "meetup",
-   "key": "317763974",
-   "title": "New Generation Tavern - Yeni Nesil Meyhane Near Bomonti Ada",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317763974/",
-   "sessions": [
-    {
-     "start": "2026-12-18T20:15+03:00"
-    }
-   ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** New generation taverns in Türkey are known as meyhanes with Turkish 80s and 90s Pop Music places sometimes combined with stage cabaret and dance shows, where you can eat, drink and dance around your table. This time we plan to do it @ Bomonti Hakin, which is an elegant and cozy restaurant / club. It’s a fixed menu event. Price and menu details are at the 2nd picture. There is a fix fee and owner wants guaranteed attendance by collecting pre deposits of 50% of the price 1100 TL IBAN TR65 0011 1000 0000 0123 4114 68 Vibe Fine Restoran Ve Bar…",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317763974/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317311901",
-   "title": "Fazıl Say’s Year-End Concert – A Magical Evening of Music",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317311901/",
-   "sessions": [
-    {
-     "start": "2026-12-26T20:30+03:00"
-    }
-   ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Join Us for a Special Evening of Music! Let’s celebrate the end of 2026 with an unforgettable concert by Fazıl Say, the internationally acclaimed Turkish pianist and composer. Accompanied by the Özyeğin Philharmonic Orchestra, Fazıl Say will perform a wonderful selection of works by Mozart and his own compositions. 🎟️ Concert Details & Tickets: https://www.bubilet.com.tr/istanbul/etkinlik/fazil-say-geleneksel-yil-sonu-konseri Tickets are also available through Biletix. And may be on other sites. Please purchase your tickets individually.…",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317311901/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "317847831",
    "title": "Jingle & Mingle Christmas Party (Featuring Secret Santa)",
    "url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/events/317847831/",
@@ -1302,6 +1234,40 @@
    "organizer": "Istanbul Community for Foreigners and English Speakers",
    "ticket_url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/events/317847831/",
    "price_min": 300.0,
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317763606",
+   "title": "Theater Play",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317763606/",
+   "sessions": [
+    {
+     "start": "2027-01-30T19:15+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 0 of 6 spots left. Hello all! \"Boşanma Teklifi\" (Divorce proposal) is a one act comedy in Turkish. The play starts at 20:00 and lasts 75 minutes. We will meet at the coffee shop close by to get a coffee and/or dessert together. We can also have a second dessert and/or a drink after the play with those who are interested. Do not hesitate to join the social part only in case you are not a theater person. Please buy your own ticket via the link ([Join InterNations](https://www.internations.org/creator/istanbul_meetup) to see…",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317763606/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317852364",
+   "title": "Morning Coffee Concert",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317852364/",
+   "sessions": [
+    {
+     "start": "2027-01-31T10:00+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** ISTANBUL CHAMBER ORCHESTRA Conductor: Paolo BIANCALANA Soloists: DUO SOLLINI & BARBATANO (piano duo) Program: W.A. MOZART Concerto for Two Pianos and Orchestra No. 10 in E-flat Major, K. 365 (316a) J. HAYDN Symphony No. 52 in C Minor, Hob. I:52 The \"Coffee Concert\"—presented in the unique atmosphere of the ([Join InterNations](https://www.internations.org/creator/istanbul_meetup) to see the final location) will have the Istanbul Chamber Orchestra, conducted by Paolo Biancalana, alongside the Italian piano duo, Duo Sollini & Barbatano, for…",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317852364/",
    "registration": true
   },
   {
@@ -1341,6 +1307,23 @@
   },
   {
    "source": "meetup",
+   "key": "317311901",
+   "title": "Fazıl Say’s Year-End Concert – A Magical Evening of Music",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317311901/",
+   "sessions": [
+    {
+     "start": "2026-12-26T20:30+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Join Us for a Special Evening of Music! Let’s celebrate the end of 2026 with an unforgettable concert by Fazıl Say, the internationally acclaimed Turkish pianist and composer. Accompanied by the Özyeğin Philharmonic Orchestra, Fazıl Say will perform a wonderful selection of works by Mozart and his own compositions. 🎟️ Concert Details & Tickets: https://www.bubilet.com.tr/istanbul/etkinlik/fazil-say-geleneksel-yil-sonu-konseri Tickets are also available through Biletix. And may be on other sites. Please purchase your tickets individually.…",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317311901/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317604172",
    "title": "🎸 DUMAN LIVE IN ISTANBUL!",
    "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317604172/",
@@ -1354,6 +1337,23 @@
    "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Rock Music, Great Vibes & New Friendships! 🤘 Are you ready for an unforgettable rock night in Istanbul? Join us for an amazing live concert by DUMAN, one of Turkey’s most iconic rock bands! Let’s enjoy great live music, sing along to our favorite songs, dance, meet new people and share an incredible night together. 📅 Date: Sunday, 20 December 2026 🕘 Time: 21:00 📍 Venue: Volkswagen Arena, Istanbul 🎟️ Ticket Category: Front of Stage – Standing 🎫 TICKET PRICE: 1,295 TL Tickets are available through Bubilet. 👉 BUY YOUR TICKET HERE:…",
    "organizer": "InterNations Istanbul Expat Community",
    "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317604172/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317746465",
+   "title": "Cello Concert-Çellistanbul",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317746465/",
+   "sessions": [
+    {
+     "start": "2026-12-19T20:00+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Dear friend's Who ever interested the mesmerizing sound of Cello here is the wonderful concert. The Ensemble named \"Çellistanbul\" going to present a concert at Yeldeğirmeni-Kadıköy. They will be playing works by Vivaldi, Schubert, Saint-saens, Piazzola, Gershwin, Popper. Incorporating a wide range of musical genres into its repertoire, the ensemble has presented tango programmes with bandoneon player Tolga Salman and pianist Orçun Orçunsel. It has further broadened its musical horizons through collaborations and concerts with artists from…",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317746465/",
    "registration": true
   },
   {
@@ -1511,23 +1511,6 @@
   },
   {
    "source": "meetup",
-   "key": "317642981",
-   "title": "Leading the AI-Native Organization | İstanbul · 21 Aralık",
-   "url": "https://www.meetup.com/ai-chill/events/317642981/",
-   "sessions": [
-    {
-     "start": "2026-12-21T09:00+03:00"
-    }
-   ],
-   "venue": "Mövenpick Hotel Istanbul Bosphorus",
-   "address": "Balmumcu, Barbaros Blv. No:165, 34349 Beşiktaş/İstanbul, Türkiye",
-   "description": "Yöneticiler ve dönüşüm liderleri için bir günlük çalışma. Yapay zekâ önceliklerini, yatırım kararlarını ve yönetişim sorumluluklarını ele alın. AI Money Map ile yatırımları sahiplik ve ölçülebilir sonuçlarla ilişkilendirin. 21 Aralık 2026, 09:00–17:00 (İstanbul saati). Eğitim dili: Türkçe / İngilizce. Mövenpick Hotel Istanbul Bosphorus Eğitim ücreti €980 + KDV. Meetup üzerinden ücretsiz RSVP ile ilginizi bildirebilirsiniz. Kesin kayıt ve ödeme HimerAgile üzerinden yapılır. [Eğitim detayları ve kayıt](https://www.himeragile.com/event-details/leading-the-ai-native-organization)",
-   "organizer": "AI & Chill",
-   "ticket_url": "https://www.meetup.com/ai-chill/events/317642981/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "317655050",
    "title": "The November 2026 Jobs Report/Inflation Updates + Recapping 2026",
    "url": "https://www.meetup.com/istanbul-startup-idea-to-ipo/events/317655050/",
@@ -1596,19 +1579,19 @@
   },
   {
    "source": "meetup",
-   "key": "317789541",
-   "title": "Late Christmas: Jazz, Wine & Golden Horn Sunset",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317789541/",
+   "key": "317804239",
+   "title": "İş İngilizcesi: bir fikir sunmak · canlı ders (B1+)",
+   "url": "https://www.meetup.com/let-s-talk-english/events/317804239/",
    "sessions": [
     {
-     "start": "2027-01-02T18:30+03:00"
+     "start": "2026-12-24T11:00+03:00"
     }
    ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Dear Internations members, If you want to unwind right after the New Year rush, enjoy wonderful food and exquisite wines accompanied by jazz music, and simply breathe, this evening is perfect for you. Step into an atmosphere where elegance, warmth, and tranquility prevail as we celebrate the cozy spirit of the holiday season just a little late. From our cozy, enclosed rooftop terrace offering sunset views on three sides, let the soft sounds of a jazz selection curated by me and a rich feast of wine and food transport you to a peaceful…",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317789541/",
+   "venue": "Online event",
+   "description": "Zoom’da canlı, bir öğretmen ve küçük bir grupla gerçek bir ders. Talk4Impact programındaki bir derse misafir olarak katılırsın. Bu haftanın konusu: bir fikir sunmak. Bu durum için hazır kalıplar öğrenir ve aynı derste kullanırsın. Ders nasıl işliyor (55 dakika): • 5 dk: ısınma • 10 dk: öğretmen kalıpları gösterir • 30 dk: 2–3 kişilik odalarda pratik • 10 dk: geri bildirim Sıra sana geldiğinde mikrofonunu açar ve konuşursun. Hazırlıklı gelmen gerekmiyor: öğretmen önce kalıpları gösterir ve odadaki herkes de pratik yapar. Öğretmen: Marry Kimler için: İngilizceyi zaten anlayan, B1 ve üzeri seviyedekiler. Ders tamamen İngilizce. Mümkünse kameranı aç: ders gerçek bir toplantıya daha çok benzer.…",
+   "organizer": "İş için İngilizce konuşma pratiği · İstanbul",
+   "ticket_url": "https://www.meetup.com/let-s-talk-english/events/317804239/",
+   "online": true,
    "registration": true
   }
  ]
