@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T19:13+03:00",
+ "fetched_at": "2026-12-18T23:36+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -339,18 +339,8 @@
      "status": "tukendi"
     },
     {
-     "start": "2027-01-20T15:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
      "start": "2027-01-20T20:00+03:00",
      "venue": "Müze Gazhane Meydan Sahne",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-20T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
      "status": "tukendi"
     },
     {
@@ -364,68 +354,13 @@
      "status": "tukendi"
     },
     {
-     "start": "2027-01-22T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
      "start": "2027-01-23T15:00+03:00",
      "venue": "Müze Gazhane Meydan Sahne",
      "status": "tukendi"
     },
     {
-     "start": "2027-01-23T15:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
      "start": "2027-01-23T20:00+03:00",
      "venue": "Müze Gazhane Meydan Sahne",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-23T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-24T13:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-24T16:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-25T13:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-27T15:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-27T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-29T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-30T15:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-30T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
      "status": "tukendi"
     },
     {
@@ -768,7 +703,8 @@
     },
     {
      "start": "2026-12-20T16:00+03:00",
-     "venue": "Ümraniye Sahnesi"
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-27T13:00+03:00",
@@ -1084,7 +1020,27 @@
      "status": "tukendi"
     },
     {
+     "start": "2027-01-20T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2027-01-20T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
      "start": "2027-01-21T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2027-01-22T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2027-01-23T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2027-01-23T20:00+03:00",
      "venue": "Üsküdar Musahipzade Celal Sahnesi"
     }
    ],
@@ -1392,7 +1348,8 @@
     },
     {
      "start": "2026-12-19T20:00+03:00",
-     "venue": "Müze Gazhane Meydan Sahne"
+     "venue": "Müze Gazhane Meydan Sahne",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-27T15:00+03:00",
@@ -1562,7 +1519,8 @@
     },
     {
      "start": "2026-12-19T20:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi"
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-06T15:00+03:00",
@@ -1613,7 +1571,8 @@
     },
     {
      "start": "2026-12-27T16:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-03T13:00+03:00",
@@ -2020,7 +1979,8 @@
     },
     {
      "start": "2026-12-26T15:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-26T20:00+03:00",
@@ -2259,12 +2219,55 @@
   },
   {
    "source": "sehirtiyatrolari",
+   "key": "elma-kurdu-kirtik",
+   "title": "Elma Kurdu Kırtık",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/elma-kurdu-kirtik",
+   "sessions": [
+    {
+     "start": "2027-01-24T13:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-24T16:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-25T13:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    }
+   ],
+   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+   "category_hint": "Çocuk Tiyatrosu",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
    "key": "oylece-durur-zaman",
    "title": "Öylece Durur Zaman",
    "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/oylece-durur-zaman",
    "sessions": [
     {
+     "start": "2027-01-27T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2027-01-27T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
      "start": "2027-01-28T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2027-01-29T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2027-01-30T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+    },
+    {
+     "start": "2027-01-30T20:00+03:00",
      "venue": "Üsküdar Musahipzade Celal Sahnesi"
     }
    ],
