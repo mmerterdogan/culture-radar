@@ -1,0 +1,86 @@
+{
+ "title": "Don Kişot (müzikal)",
+ "match": {
+  "title_regex": "don kisot|don quixote|man of la mancha"
+ },
+ "quick": [
+  "Dale Wasserman, Mitch Leigh ve Joe Darion'ın 1965 tarihli müzikali (Man of La Mancha): hapisteki Cervantes, yargılanırken mahkûm arkadaşlarıyla Don Kişot hikâyesini sahneler.",
+  "Bu, Cervantes romanının sadık bir sahneye aktarımı değil; yazar da öyle görülmesine karşı çıkmıştı. Asıl konu: gerçeklik mi, hayal mi, umut mu."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Çerçeve hikâye: zindan, Engizisyon ve 'oyun içinde oyun'.",
+    "'The Impossible Dream' (İmkânsız Rüya), müzikalin imza şarkısı.",
+    "Don Kişot'un Aldonza'ya bakışı ve Aldonza'nın buna tepkisi."
+   ]
+  },
+  {
+   "h": "Pratik",
+   "p": [
+    "AKM sayfasında yapım Çolpan İlhan & Sadri Alışık Tiyatrosu ve Piu Entertainment adına duyuruluyor; çeviri Güngör Dilmen, yönetmen Işıl Kasapoğlu. Süre sayfada 125 dakika olarak geçiyor ama açıklamada 150 dakika denmiş; kesin süre için biletleme sayfasına bak."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Kökeni",
+   "p": [
+    "Müzikal, Wasserman'ın 1959 tarihli 'I, Don Quixote' televizyon oyunundan uyarlandı. İlk gösterimi Connecticut'taki Goodspeed Opera House'ta oldu; 1965 sonunda New York'ta oynamaya başladı ve Tony Ödüllü Broadway yapımı oldu.",
+    "Orijinal söz yazarı W. H. Auden'di; sonra yerini Joe Darion aldı."
+   ]
+  },
+  {
+   "h": "Romanla fark",
+   "p": [
+    "Cervantes'in 17. yüzyıl romanı çok daha uzun ve ironiktir; müzikal romanın bölümlerinden esinlenip kendi hikâyesini kurar."
+   ]
+  }
+ ],
+ "spoilers": [
+  "Don Kişot sonunda aklını geri kazanıp Alonso Quijano olarak ölür. Mahkûmlar Cervantes'i beraat ettirir, yarım kalmış el yazmasını geri verir; Cervantes Engizisyon yargılamasına giderken 'İmkânsız Rüya' söylenir. Sahneleme farklı yorumlayabilir."
+ ],
+ "terms": [
+  [
+   "Müzikal",
+   "Şarkı, dans ve oyunun iç içe geçtiği sahne türü."
+  ],
+  [
+   "Engizisyon",
+   "Kilisenin inanç suçlarını yargılayan kurumu."
+  ],
+  [
+   "Oyun içinde oyun",
+   "Bir hikâyenin içinde başka bir oyunun sahnelenmesi."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu sessize al; ekran ışığı rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Şarkılar sırasında eşlik etmek yerine sonunda alkışla.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır."
+ ],
+ "suggestions": [
+  [
+   "Cervantes, Don Kişot (roman)",
+   "Müzikalin esinlendiği kaynak."
+  ],
+  [
+   "Man of La Mancha: The Impossible Dream",
+   "Şarkıyı önceden dinlemek ana temaya aşina olmanı sağlar."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "AKM etkinlik sayfası: Don Kişot",
+   "url": "https://akmistanbul.gov.tr/tr/etkinlik/don-kisot-"
+  },
+  {
+   "title": "Wikipedia: Man of La Mancha",
+   "url": "https://en.wikipedia.org/wiki/Man_of_La_Mancha"
+  }
+ ],
+ "scope": "eser",
+ "generated_at": "2026-12-19"
+}

@@ -1,0 +1,87 @@
+{
+ "title": "Savaş ve Barış",
+ "match": {
+  "title_regex": "savas ve baris|war and peace"
+ },
+ "quick": [
+  "Tolstoy'un 1805–1820 arasında geçen romanının sahne uyarlaması: Napolyon savaşları ve 1812 Rusya işgali arasında, Rus soylu ailelerinin aşkları, kayıpları ve aranışı.",
+  "Roman çok kalabalık bir kadro içerir; sahnede bunu 22 kişilik bir oyuncu grubu taşıyor. Üç buçuğa yakın süre için önceden birkaç ana karakteri tanımak izlemeyi kolaylaştırır."
+ ],
+ "medium": [
+  {
+   "h": "Kimler önemli",
+   "p": [
+    "Pierre Bezukhov: beceriksiz, içten, anlam arayan bir varis.",
+    "Prens Andrei Bolkonsky: kuşkucu, toplumdan bıkmış subay.",
+    "Natasha Rostova: canlı, atılgan genç kız; hikâyenin duygusal ekseni.",
+    "Gerçek tarihî kişiler (Napolyon, Kutuzov) arka planda yer alır."
+   ]
+  },
+  {
+   "h": "Pratik",
+   "p": [
+    "Şehir Tiyatroları sayfasına göre oyun 2 perde, süre 3 saat 15 dakika, yaş sınırı 16+. Metin Eva Mahkovic'in uyarlaması; yönetmen Aleksandar Popovski. Kadro ve diğer ekip bilgisi için resmî sayfaya bak."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Roman hakkında",
+   "p": [
+    "Tolstoy romanın erken bir bölümünü 1865–1867 arasında '1805' adıyla dergide yayımladı, sonra tümünü yeniden yazdı; tam kitap 1869'da çıktı.",
+    "Romanda bireysel hikâyeler arasında tarih felsefesi üzerine denemeler vardır. Tolstoy tarihi tek tek 'büyük adamların' değil, sayısız insanın birleşik eyleminin belirlediğini savunur. Sahne uyarlamasında bu düşünceler kısalmış ya da farklı biçimlendirilmiş olabilir."
+   ]
+  },
+  {
+   "h": "Tarihî çerçeve",
+   "p": [
+    "Hikâye 1805'te Petersburg'da başlar. 1812'de Napolyon'un Rusya'yı işgali ve Borodino Savaşı (7 Eylül 1812) romanın dönüm noktalarındandır."
+   ]
+  }
+ ],
+ "spoilers": [
+  "Romanda Andrei Borodino'da ağır yaralanır; Pierre ve Natasha sonunda evlenir. Sahne uyarlaması hangi olayları seçtiğine göre farklı bitebilir."
+ ],
+ "terms": [
+  [
+   "Aristokrasi",
+   "Soylu sınıf; romandaki ana toplumsal çevre."
+  ],
+  [
+   "Borodino",
+   "1812'de Napolyon ordusuyla Rus ordusunun yaptığı büyük savaş."
+  ],
+  [
+   "Kutuzov",
+   "Rus ordusunun başkomutanı, gerçek tarihî kişi."
+  ]
+ ],
+ "etiquette": [
+  "Süre uzun: başlamadan önce yemek ve tuvaleti hallet, ara da kullan.",
+  "Telefonu sessize al; ekran ışığı rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır."
+ ],
+ "suggestions": [
+  [
+   "Tolstoy, Savaş ve Barış (roman)",
+   "Kaynak eser; en azından ilk bölümlerini okumak karakterleri tanımayı kolaylaştırır."
+  ],
+  [
+   "Tolstoy, Hacı Murat",
+   "Daha kısa bir Tolstoy metni."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Şehir Tiyatroları: Savaş ve Barış",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/savas-ve-baris"
+  },
+  {
+   "title": "Wikipedia: War and Peace",
+   "url": "https://en.wikipedia.org/wiki/War_and_Peace"
+  }
+ ],
+ "scope": "eser",
+ "generated_at": "2026-12-19"
+}

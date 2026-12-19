@@ -1,0 +1,97 @@
+{
+ "title": "Faust (Gounod)",
+ "match": {
+  "title_regex": "\\bfaust\\b"
+ },
+ "quick": [
+  "Fransız besteci Charles Gounod'nun operası: yaşlı bir bilgin, gençliğini geri almak için ruhunu şeytan Méphistophélès'e satar ve genç Marguerite'in hayatını altüst eder.",
+  "Libretto Goethe'nin oyunundan esinlenir ama daha çok aşk hikâyesine odaklanır. Salonda 'Mücevher Aryası', 'Askerler Korosu' ve valsler gibi tanıdık ezgiler çıkabilir."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Méphistophélès rolündeki bas sesin alaycı, sinsi sahne varlığı; operanın dengesini o kurar.",
+    "Marguerite'in 'Mücevher Aryası' sahnesindeki neşeli virtüözlük ve sonrasında hikâyenin giderek kararması.",
+    "Askerler Korosu gibi topluluk sahneleri ve koronun sahne düzeni."
+   ]
+  },
+  {
+   "h": "Uyarlama farkı",
+   "p": [
+    "Goethe'nin oyunu felsefi ve çok katmanlıdır; Gounod'nun operası ise Faust–Marguerite ilişkisini öne çıkarır. Goethe'yi okumuş olmak şart değil, beklentiyi buna göre ayarlamak yeter."
+   ]
+  },
+  {
+   "h": "Pratik",
+   "p": [
+    "İstanbul Devlet Opera ve Balesi'nin resmî sayfasında eser 3 perde, yaklaşık 145 dakika olarak geçiyor. Fransızca söylenir; üst yazı olup olmadığına salonda bak."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Geçmişi",
+   "p": [
+    "Opera 1859'da Paris'te Théâtre Lyrique'te ilk kez sahnelendi. Libretto Jules Barbier ve Michel Carré'nindir; Carré'nin daha önceki 'Faust et Marguerite' oyununa dayanır.",
+    "İlk sürümde konuşma diyalogları vardı; sonraki turlarda bunların yerine resitatifler kondu. 1869'da Paris Opéra için son perdeye bir bale eklendi (Walpurgis Gecesi); bugün sık duyulan sürüm çoğunlukla bu düzeltilmiş sürümdür.",
+    "Perde sayısı sahnelemeye göre değişebilir: eser aslen beş perdedir, kimi yapımlar daha az perdeye sıkıştırır."
+   ]
+  },
+  {
+   "h": "Dinleme ipuçları",
+   "p": [
+    "Kötülüğün müziği çoğu zaman alaycı ve dans edilebilir ritimlerle gelir; dinlerken Méphistophélès'in sahnelerindeki bu hafif ton ile Marguerite'in sahnelerindeki içtenlik arasındaki karşıtlığa dikkat et."
+   ]
+  }
+ ],
+ "spoilers": [
+  "Faust, Marguerite'i baştan çıkarır; Marguerite hamile ve toplum dışı kalır, kardeşi Valentin düelloda ölür, Marguerite çocuğunu öldürdüğü için hapse düşer. Faust onu kurtarmaya gelir ama Marguerite kaçmayı reddeder ve ölür; ruhu kurtulur, Méphistophélès yenilir. Sahneleme finali kısaltabilir veya yorumlayabilir."
+ ],
+ "terms": [
+  [
+   "Libretto",
+   "Operanın sözleri / metni."
+  ],
+  [
+   "Resitatif",
+   "Şarkıya yakın konuşma tarzında, olay akışını taşıyan bölüm."
+  ],
+  [
+   "Arya",
+   "Tek solistin söylediği, duyguyu öne çıkaran uzun şarkı."
+  ],
+  [
+   "Grand opéra",
+   "Büyük koro, bale ve gösterişli sahne içeren Fransız opera geleneği."
+  ]
+ ],
+ "etiquette": [
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar genellikle ara verilene kadar içeri alınmaz.",
+  "Telefonu tamamen sessize al; ekran ışığı da rahatsız eder.",
+  "Alkış için aryaların bitişini bekle; müzik sürerken alkışlama.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır."
+ ],
+ "suggestions": [
+  [
+   "Goethe, Faust",
+   "Hikâyenin kaynağı olan oyun; Gounod'dan çok daha felsefi."
+  ],
+  [
+   "Gounod: Faust Valsi",
+   "Operadan tek bir parça dinlemek istersen iyi bir giriş."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "AKM etkinlik sayfası: Faust",
+   "url": "https://akmistanbul.gov.tr/tr/etkinlik/faust-tiyatro"
+  },
+  {
+   "title": "Wikipedia: Faust (opera)",
+   "url": "https://en.wikipedia.org/wiki/Faust_(opera)"
+  }
+ ],
+ "scope": "eser",
+ "generated_at": "2026-12-19"
+}
