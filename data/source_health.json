@@ -1,32 +1,32 @@
 {
  "akm": {
-  "last_run": "2026-12-19T11:31+03:00",
-  "seconds": 2,
+  "last_run": "2026-12-19T18:27+03:00",
+  "seconds": 1,
   "last_success": "2026-12-17T11:50+03:00",
   "count": 84,
-  "failures": 6,
+  "failures": 7,
   "error": "TypeError: expected string or bytes-like object, got 'dict'"
  },
  "operabale": {
-  "last_run": "2026-12-19T11:31+03:00",
+  "last_run": "2026-12-19T18:27+03:00",
   "seconds": 2,
-  "last_success": "2026-12-18T19:13+03:00",
+  "last_success": "2026-12-19T18:27+03:00",
   "count": 1,
-  "failures": 2,
-  "error": "sonuç dönmedi"
+  "failures": 0,
+  "error": ""
  },
  "sehirtiyatrolari": {
-  "last_run": "2026-12-19T11:31+03:00",
-  "seconds": 4,
-  "last_success": "2026-12-19T11:31+03:00",
+  "last_run": "2026-12-19T18:27+03:00",
+  "seconds": 3,
+  "last_success": "2026-12-19T18:27+03:00",
   "count": 40,
   "failures": 0,
   "error": ""
  },
  "iksv": {
-  "last_run": "2026-12-19T11:31+03:00",
+  "last_run": "2026-12-19T18:27+03:00",
   "seconds": 2,
-  "last_success": "2026-12-19T11:31+03:00",
+  "last_success": "2026-12-19T18:27+03:00",
   "count": 10,
   "failures": 0,
   "error": ""
@@ -40,10 +40,10 @@
   "error": ""
  },
  "salt": {
-  "last_run": "2026-12-19T11:31+03:00",
-  "seconds": 12,
-  "last_success": "2026-12-19T11:31+03:00",
-  "count": 14,
+  "last_run": "2026-12-19T18:27+03:00",
+  "seconds": 13,
+  "last_success": "2026-12-19T18:27+03:00",
+  "count": 13,
   "failures": 0,
   "error": ""
  },
@@ -136,9 +136,9 @@
   "error": ""
  },
  "meetup": {
-  "last_run": "2026-12-19T11:32+03:00",
-  "seconds": 29,
-  "last_success": "2026-12-19T11:32+03:00",
+  "last_run": "2026-12-19T18:28+03:00",
+  "seconds": 28,
+  "last_success": "2026-12-19T18:28+03:00",
   "count": 91,
   "failures": 0,
   "error": ""

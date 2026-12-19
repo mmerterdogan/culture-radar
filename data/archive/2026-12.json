@@ -1942,5 +1942,125 @@
   "date": "2026-12-19",
   "venue": "ZORLU PSM",
   "url": "https://www.zorlupsm.com/etkinlikler/yga-zirvesi"
+ },
+ {
+  "id": "ef1fa54ecbb1",
+  "title": "TT Prime Kahve Konserleri Üç Çalgı İki Dünya",
+  "category": "muzik.populer",
+  "date": "2026-12-19",
+  "venue": "Atatürk Kültür Merkezi - TT Prime Kahve Konserleri Üç Çalgı İki Dünya",
+  "url": "https://akmistanbul.gov.tr/tr/etkinlik/tt-prime-kahve-konserleri-uc-calgi-dunya"
+ },
+ {
+  "id": "7e4949f78d6c",
+  "title": "Çocuk Atölyeleri: Osman Hamdi Bey'in Renk Atölyesi",
+  "category": "atolye.diger",
+  "date": "2026-12-19",
+  "venue": "Sakıp Sabancı Müzesi",
+  "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/808"
+ },
+ {
+  "id": "bd8468527bd6",
+  "title": "Doğaçlama Tiyatro Atölyesi - Kadıköy Eylül Sahnesi - (Cumartesi sınıfı)",
+  "category": "sahne.dogaclama",
+  "date": "2026-12-19",
+  "venue": "No2 Atölye",
+  "url": "https://www.meetup.com/i%CC%87stanbul-do%C4%9Faclama-tiyatro-eylul-sahnesi/events/317626231/"
+ },
+ {
+  "id": "4c01b59be017",
+  "title": "Soruların Peşinde (8-11 Yaş)",
+  "category": "atolye.diger",
+  "date": "2026-12-19",
+  "venue": "YUNT",
+  "url": "https://www.akbanksanat.com/etkinlik/sorularin-pesinde-8-11-yas-19-12-26"
+ },
+ {
+  "id": "02ba0c1436f5",
+  "title": "İSTANBUL - KUTU OYUNLARI BULUŞMASI",
+  "category": "sahne.tiyatro",
+  "date": "2026-12-19",
+  "venue": "Bakırköy Özgürlük Meydanı",
+  "url": "https://www.meetup.com/masaba%C5%9F%C4%B1-oyun-kulubu/events/316644950/"
+ },
+ {
+  "id": "4e934863f3ad",
+  "title": "🌍 English Speaking Practice (Professional Host)",
+  "category": "sosyal.dil",
+  "date": "2026-12-19",
+  "venue": "Online event",
+  "url": "https://www.meetup.com/istanbul-english/events/317808860/"
+ },
+ {
+  "id": "ca1d87160d17",
+  "title": "Coffee, Art & Christmas Magic at Tersane Istanbul",
+  "category": "sosyal.bulusma",
+  "date": "2026-12-19",
+  "venue": "InterNations Istanbul",
+  "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317671795/"
+ },
+ {
+  "id": "9108805e9c1f",
+  "title": "Çocuk Atölyeleri: Görünmeden Görünmek: Saklı Portreler",
+  "category": "atolye.diger",
+  "date": "2026-12-19",
+  "venue": "Sakıp Sabancı Müzesi",
+  "url": "https://www.sakipsabancimuzesi.org/sergiler-ve-etkinlikler/ogrenme/809"
+ },
+ {
+  "id": "cad1127aa434",
+  "title": "📸 PHOTO WALK: Kadıköy & Moda Christmas Walk • Istanbul",
+  "category": "atolye.sanat",
+  "date": "2026-12-19",
+  "venue": "Muvakkıthane Cd. No:9",
+  "url": "https://www.meetup.com/takeaphotowalkistanbul/events/317800349/"
+ },
+ {
+  "id": "481435894bdb",
+  "title": "Mimari Modeller Ne İşe Yarar?",
+  "category": "dusunce.soylesi",
+  "date": "2026-12-19",
+  "venue": "Salt Galata",
+  "url": "https://saltonline.org/tr/mimari-modeller-ne-ise-yarar-kamil-dalkir-3130"
+ },
+ {
+  "id": "be8c2d32edf9",
+  "title": "Mobil Heykel Atölyesi (6-10 Yaş)",
+  "category": "atolye.diger",
+  "date": "2026-12-19",
+  "venue": "YUNT",
+  "url": "https://www.akbanksanat.com/etkinlik/mobil-heykel-atolyesi-6-10-yas-19-12-26"
+ },
+ {
+  "id": "8afc0715864b",
+  "title": "Dali Söyleşileri",
+  "category": "dusunce.soylesi",
+  "date": "2026-12-19",
+  "venue": "Dijital Deneyim Merkezi",
+  "url": "https://kultur.istanbul/etkinlik/dali-soylesileri/"
+ },
+ {
+  "id": "1fa1486a03b3",
+  "title": "LADİNLENDİNİZ İLE KAĞITTAN ÇİÇEK ATÖLYESİ",
+  "category": "atolye.diger",
+  "date": "2026-12-19",
+  "venue": "Zorlu PSM - PSM GENÇ",
+  "url": "https://www.zorlupsm.com/etkinlikler/ladinlendiniz-ile-kagittan-cicek-atolyesi"
+ },
+ {
+  "id": "375b19c85526",
+  "title": "Play, Connect, eat Pizza",
+  "category": "sosyal.oyun",
+  "date": "2026-12-19",
+  "venue": "Bafetto Limonlu Cadde",
+  "url": "https://www.meetup.com/marmaray-meetups/events/317820029/"
+ },
+ {
+  "id": "18a50569fde3",
+  "title": "İleri Dönüşüm: Kâğıt Heykel Atölyesi (6-10 Yaş)",
+  "category": "atolye.diger",
+  "date": "2026-12-19",
+  "venue": "YUNT",
+  "url": "https://www.akbanksanat.com/etkinlik/ileri-donusum-kagit-heykel-atolyesi-6-10-yas-19-12-26"
  }
 ]

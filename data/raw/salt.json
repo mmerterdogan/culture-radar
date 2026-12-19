@@ -1,21 +1,6 @@
 {
- "fetched_at": "2026-12-19T11:31+03:00",
+ "fetched_at": "2026-12-19T18:27+03:00",
  "items": [
-  {
-   "source": "salt",
-   "key": "mimari-modeller-ne-ise-yarar-kamil-dalkir-3130",
-   "title": "Mimari Modeller Ne İşe Yarar?",
-   "url": "https://saltonline.org/tr/mimari-modeller-ne-ise-yarar-kamil-dalkir-3130",
-   "sessions": [
-    {
-     "start": "2026-12-19T15:00+03:00"
-    }
-   ],
-   "venue": "Salt Galata",
-   "category_hint": "Konuşma",
-   "organizer": "Salt",
-   "image": "https://saltonline.org/assets/5a0c5dd1-19b0-4023-b500-6452b8e28288?fit=contain&width=3840&quality=75&format=webp"
-  },
   {
    "source": "salt",
    "key": "ses-ve-muzik-arastirmalari-zamanin-tinilari-rezonans-3134",
@@ -176,6 +161,21 @@
   },
   {
    "source": "salt",
+   "key": "mimari-modeller-ne-ise-yarar-kamil-dalkir-3130",
+   "title": "Mimari Modeller Ne İşe Yarar?",
+   "url": "https://saltonline.org/tr/mimari-modeller-ne-ise-yarar-kamil-dalkir-3130",
+   "sessions": [
+    {
+     "start": "2026-12-19T15:00+03:00"
+    }
+   ],
+   "venue": "Salt Galata",
+   "category_hint": "Konuşma",
+   "organizer": "Salt",
+   "image": "https://saltonline.org/assets/5a0c5dd1-19b0-4023-b500-6452b8e28288?fit=contain&width=3840&quality=75&format=webp"
+  },
+  {
+   "source": "salt",
    "key": "sohbet-cemal-kafadar-3133",
    "title": "Sohbet: Cemal Kafadar",
    "url": "https://saltonline.org/tr/sohbet-cemal-kafadar-3133",
@@ -221,21 +221,6 @@
    "category_hint": "Yorumlama",
    "organizer": "Salt",
    "image": "https://saltonline.org/assets/86fcc64a-95d0-4c7f-b88e-60ac7c47a7be?fit=contain&width=3840&quality=75&format=webp"
-  },
-  {
-   "source": "salt",
-   "key": "kitap-lansmani-ve-soylesi-bize-yalan-soylediler-mimarlikta-emek-uzerine-3131",
-   "title": "Kitap Lansmanı ve Söyleşi: Bize Yalan Söylediler: Mimarlıkta Emek Üzerine",
-   "url": "https://saltonline.org/tr/kitap-lansmani-ve-soylesi-bize-yalan-soylediler-mimarlikta-emek-uzerine-3131",
-   "sessions": [
-    {
-     "start": "2026-12-16T18:30+03:00"
-    }
-   ],
-   "venue": "Salt Galata",
-   "category_hint": "Konuşma Ev Sahipliği",
-   "organizer": "Salt",
-   "image": "https://saltonline.org/assets/6b84f018-ee67-43ca-a7e6-c5f422470676?fit=contain&width=3840&quality=75&format=webp"
   }
  ]
 }
