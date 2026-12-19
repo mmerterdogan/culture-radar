@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T18:27+03:00",
+ "fetched_at": "2026-12-19T22:53+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -1833,7 +1833,8 @@
    "sessions": [
     {
      "start": "2026-12-23T15:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-23T20:00+03:00",
