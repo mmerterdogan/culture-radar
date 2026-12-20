@@ -1,20 +1,6 @@
 {
- "fetched_at": "2026-12-20T11:44+03:00",
+ "fetched_at": "2026-12-20T18:41+03:00",
  "items": [
-  {
-   "source": "salt",
-   "key": "ses-ve-muzik-arastirmalari-zamanin-tinilari-rezonans-3134",
-   "title": "Ses ve Müzik Araştırmaları: Zamanın Tınıları",
-   "url": "https://saltonline.org/tr/ses-ve-muzik-arastirmalari-zamanin-tinilari-rezonans-3134",
-   "sessions": [
-    {
-     "start": "2026-12-20T16:00+03:00"
-    }
-   ],
-   "venue": "Salt Galata",
-   "organizer": "Salt",
-   "image": "https://saltonline.org/assets/1d162f1b-f508-443b-9bb9-a9c5396ef45b?fit=contain&width=3840&quality=75&format=webp"
-  },
   {
    "source": "salt",
    "key": "sergi-turlari-denizasiri-ozer-kabas-ve-zamanlari-3110",
@@ -32,6 +18,20 @@
    "organizer": "Salt",
    "image": "https://saltonline.org/assets/4768eb1c-5e9b-4be2-a646-2035f65c2e99?fit=contain&width=3840&quality=75&format=webp",
    "ongoing": true
+  },
+  {
+   "source": "salt",
+   "key": "ses-ve-muzik-arastirmalari-zamanin-tinilari-rezonans-3134",
+   "title": "Ses ve Müzik Araştırmaları: Zamanın Tınıları",
+   "url": "https://saltonline.org/tr/ses-ve-muzik-arastirmalari-zamanin-tinilari-rezonans-3134",
+   "sessions": [
+    {
+     "start": "2027-01-24T16:00+03:00"
+    }
+   ],
+   "venue": "Salt Galata",
+   "organizer": "Salt",
+   "image": "https://saltonline.org/assets/1d162f1b-f508-443b-9bb9-a9c5396ef45b?fit=contain&width=3840&quality=75&format=webp"
   },
   {
    "source": "salt",
