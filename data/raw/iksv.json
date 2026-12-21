@@ -1,23 +1,6 @@
 {
- "fetched_at": "2026-12-21T12:38+03:00",
+ "fetched_at": "2026-12-21T22:48+03:00",
  "items": [
-  {
-   "source": "iksv",
-   "key": "37180",
-   "title": "İKSV Lale Kart Yeni Yıl Özel Konseri: Ezgi Alaş ile Kadife Bir Gece",
-   "url": "https://www.fibasaloniksv.com/tr/iksv-lale-kart-yeni-yil-ozel-konseri-ezgi-alas-ile-kadife-bir-gece",
-   "sessions": [
-    {
-     "start": "2026-12-21T19:30+03:00",
-     "venue": "Fiba Salon İKSV",
-     "ticket_url": "https://www.passo.com.tr/tr/etkinlik/lale-kart-yilbasi-partisi-salon-iksv-konser-biletleri/13960319?utm_source=salonwebsite&utm_medium=content-page&utm_campaign=salon2026_11112026"
-    }
-   ],
-   "venue": "Fiba Salon İKSV",
-   "category_hint": "Salon KONSER Salon - Etkinlik Detay",
-   "organizer": "İKSV",
-   "ticket_url": "https://www.passo.com.tr/tr/etkinlik/lale-kart-yilbasi-partisi-salon-iksv-konser-biletleri/13960319?utm_source=salonwebsite&utm_medium=content-page&utm_campaign=salon2026_11112026"
-  },
   {
    "source": "iksv",
    "key": "37257",

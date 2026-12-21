@@ -1,21 +1,21 @@
 {
- "fetched_at": "2026-12-21T12:38+03:00",
+ "fetched_at": "2026-12-21T22:48+03:00",
  "items": [
   {
    "source": "operabale",
-   "key": "deliriyum-3142|kadikoy belediyesi sureyya operasi",
-   "title": "DELİRİYUM",
-   "url": "https://www.operabale.gov.tr/shows/deliriyum-3142",
+   "key": "tehlikeli-oyun-deli-dumrul-3225|kadikoy belediyesi sureyya operasi",
+   "title": "TEHLİKELİ OYUN-DELİ DUMRUL",
+   "url": "https://www.operabale.gov.tr/shows/tehlikeli-oyun-deli-dumrul-3225",
    "sessions": [
     {
-     "start": "2026-12-21T20:00+03:00"
+     "start": "2026-12-22T20:00+03:00"
     }
    ],
    "venue": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI",
-   "category_hint": "MODERN DANS",
-   "description": "Dijital Çağı Sorgulayan Eser 'Deliriyum' 16. Uluslararası Opera ve Bale Festivali'nde dünya prömiyerini gerçekleştiren modern dans 'Deliriyum', İstanbul Devlet Opera ve Balesi modern dans topluluğu MDTistanbul tarafından yeni sezonda sanatseverler ile buluşacak. Dijitalleşmenin ve sosyal medyanın insan bedeni ve kimliği üzerindeki etkilerini konu alan Deliriyum , düşünerek hareket eden insandan, izleyerek ve konuşarak var olan insana; oradan da algoritmalarla yönlendirilen, adeta programlanmış bir bireye dönüşüm sürecini sahneye taşıyor. Adını, tıpta bilinç karışıklığı ve gerçeklikten kopma hâlini tanımlayan 'deliryum' kavramından alan eser; dijital çağda benlik algısının nasıl değiştiğini…",
+   "category_hint": "OPERA",
+   "description": "İstanbul Devlet Opera ve Balesi olarak, bir Dünya Prömiyeri'ne imza atmanın gururu içerisinde sanatseverlerimize aynı gece iki opera eserinde buluşuyoruz. Mehmet Ergüven'in librettosunu yazdığı, Mesruh Savaş'ın müziği ile ilk kez seyirci karşısına çıkacak olan Tehlikeli Oyun operasında sevdiği kadını öldüren bir adamı izlerken, Sinan Bayraktar'ın librettosunu kaleme aldığı ve ulusal müziğimizin değerlerinden Çetin Işıközlü'nün melodileri ile zenginleşen Deli Dumrul eserinde sevdiği adam için fedakârlık yapan bir kadına tanıklık edeceğiz. Deli Dumrul, 'içinde bale olan, tek kişilik ilk opera' olma özelliğini de taşıyor. Sanatseverler aynı akşam bu kontrast ile karşı karşıya kalacak ve iki…",
    "organizer": "İstanbul Devlet Opera ve Balesi",
-   "ticket_url": "https://biletinial.com/opera-bale/deliriyum-istanbul-dob"
+   "ticket_url": "https://biletinial.com/opera-bale/tehlikeli-oyun-deli-dumrul-istanbul-dob"
   }
  ]
 }
