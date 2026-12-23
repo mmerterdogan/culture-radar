@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T00:32+03:00",
+ "fetched_at": "2026-12-23T12:04+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -303,13 +303,11 @@
     },
     {
      "start": "2026-12-26T15:00+03:00",
-     "venue": "Ümraniye Sahnesi",
-     "status": "tukendi"
+     "venue": "Ümraniye Sahnesi"
     },
     {
      "start": "2026-12-26T20:00+03:00",
-     "venue": "Ümraniye Sahnesi",
-     "status": "tukendi"
+     "venue": "Ümraniye Sahnesi"
     },
     {
      "start": "2026-12-30T20:00+03:00",
@@ -784,8 +782,7 @@
     },
     {
      "start": "2027-01-24T13:00+03:00",
-     "venue": "Ümraniye Sahnesi",
-     "status": "tukendi"
+     "venue": "Ümraniye Sahnesi"
     },
     {
      "start": "2027-01-24T16:00+03:00",
@@ -1661,8 +1658,7 @@
     },
     {
      "start": "2026-12-27T15:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
-     "status": "tukendi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
     },
     {
      "start": "2027-01-03T15:00+03:00",
@@ -1762,8 +1758,7 @@
     },
     {
      "start": "2026-12-25T20:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-     "status": "tukendi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
     },
     {
      "start": "2026-12-26T15:00+03:00",
@@ -1911,8 +1906,7 @@
     },
     {
      "start": "2026-12-25T20:00+03:00",
-     "venue": "Müze Gazhane Meydan Sahne",
-     "status": "tukendi"
+     "venue": "Müze Gazhane Meydan Sahne"
     },
     {
      "start": "2026-12-26T15:00+03:00",
