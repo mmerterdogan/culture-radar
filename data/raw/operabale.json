@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T12:04+03:00",
+ "fetched_at": "2026-12-23T20:14+03:00",
  "items": [
   {
    "source": "operabale",
@@ -8,9 +8,6 @@
    "url": "https://www.operabale.gov.tr/shows/faust-1648",
    "sessions": [
     {
-     "start": "2026-12-23T20:00+03:00"
-    },
-    {
      "start": "2026-12-24T20:00+03:00"
     }
    ],
@@ -18,6 +15,22 @@
    "category_hint": "OPERA",
    "description": "İnsan Ruhunun Karanlığına Yolculuk İstanbul Devlet Opera ve Balesi, Gounod'nun Etkileyici Operasını Sahneliyor. Alman yazar J. W. Goethe'nin aynı adlı eserinden uyarlanan, Fransız besteci Charles-François Gounod'nun başyapıtı 'Faust' operası, İstanbul Devlet Opera ve Balesi tarafından sahneleniyor. İyilik ile kötülük, umut ile çaresizlik, dünyevi arzular ile manevi değerler arasında şekillenen Faust, insan ruhunun derinliklerine uzanan hikâyesiyle, izleyiciyi büyüleyici bir opera deneyimine davet ediyor. Atatürk Kültür Merkezi - Türk Telekom Opera Salonu'nda sahnelenecek olan 'Faust' operası, dramatik yapısı, görkemli rejisi ve çarpıcı görselliğiyle ile dikkat çekiyor. Goethe'nin edebiyat,…",
    "organizer": "İstanbul Devlet Opera ve Balesi"
+  },
+  {
+   "source": "operabale",
+   "key": "deliriyum-3142|kadikoy belediyesi sureyya operasi",
+   "title": "DELİRİYUM",
+   "url": "https://www.operabale.gov.tr/shows/deliriyum-3142",
+   "sessions": [
+    {
+     "start": "2026-12-25T20:00+03:00"
+    }
+   ],
+   "venue": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI",
+   "category_hint": "MODERN DANS",
+   "description": "Dijital Çağı Sorgulayan Eser 'Deliriyum' 16. Uluslararası Opera ve Bale Festivali'nde dünya prömiyerini gerçekleştiren modern dans 'Deliriyum', İstanbul Devlet Opera ve Balesi modern dans topluluğu MDTistanbul tarafından yeni sezonda sanatseverler ile buluşacak. Dijitalleşmenin ve sosyal medyanın insan bedeni ve kimliği üzerindeki etkilerini konu alan Deliriyum , düşünerek hareket eden insandan, izleyerek ve konuşarak var olan insana; oradan da algoritmalarla yönlendirilen, adeta programlanmış bir bireye dönüşüm sürecini sahneye taşıyor. Adını, tıpta bilinç karışıklığı ve gerçeklikten kopma hâlini tanımlayan 'deliryum' kavramından alan eser; dijital çağda benlik algısının nasıl değiştiğini…",
+   "organizer": "İstanbul Devlet Opera ve Balesi",
+   "ticket_url": "https://biletinial.com/opera-bale/deliriyum-istanbul-dob"
   }
  ]
 }
