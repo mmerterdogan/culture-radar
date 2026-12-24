@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T00:23+03:00",
+ "fetched_at": "2026-12-24T12:19+03:00",
  "items": [
   {
    "source": "salt",
@@ -14,7 +14,9 @@
     }
    ],
    "venue": "Salt Beyoğlu",
+   "category_hint": "Yorumlama",
    "organizer": "Salt",
+   "image": "https://saltonline.org/assets/4768eb1c-5e9b-4be2-a646-2035f65c2e99?fit=contain&width=3840&quality=75&format=webp",
    "ongoing": true
   },
   {
@@ -28,7 +30,8 @@
     }
    ],
    "venue": "Salt Galata",
-   "organizer": "Salt"
+   "organizer": "Salt",
+   "image": "https://saltonline.org/assets/1d162f1b-f508-443b-9bb9-a9c5396ef45b?fit=contain&width=3840&quality=75&format=webp"
   },
   {
    "source": "salt",
@@ -43,7 +46,9 @@
     }
    ],
    "venue": "Salt Beyoğlu",
+   "category_hint": "Sergi",
    "organizer": "Salt",
+   "image": "https://saltonline.org/assets/f0dc89e5-b37b-4fa1-825a-53f0772bfe26?fit=contain&width=3840&quality=75&format=webp",
    "ongoing": true
   },
   {
@@ -59,7 +64,9 @@
     }
    ],
    "venue": "Salt Beyoğlu",
+   "category_hint": "Sergi",
    "organizer": "Salt",
+   "image": "https://saltonline.org/assets/3ebcbed2-718f-4486-92cf-38d1cadd9766?fit=contain&width=3840&quality=75&format=webp",
    "ongoing": true
   },
   {
@@ -75,7 +82,9 @@
     }
    ],
    "venue": "Salt Galata",
+   "category_hint": "Sergi",
    "organizer": "Salt",
+   "image": "https://saltonline.org/assets/b88d99ca-2bb3-40a4-a031-0876856c9e47?fit=contain&width=3840&quality=75&format=webp",
    "ongoing": true
   },
   {
@@ -90,8 +99,10 @@
      "date_only": true
     }
    ],
-   "venue": "Salt Galata",
+   "venue": "Salt Araştırma",
+   "category_hint": "Salt Araştırma",
    "organizer": "Salt",
+   "image": "https://saltonline.org/assets/f1bf9742-82bc-4a13-94a2-97ef32ec739b?fit=contain&width=3840&quality=75&format=webp",
    "ongoing": true
   },
   {
@@ -107,7 +118,9 @@
     }
    ],
    "venue": "Salt Beyoğlu",
+   "category_hint": "Yorumlama",
    "organizer": "Salt",
+   "image": "https://saltonline.org/assets/f7fdecda-8a9a-456f-859c-fc066e4167cd?fit=contain&width=3840&quality=75&format=webp",
    "ongoing": true
   },
   {
@@ -123,7 +136,9 @@
     }
    ],
    "venue": "Salt Galata",
+   "category_hint": "Yorumlama",
    "organizer": "Salt",
+   "image": "https://saltonline.org/assets/e2013119-0b5f-47e3-8072-2bccc440c126?fit=contain&width=3840&quality=75&format=webp",
    "ongoing": true
   },
   {
@@ -139,7 +154,9 @@
     }
    ],
    "venue": "Salt Galata",
+   "category_hint": "Yorumlama",
    "organizer": "Salt",
+   "image": "https://saltonline.org/assets/ab810e28-3d8d-4589-b13f-7ee76b5d9138?fit=contain&width=3840&quality=75&format=webp",
    "ongoing": true
   },
   {
@@ -153,7 +170,9 @@
     }
    ],
    "venue": "Salt Galata",
-   "organizer": "Salt"
+   "category_hint": "Konuşma",
+   "organizer": "Salt",
+   "image": "https://saltonline.org/assets/5a0c5dd1-19b0-4023-b500-6452b8e28288?fit=contain&width=3840&quality=75&format=webp"
   },
   {
    "source": "salt",
@@ -166,7 +185,9 @@
     }
    ],
    "venue": "Salt Beyoğlu",
-   "organizer": "Salt"
+   "category_hint": "Açık Sinema Konuşma",
+   "organizer": "Salt",
+   "image": "https://saltonline.org/assets/00cf52e6-ad0b-4236-a2b8-360da86f9e77?fit=contain&width=3840&quality=75&format=webp"
   },
   {
    "source": "salt",
@@ -179,7 +200,9 @@
     }
    ],
    "venue": "Salt Beyoğlu",
-   "organizer": "Salt"
+   "category_hint": "Gösterim Açık Sinema",
+   "organizer": "Salt",
+   "image": "https://saltonline.org/assets/97e8b825-479f-40cc-b11d-3cc03f7181dd?fit=contain&width=3840&quality=75&format=webp"
   },
   {
    "source": "salt",
@@ -195,7 +218,9 @@
     }
    ],
    "venue": "Salt Galata",
-   "organizer": "Salt"
+   "category_hint": "Yorumlama",
+   "organizer": "Salt",
+   "image": "https://saltonline.org/assets/86fcc64a-95d0-4c7f-b88e-60ac7c47a7be?fit=contain&width=3840&quality=75&format=webp"
   }
  ]
 }
