@@ -1,23 +1,6 @@
 {
- "fetched_at": "2026-12-25T12:29+03:00",
+ "fetched_at": "2026-12-25T20:15+03:00",
  "items": [
-  {
-   "source": "meetup",
-   "key": "317495348",
-   "title": "Christmas & Early New Year Party by the Bosphorus",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317495348/",
-   "sessions": [
-    {
-     "start": "2026-12-25T19:00+03:00"
-    }
-   ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Two celebrations. One magical night by the Bosphorus! FREE ENTRANCE Let's celebrate Christmas together and get an early start on welcoming 2027! Join us for a stylish and festive evening at the luxurious Shangri-La Bosphorus, beautifully located right on the waterfront in the heart of Istanbul. Whether you're celebrating Christmas away from home, looking to meet new international friends, or simply want to enjoy a wonderful Friday night, this is the perfect opportunity to come together. Let's begin the evening with a special…",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317495348/",
-   "registration": true
-  },
   {
    "source": "meetup",
    "key": "317832353",
@@ -50,20 +33,6 @@
    "organizer": "Connection Lab",
    "ticket_url": "https://www.meetup.com/connection_lab/events/317617563/",
    "online": true,
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317548439",
-   "title": "KASKET Samimi Sohbetler: Ayrılık Üzerine",
-   "url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548439/",
-   "sessions": [
-    {
-     "start": "2026-12-25T19:30+03:00"
-    }
-   ],
-   "organizer": "Kasket Etkinlik Kulübü",
-   "ticket_url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548439/",
    "registration": true
   },
   {
@@ -453,21 +422,6 @@
   },
   {
    "source": "meetup",
-   "key": "316792410",
-   "title": "Taş ve Gölge- Burhan Sönmez",
-   "url": "https://www.meetup.com/istanbul-edebiyat-kulubu/events/316792410/",
-   "sessions": [
-    {
-     "start": "2026-12-27T15:30+03:00"
-    }
-   ],
-   "description": "Etkinliklerimize sadece kulup üyelerimiz katilabilmektedir. sizler de kulübümüzün bir parçası olmak isterseniz istanbuledebiyatkulubu.org adresi üzerinden üyelik formu doldurabilirsiniz. sonrasında sıranız geldiğinde sizinle whatsapp üzerinden iletişime geçeceğiz Daha detaylı bilgi almak isterseniz 0533 620 89 14 numaralı telefondan kulüp Koordinatörümüz Burhan ile görüşebilirsiniz",
-   "organizer": "Istanbul Edebiyat Kulübü",
-   "ticket_url": "https://www.meetup.com/istanbul-edebiyat-kulubu/events/316792410/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "317944799",
    "title": "Yeni Yıl Konseri - Taksim AKM Sahnesi",
    "url": "https://www.meetup.com/istanbul-edebiyat-kulubu/events/317944799/",
@@ -479,6 +433,21 @@
    "description": "Etkinliklerimize sadece kulup üyelerimiz katilabilmektedir. Sizler de kulübümüzün bir parçası olmak isterseniz istanbuledebiyatkulubu.org adresi üzerinden üyelik formu doldurabilirsiniz. Sonrasında sıranız geldiğinde sizinle whatsapp üzerinden iletişime geçeceğiz. Daha detaylı bilgi almak için 0533 620 89 14 numaralı telefondan kulüp Koordinatörümüz ile görüşebilirsiniz.",
    "organizer": "Istanbul Edebiyat Kulübü",
    "ticket_url": "https://www.meetup.com/istanbul-edebiyat-kulubu/events/317944799/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "316792410",
+   "title": "Taş ve Gölge- Burhan Sönmez",
+   "url": "https://www.meetup.com/istanbul-edebiyat-kulubu/events/316792410/",
+   "sessions": [
+    {
+     "start": "2026-12-27T15:30+03:00"
+    }
+   ],
+   "description": "Etkinliklerimize sadece kulup üyelerimiz katilabilmektedir. sizler de kulübümüzün bir parçası olmak isterseniz istanbuledebiyatkulubu.org adresi üzerinden üyelik formu doldurabilirsiniz. sonrasında sıranız geldiğinde sizinle whatsapp üzerinden iletişime geçeceğiz Daha detaylı bilgi almak isterseniz 0533 620 89 14 numaralı telefondan kulüp Koordinatörümüz Burhan ile görüşebilirsiniz",
+   "organizer": "Istanbul Edebiyat Kulübü",
+   "ticket_url": "https://www.meetup.com/istanbul-edebiyat-kulubu/events/316792410/",
    "registration": true
   },
   {
@@ -548,6 +517,20 @@
    "organizer": "Istanbul Boardgames (Octoboards games)",
    "ticket_url": "https://www.meetup.com/istanbul-octoboards-boardgames/events/317917626/",
    "price_min": 300.0,
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317548439",
+   "title": "KASKET Samimi Sohbetler: Ayrılık Üzerine",
+   "url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548439/",
+   "sessions": [
+    {
+     "start": "2026-12-25T19:30+03:00"
+    }
+   ],
+   "organizer": "Kasket Etkinlik Kulübü",
+   "ticket_url": "https://www.meetup.com/kasket-etkinlik-kulubu/events/317548439/",
    "registration": true
   },
   {
@@ -1152,6 +1135,23 @@
   },
   {
    "source": "meetup",
+   "key": "317956115",
+   "title": "Başakşehir Şamlar Tabiat Parkı Bisiklet Turu",
+   "url": "https://www.meetup.com/ba%C5%9Fak%C5%9Fehir-bisiklet-grubu/events/317956115/",
+   "sessions": [
+    {
+     "start": "2026-12-26T17:00+03:00"
+    }
+   ],
+   "venue": "Mola Cafe",
+   "address": "Şamlar Mh, İstiklal Cd. No:430, 34494 Başakşehir/İstanbul, Türkiye",
+   "description": "🚴‍♂️ **Şamlar Tabiat Parkı Bisiklet Turu** **Başakşehir'de** buluşuyor, Şamlar Tabiat Parkı'nın doğayla iç içe rotalarında birlikte pedal çeviriyoruz. 🌿 📍 **Buluşma noktası:** Orman Mola Kafe 📅 Etkinlik tarihi, saati ve buluşma noktası değişiklik gösterebilir. Güncel bilgiler ve detaylar için WhatsApp grubumuza katılabilirsiniz. Bisikletini al, kaskını tak ve bize katıl! Birlikte pedal çevirelim, doğanın tadını çıkaralım ve güzel vakit geçirelim. Herkesi bekliyoruz! 🚴‍♀️",
+   "organizer": "Başakşehir Bisiklet Grubu",
+   "ticket_url": "https://www.meetup.com/ba%C5%9Fak%C5%9Fehir-bisiklet-grubu/events/317956115/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317735461",
    "title": "Istanbul /Beginner Sailing Experience VII",
    "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317735461/",
@@ -1358,6 +1358,23 @@
   },
   {
    "source": "meetup",
+   "key": "317955088",
+   "title": "SHINNING STAR CONCERT",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317955088/",
+   "sessions": [
+    {
+     "start": "2026-12-28T20:30+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** The young talent pianist Derin Çopur will give a concert at isbankası art. The concert will be free of charge. Don't forget to make your reservation. https://www.biletix.com/performance/5ISDS/001/TURKIYE/tr Your host: Murat Dean Bayer",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317955088/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317822197",
    "title": "Morning Coffee Concert | CAFFÈ BAROCCO",
    "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317822197/",
@@ -1371,23 +1388,6 @@
    "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Giorgio MATTEOLI – Recorder Burak BASMACIOĞLU – Harpsichord Alise JUSKA SAVGA – Violin Duygu KÖMÜR – Violin and viola Gözde YAŞAR – Cello Program: J.C. NAUDOT Concerto in C Major, Op. 17 No. 2, for recorder, two violins and continuo G.P. TELEMANN Quartet in G Minor, Twv 43:G4, for recorder, violin, viola and continuo G.F. HÄNDEL Concerto in D Minor for tenor recorder, violin, obligato cello and continuo G.F. HÄNDEL Trio in D Major / Concerto for Four Instruments for two violins, obligato cello and continuo A. VIVALDI Concerto in A Minor,…",
    "organizer": "InterNations Istanbul Expat Community",
    "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317822197/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317761754",
-   "title": "Little Prince on Ice - Show in Ataşehir Together",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317761754/",
-   "sessions": [
-    {
-     "start": "2027-01-09T12:00+03:00"
-    }
-   ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Even better than a movie ! 🎊 How about escaping into a magical world on ice arena?! Let's get together and enjoy The Little Prince on Ice – a spectacular ice show inspired by amazing story by Antoine de Saint-Exupéry , which began its journey in Moscow and went on to conquer the world — is coming to istanbul! Travel with the Little Prince through a world of beautiful encounters, distant planets, friendship, love, and the discovery of what truly matters in life. Combining the magic of figure skating, beautiful costumes, music, and…",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317761754/",
    "registration": true
   },
   {
@@ -1439,6 +1439,23 @@
    "description": "All inclusive NYE Dinner Cruise on the bosphorus The best New Year’s Eve atmosphere in Istanbul, with spectacular fireworks lighting up the skyline 📆 Thursday 21.00 - 02.00 🕚 Boarding 20.20 - 20.50 💵 General 200 $ ( 10k TL ) 🚢 Boat Name Gursel Reis 📍 Boat Location Yenikapi 📩 Reservation +905373488257 (Whatsapp) What’s Included 🚢 5 Hours NYE Cruise 🍸Unlimited Alcohol 🍽️ NYE Dinner Menu 💃🏽Live Entertainment 🎧DJ Performances STANDARD MENU Cold Appetizers (9 Varieties) Main Course : Grilled Chicken or Grilled Meatballs with Rice, Fried Peppers & Mashed Potatoes Baklava Fruit Plate Unlimited Alcohol (Beer, Wine, Raki, Gin & Vodka Free) (Whiskey Extra) ENTERTAINMENT PROGRAM Turkish Folk Dances…",
    "organizer": "City Events",
    "ticket_url": "https://www.meetup.com/city-events/events/317931998/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317956126",
+   "title": "New Year's party: Midnight Masquerade",
+   "url": "https://www.meetup.com/university-students-istanbul/events/317956126/",
+   "sessions": [
+    {
+     "start": "2026-12-31T21:30+03:00"
+    }
+   ],
+   "venue": "Yabangee Base Cihangir Pub & Cafe",
+   "address": "Cihangir, Kazancı Yokuşu Sok. 52A, 34310 Beyoğlu/İstanbul, Türkiye",
+   "description": "Put on your mask, hit the dance floor, and welcome 2027 with the international Yabangee community! Maskeni tak, dans pistine çık ve uluslararası Yabangee topluluğuyla birlikte 2027'yi karşıla! What's included in your reservation / Rezervasyonunuza dahil olanlar: 🍸 21:30–00:30 \\| Three hours of unlimited local alcoholic drinks: Draft beer\\, vodka\\, wine\\, and gin / Üç saat boyunca sınırsız yerli alkollü içecek: Fıçı bira\\, votka\\, şarap ve cin 🍕 21:30–23:00 \\| Pizza service / Pizza servisi 🍇 Complimentary snacks and fruit platters / Ücretsiz atıştırmalıklar ve meyve tabakları 🎭 Complimentary masquerade masks / Ücretsiz maskeler 🎧 DJ performances by Öykü Başar and Joseph / Öykü Başar ve…",
+   "organizer": "University Students in Istanbul (International & Turkish)",
+   "ticket_url": "https://www.meetup.com/university-students-istanbul/events/317956126/",
    "registration": true
   },
   {
@@ -1593,6 +1610,23 @@
    "organizer": "Istanbul Community for Foreigners and English Speakers",
    "ticket_url": "https://www.meetup.com/istanbul-community-for-foreigners-english-speakers/events/317935014/",
    "price_min": 200.0,
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317761754",
+   "title": "Little Prince on Ice - Show in Ataşehir Together",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317761754/",
+   "sessions": [
+    {
+     "start": "2027-01-09T12:00+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Even better than a movie ! 🎊 How about escaping into a magical world on ice arena?! Let's get together and enjoy The Little Prince on Ice – a spectacular ice show inspired by amazing story by Antoine de Saint-Exupéry , which began its journey in Moscow and went on to conquer the world — is coming to istanbul! Travel with the Little Prince through a world of beautiful encounters, distant planets, friendship, love, and the discovery of what truly matters in life. Combining the magic of figure skating, beautiful costumes, music, and…",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317761754/",
    "registration": true
   }
  ]
