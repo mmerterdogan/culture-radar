@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T19:18+03:00",
+ "fetched_at": "2026-12-26T23:11+03:00",
  "items": [
   {
    "source": "operabale",
@@ -32,6 +32,22 @@
    "description": "İstanbul Devlet Opera ve Balesi olarak, bir Dünya Prömiyeri'ne imza atmanın gururu içerisinde sanatseverlerimize aynı gece iki opera eserinde buluşuyoruz. Mehmet Ergüven'in librettosunu yazdığı, Mesruh Savaş'ın müziği ile ilk kez seyirci karşısına çıkacak olan Tehlikeli Oyun operasında sevdiği kadını öldüren bir adamı izlerken, Sinan Bayraktar'ın librettosunu kaleme aldığı ve ulusal müziğimizin değerlerinden Çetin Işıközlü'nün melodileri ile zenginleşen Deli Dumrul eserinde sevdiği adam için fedakârlık yapan bir kadına tanıklık edeceğiz. Deli Dumrul, 'içinde bale olan, tek kişilik ilk opera' olma özelliğini de taşıyor. Sanatseverler aynı akşam bu kontrast ile karşı karşıya kalacak ve iki…",
    "organizer": "İstanbul Devlet Opera ve Balesi",
    "ticket_url": "https://biletinial.com/opera-bale/tehlikeli-oyun-deli-dumrul-istanbul-dob"
+  },
+  {
+   "source": "operabale",
+   "key": "ruzgar-agaci-3365|ataturk kultur merkezi tiyatro sahnesi",
+   "title": "RÜZGAR AĞACI",
+   "url": "https://www.operabale.gov.tr/shows/ruzgar-agaci-3365",
+   "sessions": [
+    {
+     "start": "2026-12-28T20:00+03:00"
+    }
+   ],
+   "venue": "Atatürk Kültür Merkezi TİYATRO SAHNESİ",
+   "category_hint": "MDT",
+   "description": "İSTANBUL TİYATRO FESTİVALİ & İSTANBUL DEVLET OPERA VE BALESİ Koreografi Fernando Melo Müzik Signe Lykke Işık Tasarımı Raphael Frisenvænge Solholm Sahne Tasarımı Raphael Frisenvænge Solholm, Fernando Melo Kostüm Tasarımı Maria Ipsen Müzik Kaydı Copenhagen Phil Orkestra Şefi Christian Øland Ses Tasarımı Rafael Cañete Fernández Afiş Tasarımı Elif Çayırlı Dansçılar Anna Viktoria Zesakes, Berk Can Ceylan, Bianca Cerioni, Chiara Giorda, Demet Aksular, Ekin Ançel, Evrim Akyay, Ferhat Güneş, Kamola Rashidova, Mert Aksu, Miray Bacı, Müge Bayramoğlu, Tufan Elitaş, Tuğçe Göncü İSTANBUL DEVLET OPERA VE BALESİ VE İSTANBUL TİYATRO FESTİVALİ ORTAK YAPIMI Brezilya İstanbul Başkonsolosluğu ve İKSV Genç…",
+   "organizer": "İstanbul Devlet Opera ve Balesi",
+   "ticket_url": "https://biletinial.com/opera-bale/ruzgar-agaci-idob-akm"
   }
  ]
 }
