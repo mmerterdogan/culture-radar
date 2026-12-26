@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T00:22+03:00",
+ "fetched_at": "2026-12-26T12:02+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -307,7 +307,8 @@
     },
     {
      "start": "2026-12-26T20:00+03:00",
-     "venue": "Ümraniye Sahnesi"
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-30T20:00+03:00",
@@ -572,7 +573,8 @@
     },
     {
      "start": "2027-01-31T13:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-31T16:00+03:00",
@@ -671,7 +673,8 @@
     },
     {
      "start": "2026-12-27T13:00+03:00",
-     "venue": "Ümraniye Sahnesi"
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-27T16:00+03:00",
@@ -1567,11 +1570,13 @@
     },
     {
      "start": "2026-12-27T13:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-27T16:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-03T13:00+03:00",
@@ -1642,8 +1647,7 @@
     },
     {
      "start": "2027-01-03T16:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
     }
    ],
    "venue": "Üsküdar Musahipzade Celal Sahnesi",
@@ -1731,8 +1735,7 @@
     },
     {
      "start": "2027-01-02T20:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
-     "status": "tukendi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
     }
    ],
    "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
@@ -1854,7 +1857,8 @@
     },
     {
      "start": "2026-12-30T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-02T15:00+03:00",
@@ -1993,11 +1997,13 @@
     },
     {
      "start": "2026-12-26T15:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-26T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-30T20:00+03:00",
