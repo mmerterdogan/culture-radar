@@ -1,0 +1,91 @@
+{
+ "title": "Cadı Kazanı",
+ "match": {
+  "title_regex": "cadi kazani|the crucible"
+ },
+ "quick": [
+  "Arthur Miller'ın oyunu, 1692'de Salem kasabasında cadılık suçlamalarıyla başlayan kitlesel korkuyu anlatır. Miller bunu yazdığı dönemde ABD'de komünist avına dönüşen McCarthyciliğe bir benzetme olarak kurmuştur.",
+  "Merkezde çiftçi John Proctor var: baskı altında bile vicdanını ve adını koruyup koruyamayacağı sorusu oyunu taşır. Sahnelemelerde 2,5 saat civarı sürer; İBB Şehir Tiyatroları sürümü iki perdeliktir (13+)."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Suçlamanın kişisel hesaplaşmaları nasıl örtebildiğine: Abigail'in tutumu ile kasabanın sessizliği arasındaki ilişki.",
+    "Proctor'ın kendi suçu ile kamusal doğruluk arasındaki gerilime.",
+    "Mahkeme sahnelerinde 'kanıt' sayılan şeylerin ne kadar zayıf olduğuna."
+   ]
+  },
+  {
+   "h": "Karakterler",
+   "p": [
+    "John Proctor (çiftçi), eşi Elizabeth, Abigail Williams, Rahip Parris, Başyargıç Danforth, Rahip Hale ve yaşlı Giles Corey ana figürlerdir."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Tarihsel zemin",
+   "p": [
+    "Oyun, 1692–93'te Massachusetts'teki Salem cadı mahkemelerinden kısmen kurmacalaştırılarak yazıldı. Broadway'deki ilk gösterimi 22 Ocak 1953'te Martin Beck Tiyatrosu'ndadır.",
+    "Miller sonradan, 1956'da ABD Temsilciler Meclisi'nin Amerikan Karşıtı Faaliyetler Komitesi'nde sorgulandı ve başkalarının isimlerini vermeyi reddettiği için Kongre'yi hiçe saymaktan mahkûm edildi; bu, oyunun alegorik okumasını güçlendirir."
+   ]
+  },
+  {
+   "h": "Yapı",
+   "p": [
+    "Dört perdelik bir trajedidir: ilk suçlamalar, tutuklamaların artışı, mahkeme ve hapishane sahneleri sırasıyla ilerler. Sahne düzeni sürüme göre iki perdeye sıkıştırılabilir."
+   ]
+  },
+  {
+   "h": "Bu sahneleme",
+   "p": [
+    "Şehir Tiyatroları sayfasına göre çeviri Sabahattin Eyüboğlu ve Vedat Günyol'a, yönetmenlik Yiğit Sertdemir'e aittir; süre 2 saat 30 dakika, iki perdedir."
+   ]
+  }
+ ],
+ "spoilers": [
+  "Proctor sahte bir itirafı imzalar, ama kâğıdın herkese açıklanacağını öğrenince yırtar ve asılmak üzere götürülür. Elizabeth onu itiraf etmeye zorlamaz; Rahip Hale yaptıklarından pişmandır."
+ ],
+ "terms": [
+  [
+   "Alegori",
+   "Bir olayı başka bir olay üzerinden anlatma; burada Salem, McCarthyciliği anlatır."
+  ],
+  [
+   "McCarthycilik",
+   "1950'lerin ABD'sinde komünist olmakla suçlanan kişilerin kitlesel biçimde soruşturulması."
+  ],
+  [
+   "Crucible",
+   "Başlık, ağır bir sınama anlamına gelir; 'kazan' çevirisi bu çağrışımı kısmen taşır."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al, ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır."
+ ],
+ "suggestions": [
+  [
+   "Satıcının Ölümü (Arthur Miller)",
+   "Aynı yazardan, bireyin toplumla sınanışını anlatan bir başka oyun."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: The Crucible",
+   "url": "https://en.wikipedia.org/wiki/The_Crucible"
+  },
+  {
+   "title": "Şehir Tiyatroları: Cadı Kazanı",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/cadi-kazani"
+  },
+  {
+   "title": "Vikipedi: Cadı Kazanı",
+   "url": "https://tr.wikipedia.org/wiki/Cad%C4%B1_Kazan%C4%B1"
+  }
+ ],
+ "scope": "eser",
+ "generated_at": "2026-12-26"
+}

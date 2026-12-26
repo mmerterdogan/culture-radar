@@ -1,0 +1,74 @@
+{
+ "title": "Haramiler",
+ "match": {
+  "title_regex": "haramiler"
+ },
+ "quick": [
+  "Şehir Tiyatroları'nın Haramiler'i, Musahipzade Celal'in üç oyunundan (Fermanlı Deli Hazretleri, Aynaroz Kadısı, Atlı Ases) oluşturulmuş bir uyarlamadır; Schiller'in aynı adlı oyunuyla ilgisi olduğu belirtilmiyor.",
+  "Konu, akrabasının desteğiyle devlet katında yükselen Kadı Yakup Efendi'dir. Oyun mizah, hiciv ve müzikle bozuk düzeni ve halkın mağduriyetini ele alır."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Yükselişin liyakatle değil akrabalık ilişkileriyle nasıl gerçekleştiğine.",
+    "Büyü ve muskayla uğraşanlar, çıkarcı papazlar gibi karikatürize figürlerin hicvedici işlevine.",
+    "Müzik ve şarkıların anlatıdaki yerine."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Yazar",
+   "p": [
+    "Musahipzade Celal (1868–1959) II. Meşrutiyet döneminde yalnızca tiyatro alanında eser veren iki yazardan biridir; Osmanlı toplumundaki yozlaşmayı hicveden töre komedileri yazmıştır. Fermanlı Deli Hazretleri ile tanınmıştır.",
+    "Şehir Tiyatroları'nın Üsküdar sahnesi onun adını taşır."
+   ]
+  },
+  {
+   "h": "Bu sahneleme",
+   "p": [
+    "Resmî sayfaya göre uyarlayan ve yöneten Engin Alkan'dır; oyun iki perde, yaklaşık 3 saat sürer ve yaş sınırı 16+'dır."
+   ]
+  }
+ ],
+ "spoilers": [],
+ "terms": [
+  [
+   "Töre komedisi",
+   "Toplumun âdetlerini ve aksaklıklarını güldürüyle işleyen tür."
+  ],
+  [
+   "Hiciv",
+   "Bir düzeni ya da kişiyi alay yoluyla eleştirme."
+  ],
+  [
+   "Kadı",
+   "Osmanlı'da hukuki ve idari işlere bakan görevli."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al, ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır.",
+  "Süre uzun (yaklaşık 3 saat); ara için hazırlıklı ol."
+ ],
+ "suggestions": [
+  [
+   "Aynaroz Kadısı",
+   "Aynı yazarın, uyarlamaya kaynaklık eden bir oyunu."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Şehir Tiyatroları: Haramiler",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/haramiler"
+  },
+  {
+   "title": "Vikipedi: Musahipzade Celal",
+   "url": "https://tr.wikipedia.org/wiki/Musahipzade_Celal"
+  }
+ ],
+ "scope": "eser",
+ "generated_at": "2026-12-26"
+}

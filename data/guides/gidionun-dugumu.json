@@ -1,0 +1,72 @@
+{
+ "title": "Gidion'un Düğümü",
+ "match": {
+  "title_regex": "gidion"
+ },
+ "quick": [
+  "Johnna Adams'ın tek perdelik, iki kişilik oyunu: bir anne, öğretmenle yaptığı veli görüşmesine gelir ve konuşma giderek gerilen bir hesaplaşmaya dönüşür.",
+  "Oyun eğitim sistemini, suçlama ve savunma refleksini ve sosyal baskının sonuçlarını sorgular. Süre yaklaşık 1,5 saat; Şehir Tiyatroları sayfasında yaş sınırı 16+ olarak yazıyor."
+ ],
+ "medium": [
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "İki kadının birbirini nasıl yanlış okuduğuna ve her birinin kendini savunma biçimine.",
+    "Gerilimin tek bir konuşmanın içinde kademeli olarak nasıl kurulduğuna.",
+    "Başlığın Gordion düğümüne gönderme yaptığı yorumlanır: kolay çözülmeyen çok katmanlı bir sorun."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Oyun hakkında",
+   "p": [
+    "Adams'ın oyunu 2012'de Contemporary American Theater Festival'de dünya prömiyerini yaptı. Yazarın, oyunun Columbine olayından esinlendiğini söylediği aktarılır.",
+    "Eleştirmenler iki kişilik yapı ve oyunculuk üzerinde birleşir; metnin gerilim kurma biçimi ise tartışmalıdır."
+   ]
+  },
+  {
+   "h": "Bu sahneleme",
+   "p": [
+    "Resmî sayfaya göre çeviri Beliz Coşar'a, yönetmenlik Ersin Umulu'ya aittir; oyuncular Özge Özder ve Özgür Kaymak, süre 1 saat 30 dakikadır."
+   ]
+  }
+ ],
+ "spoilers": [
+  "Çocuğun ölümü görüşmeden önce gerçekleşmiştir ve konuşma asıl bu yüzden başlar; bir okuma, annenin kendi rolüne dair söylediklerinin güvenilirliğini sorgulatan bir son sunar."
+ ],
+ "terms": [
+  [
+   "İki kişilik oyun",
+   "Tüm sahne yükünü iki oyuncunun taşıdığı biçim."
+  ],
+  [
+   "Gordion düğümü",
+   "Alışıldık yollarla çözülemeyen karmaşık sorun için kullanılan deyim."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al, ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır.",
+  "Konu hassas olabilir (çocuk kaybı, şiddet); kendini hazır hisset."
+ ],
+ "suggestions": [
+  [
+   "Cadı Kazanı (Arthur Miller)",
+   "Suçlama ve toplumsal baskı temasını farklı bir dönemden işler."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Şehir Tiyatroları: Gidion'un Düğümü",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/gidionun-dugumu"
+  },
+  {
+   "title": "WHYY: Review: In Gidion's Knot, the acting's the thing",
+   "url": "https://whyy.org/articles/review-in-gidions-knot-the-actings-the-thing/"
+  }
+ ],
+ "scope": "eser",
+ "generated_at": "2026-12-26"
+}
