@@ -1,21 +1,6 @@
 {
- "fetched_at": "2026-12-26T12:02+03:00",
+ "fetched_at": "2026-12-26T19:18+03:00",
  "items": [
-  {
-   "source": "operabale",
-   "key": "faust-1648|ataturk kultur merkezi turk telekom opera salonu",
-   "title": "FAUST",
-   "url": "https://www.operabale.gov.tr/shows/faust-1648",
-   "sessions": [
-    {
-     "start": "2026-12-26T15:00+03:00"
-    }
-   ],
-   "venue": "Atatürk Kültür Merkezi TÜRK TELEKOM OPERA SALONU",
-   "category_hint": "OPERA",
-   "description": "İnsan Ruhunun Karanlığına Yolculuk İstanbul Devlet Opera ve Balesi, Gounod'nun Etkileyici Operasını Sahneliyor. Alman yazar J. W. Goethe'nin aynı adlı eserinden uyarlanan, Fransız besteci Charles-François Gounod'nun başyapıtı 'Faust' operası, İstanbul Devlet Opera ve Balesi tarafından sahneleniyor. İyilik ile kötülük, umut ile çaresizlik, dünyevi arzular ile manevi değerler arasında şekillenen Faust, insan ruhunun derinliklerine uzanan hikâyesiyle, izleyiciyi büyüleyici bir opera deneyimine davet ediyor. Atatürk Kültür Merkezi - Türk Telekom Opera Salonu'nda sahnelenecek olan 'Faust' operası, dramatik yapısı, görkemli rejisi ve çarpıcı görselliğiyle ile dikkat çekiyor. Goethe'nin edebiyat,…",
-   "organizer": "İstanbul Devlet Opera ve Balesi"
-  },
   {
    "source": "operabale",
    "key": "kucuk-prens-3354|kadikoy belediyesi sureyya operasi",
@@ -31,6 +16,22 @@
    "description": "Küçük Prens, bir çocuğun gözünden anlatılan bir yolculuktur; çocuklara yalnızca hayal kurmayı öğretmez, aynı zamanda sorumluluğu, dostluğu, sadakati ve sevmenin anlamını da anlatmaktadır. Küçük Prens'in yaptığı bu yolculuk, aslında insan ruhunun yolculuğudur. Gerçek zenginliğin sahip olduklarımızda değil, kurduğumuz bağlarda saklı olduğunu, bir çiçeği değerli kılan şeyin onun güzelliği değil, ona gösterdiğimiz özen ve sevgide olduğunun altını çizen Küçük Prens, bugünün hızla büyümeye zorlanan dünyasında çocuklara acele etmemeyi, merak etmeyi, soru sormayı ve en önemlisi insan kalbinin görünmeyen tarafını anlamayı öğretir. Hayat boyu içimizde yaşamaya devam eden bir hikâye olan bu eser,…",
    "organizer": "İstanbul Devlet Opera ve Balesi",
    "ticket_url": "https://biletinial.com/opera-bale/kucuk-prens-istanbul-dob"
+  },
+  {
+   "source": "operabale",
+   "key": "tehlikeli-oyun-deli-dumrul-3225|kadikoy belediyesi sureyya operasi",
+   "title": "TEHLİKELİ OYUN-DELİ DUMRUL",
+   "url": "https://www.operabale.gov.tr/shows/tehlikeli-oyun-deli-dumrul-3225",
+   "sessions": [
+    {
+     "start": "2026-12-28T20:00+03:00"
+    }
+   ],
+   "venue": "KADIKÖY BELEDİYESİ SÜREYYA OPERASI",
+   "category_hint": "OPERA",
+   "description": "İstanbul Devlet Opera ve Balesi olarak, bir Dünya Prömiyeri'ne imza atmanın gururu içerisinde sanatseverlerimize aynı gece iki opera eserinde buluşuyoruz. Mehmet Ergüven'in librettosunu yazdığı, Mesruh Savaş'ın müziği ile ilk kez seyirci karşısına çıkacak olan Tehlikeli Oyun operasında sevdiği kadını öldüren bir adamı izlerken, Sinan Bayraktar'ın librettosunu kaleme aldığı ve ulusal müziğimizin değerlerinden Çetin Işıközlü'nün melodileri ile zenginleşen Deli Dumrul eserinde sevdiği adam için fedakârlık yapan bir kadına tanıklık edeceğiz. Deli Dumrul, 'içinde bale olan, tek kişilik ilk opera' olma özelliğini de taşıyor. Sanatseverler aynı akşam bu kontrast ile karşı karşıya kalacak ve iki…",
+   "organizer": "İstanbul Devlet Opera ve Balesi",
+   "ticket_url": "https://biletinial.com/opera-bale/tehlikeli-oyun-deli-dumrul-istanbul-dob"
   }
  ]
 }
