@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-27T12:25+03:00",
+ "fetched_at": "2026-12-27T19:58+03:00",
  "items": [
   {
    "source": "meetup",
@@ -52,24 +52,6 @@
   },
   {
    "source": "meetup",
-   "key": "317917626",
-   "title": "Social Game: Blood on The Clocktower😈🩸😇 (free first entry) beginners friendly",
-   "url": "https://www.meetup.com/istanbul-octoboards-boardgames/events/317917626/",
-   "sessions": [
-    {
-     "start": "2026-12-27T19:00+03:00"
-    }
-   ],
-   "venue": "Albero Della Vita Cafe",
-   "address": "Rasimpaşa, Uzun Hafız Sk. No:83/a, 34716 ,",
-   "description": "Blood on the Clocktower is a game of murder and mystery, lies and logic, deduction and deception for five-to-twenty courageous players and one devious storyteller. -New to the group? Your first game night is on us! -Win a round on the evil team → free entry to the next game night -MVP of the good team → free entry to the next game night -Give the best answer to our randomly chosen event question → free entry to the next game night Join our whatsapp group: https://chat.whatsapp.com/Fk5DRKReR7fHIjXmYwDDdH?s=cl&p=i&mlu=4",
-   "organizer": "Istanbul Boardgames (Octoboards games)",
-   "ticket_url": "https://www.meetup.com/istanbul-octoboards-boardgames/events/317917626/",
-   "price_min": 300.0,
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "317726247",
    "title": "How to Break Free from Overthinking & People‑Pleasing",
    "url": "https://www.meetup.com/next-chapter-women-webinars-on-life-voice-reinvention/events/317726247/",
@@ -83,23 +65,6 @@
    "organizer": "Women Rewriting What's Next",
    "ticket_url": "https://www.meetup.com/next-chapter-women-webinars-on-life-voice-reinvention/events/317726247/",
    "online": true,
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317742200",
-   "title": "Coffee Time Before the New Year",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317742200/",
-   "sessions": [
-    {
-     "start": "2026-12-27T13:30+03:00"
-    }
-   ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 3 of 5 spots left. Hey folks ,lets meet another coffee event in asian side Your host: Volkan Suyabatmaz",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317742200/",
    "registration": true
   },
   {
@@ -168,23 +133,6 @@
    "description": "Join us for a relaxed **Turkish Speaking Club in Istanbul**, where you can practice everyday Turkish, meet new people, and enjoy a friendly social atmosphere. 🗣️ This is **not a traditional Turkish class**. Our goal is to help you use the Turkish you already know through guided conversations, fun activities, and real-life topics. ### ✨ What to expect 🗣️ **Guided Turkish conversations** We’ll provide topics and questions to keep conversations flowing and help everyone participate. 👥 **Small-group conversations** You’ll speak with different people throughout the event, so you won’t spend the whole session talking to the same person. 🎯 **Real-life Turkish** We’ll focus on Turkish you can…",
    "organizer": "Istanbul Turkish Speaking & Culture Club",
    "ticket_url": "https://www.meetup.com/istanbul-turkish-speaking-culture-club/events/317713090/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317736467",
-   "title": "Act in English: Improv, Acting Games & New Friends",
-   "url": "https://www.meetup.com/entalk-com/events/317736467/",
-   "sessions": [
-    {
-     "start": "2026-12-27T18:30+03:00"
-    }
-   ],
-   "venue": "Nevada Coffee",
-   "address": "Mimar Sinan, Karagazi Sokağı No:14/1, 34672 Üsküdar/İstanbul, Türkiye",
-   "description": "💰 Attendance & Booking: All bookings must be made through our website. Please check the current event price and available package options there, and book your spot first: https://entalkclub.com/events One drink purchase from the café is required. 🎭 Welcome to the one and only English Acting Club of İstanbul. This is not a classroom. This is not another boring speaking circle. This is where English meets emotion, confidence, creativity, and real human connection. Every Sunday, we gather to: ✨ Play improvs 🎬 Perform scenes 😂 Laugh together 🗣 Speak English naturally 🎭 Step out of our comfort zones and onto the stage Whether you are an actor, a complete beginner, an expat, a student, or simply…",
-   "organizer": "EnTalk English Club",
-   "ticket_url": "https://www.meetup.com/entalk-com/events/317736467/",
    "registration": true
   },
   {
@@ -404,6 +352,24 @@
   },
   {
    "source": "meetup",
+   "key": "317917626",
+   "title": "Social Game: Blood on The Clocktower😈🩸😇 (free first entry) beginners friendly",
+   "url": "https://www.meetup.com/istanbul-octoboards-boardgames/events/317917626/",
+   "sessions": [
+    {
+     "start": "2026-12-27T19:00+03:00"
+    }
+   ],
+   "venue": "Albero Della Vita Cafe",
+   "address": "Rasimpaşa, Uzun Hafız Sk. No:83/a, 34716 ,",
+   "description": "Blood on the Clocktower is a game of murder and mystery, lies and logic, deduction and deception for five-to-twenty courageous players and one devious storyteller. -New to the group? Your first game night is on us! -Win a round on the evil team → free entry to the next game night -MVP of the good team → free entry to the next game night -Give the best answer to our randomly chosen event question → free entry to the next game night Join our whatsapp group: https://chat.whatsapp.com/Fk5DRKReR7fHIjXmYwDDdH?s=cl&p=i&mlu=4",
+   "organizer": "Istanbul Boardgames (Octoboards games)",
+   "ticket_url": "https://www.meetup.com/istanbul-octoboards-boardgames/events/317917626/",
+   "price_min": 300.0,
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317833421",
    "title": "İyi Kız | Aria Aber",
    "url": "https://www.meetup.com/sayfa-aras%C4%B1-kitap-kulubu/events/317833421/",
@@ -548,7 +514,7 @@
    ],
    "venue": "Bravo Coffee Roastery",
    "address": "Caferağa, Mühürdar Cd. No:21/23, 34710 Kadıköy/İstanbul, Türkiye",
-   "description": "🇹🇷🇬🇧 Turkish–English Language Exchange — Vocabulary & Conversation Night This week’s focus: We’re moving beyond simple expressions and shifting to word groups and creative sentence-building. Participants will practice forming short stories or mini dialogues using specific vocabulary. For example: “to buy / to purchase” — We will create a small story using this verb and related words. This method helps you not only memorize vocabulary but also activate it in real-life contexts. And of course, we’ll still include practical Turkish and English expressions that are useful in daily situations. Also, if your partner speaks another language and you’d like to learn it, you’re actually quite lucky —…",
+   "description": "🇹🇷🇬🇧 TURKISH–ENGLISH LANGUAGE EXCHANGE | MEET NEW PEOPLE & PRACTISE LANGUAGES Looking for a fun and friendly way to improve your Turkish or English while meeting people from different cultures? Join our Turkish–English Language Exchange! Our events bring together Turkish and international participants who want to practise languages, make new friends and enjoy meaningful conversations in a relaxed and welcoming atmosphere. HOW DOES IT WORK? • Participants are seated in small groups and paired with people who speak different languages. • Every 30 minutes, we switch partners and tables, giving everyone the opportunity to meet new people and practise with different speakers. • We provide…",
    "organizer": "Speak & Connect: English–Turkish Language Exchange",
    "ticket_url": "https://www.meetup.com/istanbul-friday-night-socials-meetup-group/events/317736543/",
    "price_min": 300.0,
@@ -745,6 +711,23 @@
   },
   {
    "source": "meetup",
+   "key": "317736467",
+   "title": "Act in English: Improv, Acting Games & New Friends",
+   "url": "https://www.meetup.com/entalk-com/events/317736467/",
+   "sessions": [
+    {
+     "start": "2026-12-27T18:30+03:00"
+    }
+   ],
+   "venue": "Nevada Coffee",
+   "address": "Mimar Sinan, Karagazi Sokağı No:14/1, 34672 Üsküdar/İstanbul, Türkiye",
+   "description": "💰 Attendance & Booking: All bookings must be made through our website. Please check the current event price and available package options there, and book your spot first: https://entalkclub.com/events One drink purchase from the café is required. 🎭 Welcome to the one and only English Acting Club of İstanbul. This is not a classroom. This is not another boring speaking circle. This is where English meets emotion, confidence, creativity, and real human connection. Every Sunday, we gather to: ✨ Play improvs 🎬 Perform scenes 😂 Laugh together 🗣 Speak English naturally 🎭 Step out of our comfort zones and onto the stage Whether you are an actor, a complete beginner, an expat, a student, or simply…",
+   "organizer": "EnTalk English Club",
+   "ticket_url": "https://www.meetup.com/entalk-com/events/317736467/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317916094",
    "title": "🌎 (Online/Free) Free English Conversation Club with global people",
    "url": "https://www.meetup.com/meetup-group-wcbaeueh/events/317916094/",
@@ -762,6 +745,23 @@
   },
   {
    "source": "meetup",
+   "key": "317895169",
+   "title": "Doğaçlama Tiyatro Atölyesi - Kadıköy Eylül Sahnesi - (Cumartesi sınıfı)",
+   "url": "https://www.meetup.com/i%CC%87stanbul-do%C4%9Faclama-tiyatro-eylul-sahnesi/events/317895169/",
+   "sessions": [
+    {
+     "start": "2027-01-09T12:00+03:00"
+    }
+   ],
+   "venue": "Eylül Sahnesi",
+   "address": "Rasimpaşa, Misakı Milli Sk. 93/a, 34750 Kadıköy/İstanbul,",
+   "description": "🎭 Doğaçlama Tiyatro Atölyesi – Kadıköy Eylül Sahnesi’nde Yeniden Başlıyor! Yetişkin hayatında çoğu zaman unuttu­ğumuz ama derinlerde hep var olan bir ihtiyaç var: oyun oynamak. Bu atölye, doğaçlama tiyatroyu yalnızca sahnede değil, hayatın içinde de bir oyun alanı olarak gören herkes için. Sahne deneyiminiz olsun ya da olmasın; birlikte gülecek, şaşıracak, yaratacak ve bolca oyun oynayacağız. Atölyelerimiz, Homo Ludens'in yani \"oynayan insan\"ın içimizde hâlâ yaşadığını hatırlatır. 🌞 Tanıtım dersimizi geride bıraktık; ancak aramıza yeni katılanlar için herkesin katıldığı ilk ders ücretsizdir! Cumartesi ve Pazartesi olmak üzere iki ayrı sınıfımız mevcuttur: Cumartesi: 12.00 - 15.00 Pazartesi:…",
+   "organizer": "Eylül Sahnesi - Kadıköy / İstanbul",
+   "ticket_url": "https://www.meetup.com/i%CC%87stanbul-do%C4%9Faclama-tiyatro-eylul-sahnesi/events/317895169/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317834334",
    "title": "Masquerade VIP Luxury Party PART II (+27 Age Group)",
    "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317834334/",
@@ -772,26 +772,9 @@
    ],
    "venue": "InterNations Istanbul",
    "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 17 of 50 spots left. Step behind the mask for an unforgettable night of mystery, luxury, and high-level connections! 🎭✨ Following the huge success of our first event, join Istanbul’s most vibrant crowd for Masquerade VIP Luxury Party – PART II. To keep the atmosphere exclusive and intimate, capacity is strictly limited to 50 guests only. Once full, registration closes! 🌟 What Awaits You: • Exclusive Crowd: Strictly 50 people max & +27 Age Group for a mature, energetic vibe. • Complimentary Mask: Your special mask will be…",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 14 of 50 spots left. Step behind the mask for an unforgettable night of mystery, luxury, and high-level connections! 🎭✨ Following the huge success of our first event, join Istanbul’s most vibrant crowd for Masquerade VIP Luxury Party – PART II. To keep the atmosphere exclusive and intimate, capacity is strictly limited to 50 guests only. Once full, registration closes! 🌟 What Awaits You: • Exclusive Crowd: Strictly 50 people max & +27 Age Group for a mature, energetic vibe. • Complimentary Mask: Your special mask will be…",
    "organizer": "InterNations Istanbul Expat Community",
    "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317834334/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317858294",
-   "title": "How to Build Your Personal Brand with AI in 2027",
-   "url": "https://www.meetup.com/istanbul-startup-idea-to-ipo/events/317858294/",
-   "sessions": [
-    {
-     "start": "2027-01-07T02:00+03:00"
-    }
-   ],
-   "venue": "Online event",
-   "description": "This event is being promoted by many groups. Our meetup group is participating by promoting this event. This event is organized by Albert's List. Our meetup group is collaborating by promoting this event. This is an online event. Attendees can be located anywhere in the world! This event is FREE to attend! In order to attend, please register here: [https://www.eventbrite.com/e/how-to-build-your-personal-brand-with-ai-in-2027-tickets-2000801348694?aff=oddtdtcreator&keep_tld=true](https://www.eventbrite.com/e/how-to-build-your-personal-brand-with-ai-in-2027-tickets-2000801348694?aff=oddtdtcreator&keep_tld=true) Most professionals already have the raw material for a strong personal brand. It's…",
-   "organizer": "Istanbul Startup: Idea to IPO",
-   "ticket_url": "https://www.meetup.com/istanbul-startup-idea-to-ipo/events/317858294/",
-   "online": true,
    "registration": true
   },
   {
@@ -917,6 +900,23 @@
   },
   {
    "source": "meetup",
+   "key": "317742200",
+   "title": "Coffee Time Before the New Year",
+   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317742200/",
+   "sessions": [
+    {
+     "start": "2026-12-27T13:30+03:00"
+    }
+   ],
+   "venue": "InterNations Istanbul",
+   "address": "Join InterNations to see location",
+   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 3 of 5 spots left. Hey folks ,lets meet another coffee event in asian side Your host: Volkan Suyabatmaz",
+   "organizer": "InterNations Istanbul Expat Community",
+   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317742200/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317908492",
    "title": "🥊 Kickboxing & Muay Thai Training",
    "url": "https://www.meetup.com/istanbul-socialising-networking-group/events/317908492/",
@@ -953,15 +953,15 @@
   {
    "source": "meetup",
    "key": "317945587",
-   "title": "Secret Hitler & Avalon Boardgames FREE (10 players)",
+   "title": "Secret Hitler & Avalon Boardgames FREE",
    "url": "https://www.meetup.com/istanbul-recommended-boardgames-meetup-group/events/317945587/",
    "sessions": [
     {
      "start": "2026-12-27T19:00+03:00"
     }
    ],
-   "venue": "BLAK Coffee Co. Yeldeğirmeni",
-   "address": "Rasimpaşa, Karakolhane Cd. No:55A, 34716 Kadıköy/İstanbul",
+   "venue": "Knot coffee",
+   "address": "Rasimpaşa, Elmalıçeşme Sok. No:7, 34716 Kadıköy/İstanbul",
    "description": "This Sunday we will get together to play Secret Hitler and Avalon (social deduction board games) We will.. 🎲 Play & have fun 🗣️ Practice our English casually 🍺 Meet new people & hang out afterwards 📍 Location: Kadıköy 🕒 Time: Sunday at 19:00 💸 Fee: free Secret Hitler: 🕵🏻‍♂️ A dramatic game of political intrigue and betrayal set in 1930s Germany. Liberals must pass progressive laws and uncover the secret fascists, while the fascists create chaos, tell bold lies, and try to sneak their leader into power. Avalon: 🗡️ Knights of King Arthur vs. Mordred’s hidden minions. You’ll go on quests, argue over who to trust, and try to spot the traitors before they sabotage the quests and assassinate…",
    "organizer": "Board to Death Istanbul",
    "ticket_url": "https://www.meetup.com/istanbul-recommended-boardgames-meetup-group/events/317945587/",
@@ -1037,6 +1037,38 @@
   },
   {
    "source": "meetup",
+   "key": "317975579",
+   "title": "Mecidiyekoy Match 26/323",
+   "url": "https://www.meetup.com/eatprayfootball/events/317975579/",
+   "sessions": [
+    {
+     "start": "2026-12-28T19:00+03:00"
+    }
+   ],
+   "description": "Match in Gayrettepe, 6 min walking from Gayrettepe metro. Reservation via App - please download here www.eatprayfootball.com Details via Whatsapp 905382693317. Gayrettepe'de maç, Gayrettepe metrosuna 6 dakika yürüme mesafesinde. Rezervasyon için uygulama üzerinden lütfen buradan indirin: www.eatprayfootball.com Detaylar için WhatsApp üzerinden iletişime geçin: 905382693317⁸",
+   "organizer": "Eat Pray Football",
+   "ticket_url": "https://www.meetup.com/eatprayfootball/events/317975579/",
+   "price_min": 12.0,
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317975583",
+   "title": "Mecidiyekoy Match 26/324",
+   "url": "https://www.meetup.com/eatprayfootball/events/317975583/",
+   "sessions": [
+    {
+     "start": "2026-12-28T20:00+03:00"
+    }
+   ],
+   "description": "Match in Gayrettepe, 6 min walking from Gayrettepe metro. Reservation via App - please download here www.eatprayfootball.com Details via Whatsapp 905382693317. Gayrettepe'de maç, Gayrettepe metrosuna 6 dakika yürüme mesafesinde. Rezervasyon için uygulama üzerinden lütfen buradan indirin: www.eatprayfootball.com Detaylar için WhatsApp üzerinden iletişime geçin: 905382693317⁸",
+   "organizer": "Eat Pray Football",
+   "ticket_url": "https://www.meetup.com/eatprayfootball/events/317975583/",
+   "price_min": 12.0,
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317858951",
    "title": "GOZTEPE Volley 26/33",
    "url": "https://www.meetup.com/istanbulvolleyball/events/317858951/",
@@ -1053,29 +1085,12 @@
   },
   {
    "source": "meetup",
-   "key": "317931998",
-   "title": "NYE Dinner Cruise | All inclusive",
-   "url": "https://www.meetup.com/city-events/events/317931998/",
-   "sessions": [
-    {
-     "start": "2026-12-31T21:00+03:00"
-    }
-   ],
-   "venue": "Yenikapi",
-   "address": "Istanbul Yenikapi",
-   "description": "All inclusive NYE Dinner Cruise on the bosphorus The best New Year’s Eve atmosphere in Istanbul, with spectacular fireworks lighting up the skyline 📆 Thursday 21.00 - 02.00 🕚 Boarding 20.20 - 20.50 💵 General 200 $ ( 10k TL ) 🚢 Boat Name Gursel Reis 📍 Boat Location Yenikapi 📩 Reservation +905373488257 (Whatsapp) What’s Included 🚢 5 Hours NYE Cruise 🍸Unlimited Alcohol 🍽️ NYE Dinner Menu 💃🏽Live Entertainment 🎧DJ Performances STANDARD MENU Cold Appetizers (9 Varieties) Main Course : Grilled Chicken or Grilled Meatballs with Rice, Fried Peppers & Mashed Potatoes Baklava Fruit Plate Unlimited Alcohol (Beer, Wine, Raki, Gin & Vodka Free) (Whiskey Extra) ENTERTAINMENT PROGRAM Turkish Folk Dances…",
-   "organizer": "City Events",
-   "ticket_url": "https://www.meetup.com/city-events/events/317931998/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "317913178",
    "title": "A Gourmet Sunday in the Heart of Historic Eyüp Sultan",
    "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317913178/",
    "sessions": [
     {
-     "start": "2027-01-03T14:00+03:00"
+     "start": "2027-01-03T14:30+03:00"
     }
    ],
    "venue": "InterNations Istanbul",
@@ -1083,21 +1098,6 @@
    "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** A Gourmet Sunday in the Heart of Historic Eyüp Hello, InterNations friends! Join us for a Sunday afternoon in one of Istanbul’s most historic neighborhoods. We’ll start with legendary Tokat pide, have dessert in a beautiful ([Join InterNations](https://www.internations.org/creator/istanbul_meetup) to see the final location) for Turkish coffee with a view. 🥙 Lunch at ([Join InterNations](https://www.internations.org/creator/istanbul_meetup) to see the final location)We’ll start with freshly baked Tokat pide, hot from the oven. If you’d…",
    "organizer": "InterNations Istanbul Expat Community",
    "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317913178/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
-   "key": "317967944",
-   "title": "CLOUD JUMPER",
-   "url": "https://www.meetup.com/aws-sbg-at-istanbul-okan-university-tuzla-campus/events/317967944/",
-   "sessions": [
-    {
-     "start": "2026-12-27T19:00+03:00"
-    }
-   ],
-   "description": "We created our own games using Amazon products and organized competitions. It was a very exciting and enjoyable day.",
-   "organizer": "AWS SBG at Istanbul Okan University- Tuzla Campus",
-   "ticket_url": "https://www.meetup.com/aws-sbg-at-istanbul-okan-university-tuzla-campus/events/317967944/",
    "registration": true
   },
   {
@@ -1113,6 +1113,21 @@
    "description": "Our speaker, Mehmet Esat Çakmak, held a session in which he discussed the impact of artificial intelligence on our lives, its advantages and disadvantages in this era of software and technology, and his own career development at AWS.",
    "organizer": "AWS SBG at Istanbul Okan University- Tuzla Campus",
    "ticket_url": "https://www.meetup.com/aws-sbg-at-istanbul-okan-university-tuzla-campus/events/317967739/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317967944",
+   "title": "CLOUD JUMPER",
+   "url": "https://www.meetup.com/aws-sbg-at-istanbul-okan-university-tuzla-campus/events/317967944/",
+   "sessions": [
+    {
+     "start": "2026-12-27T19:00+03:00"
+    }
+   ],
+   "description": "We created our own games using Amazon products and organized competitions. It was a very exciting and enjoyable day.",
+   "organizer": "AWS SBG at Istanbul Okan University- Tuzla Campus",
+   "ticket_url": "https://www.meetup.com/aws-sbg-at-istanbul-okan-university-tuzla-campus/events/317967944/",
    "registration": true
   },
   {
@@ -1169,23 +1184,6 @@
   },
   {
    "source": "meetup",
-   "key": "317763606",
-   "title": "Theater Play",
-   "url": "https://www.meetup.com/internations-istanbul-expat-community/events/317763606/",
-   "sessions": [
-    {
-     "start": "2027-01-30T19:15+03:00"
-    }
-   ],
-   "venue": "InterNations Istanbul",
-   "address": "Join InterNations to see location",
-   "description": "**Please note: To secure your spot, [you must join InterNations and sign up for the event there.](https://www.internations.org/creator/istanbul_meetup)** Attendee-Limit: 0 of 6 spots left. Hello all! \"Boşanma Teklifi\" (Divorce proposal) is a one act comedy in Turkish. The play starts at 20:00 and lasts 75 minutes. We will meet at the coffee shop close by to get a coffee and/or dessert together. We can also have a second dessert and/or a drink after the play with those who are interested. Do not hesitate to join the social part only in case you are not a theater person. Please buy your own ticket via the link ([Join InterNations](https://www.internations.org/creator/istanbul_meetup) to see…",
-   "organizer": "InterNations Istanbul Expat Community",
-   "ticket_url": "https://www.meetup.com/internations-istanbul-expat-community/events/317763606/",
-   "registration": true
-  },
-  {
-   "source": "meetup",
    "key": "317763036",
    "title": "Trivia Night: Questions in English & Turkish",
    "url": "https://www.meetup.com/university-students-istanbul/events/317763036/",
@@ -1221,6 +1219,24 @@
   },
   {
    "source": "meetup",
+   "key": "317934107",
+   "title": "Soundcheck - An All Music Quiz: 2000s - Today",
+   "url": "https://www.meetup.com/university-students-istanbul/events/317934107/",
+   "sessions": [
+    {
+     "start": "2026-12-28T19:30+03:00"
+    }
+   ],
+   "venue": "Yabangee Base Cihangir Pub & Cafe",
+   "address": "Cihangir, Kazancı Yokuşu Sok. 52A, 34310 Beyoğlu/İstanbul, Türkiye",
+   "description": "Pub Quiz Nights continue at Yabangee Base in Cihangir, and we're bringing back Soundcheck: An All Music Quiz, dedicated to the music of the 2000s through today. From the massive hits that defined the early 2000s to the artists dominating today's charts, viral sensations, unforgettable anthems, and songs that have become part of our collective musical memory, Soundcheck takes us through more than 25 years of music across pop, rock, hip-hop, R&B, alternative, indie, dance, electronic, and everything in between. The focus will be predominantly international, with little to no Turkish music, so expect a selection of songs and artists heard around the world. This one is less about memorizing…",
+   "organizer": "University Students in Istanbul (International & Turkish)",
+   "ticket_url": "https://www.meetup.com/university-students-istanbul/events/317934107/",
+   "price_min": 150.0,
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317929707",
    "title": "Build a personal brand that sells · Workshop & mastermind · Istanbul",
    "url": "https://www.meetup.com/scale-your-voice-personal-branding-biarritz/events/317929707/",
@@ -1238,6 +1254,24 @@
   },
   {
    "source": "meetup",
+   "key": "317823681",
+   "title": "Floral Mindfulness",
+   "url": "https://www.meetup.com/floral-mindfulness/events/317823681/",
+   "sessions": [
+    {
+     "start": "2027-01-04T16:00+03:00"
+    }
+   ],
+   "venue": "Happen flower and coffe shop",
+   "address": "Happen Flower and Coffee Shop Konaklar Mah. Selvili Sok. 9/A 4.Levent, Istanbul",
+   "description": "Psikolog Buse Naz ÇALIŞKAN moderatörlügünde gerçekleşecek buluşmada, psikolojinin farkındalık temelli yaklaşımlarını çiçek tasarımıyla bir araya getiriyoruz. ACT (Kabul ve Kararlılık Terapisi) yaklaşımından ilham alan min ve öz şefkat çalışmalarıyla: duygularımızı fark etmeye, duyularım odaklanmaya ve kendimizle kurduğumuz ilişkiye farklı bir penc bakmaya davetlisiniz. Çiçeklerin renkleri ve dokuları eşliğinde kendi buketimizi tasarl yaratıcılığımıza alan açacak hem de gündelik hayatın temposundan uzaklaşarak kendimize zaman ayıracağız 💐",
+   "organizer": "Floral Mindfulness",
+   "ticket_url": "https://www.meetup.com/floral-mindfulness/events/317823681/",
+   "price_min": 2700.0,
+   "registration": true
+  },
+  {
+   "source": "meetup",
    "key": "317861203",
    "title": "Free Latin Dance Class for Beginners",
    "url": "https://www.meetup.com/friends-dance-club/events/317861203/",
@@ -1251,6 +1285,23 @@
    "description": "Join us for a fun and relaxed free **Latin dance session**, led by an experienced instructor with **over 20 years of teaching experience**! Meet new people, enjoy great music, learn some moves, and dance together. No experience or partner needed, just bring your good vibes! Whatsapp: https://chat.whatsapp.com/ItW9eySCjrNEVj4BrbKfpi?s=cl&p=i&iam=2 Location: https://maps.app.goo.gl/j9n9429apAtaQVuM9?g_st=ic Venue: https://danceandmore.com.tr/studyolar/",
    "organizer": "Friends Dance Club",
    "ticket_url": "https://www.meetup.com/friends-dance-club/events/317861203/",
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317931998",
+   "title": "NYE Dinner Cruise | All inclusive",
+   "url": "https://www.meetup.com/city-events/events/317931998/",
+   "sessions": [
+    {
+     "start": "2026-12-31T21:00+03:00"
+    }
+   ],
+   "venue": "Yenikapi",
+   "address": "Istanbul Yenikapi",
+   "description": "All inclusive NYE Dinner Cruise on the bosphorus The best New Year’s Eve atmosphere in Istanbul, with spectacular fireworks lighting up the skyline 📆 Thursday 21.00 - 02.00 🕚 Boarding 20.20 - 20.50 💵 General 200 $ ( 10k TL ) 🚢 Boat Name Gursel Reis 📍 Boat Location Yenikapi 📩 Reservation +905373488257 (Whatsapp) What’s Included 🚢 5 Hours NYE Cruise 🍸Unlimited Alcohol 🍽️ NYE Dinner Menu 💃🏽Live Entertainment 🎧DJ Performances STANDARD MENU Cold Appetizers (9 Varieties) Main Course : Grilled Chicken or Grilled Meatballs with Rice, Fried Peppers & Mashed Potatoes Baklava Fruit Plate Unlimited Alcohol (Beer, Wine, Raki, Gin & Vodka Free) (Whiskey Extra) ENTERTAINMENT PROGRAM Turkish Folk Dances…",
+   "organizer": "City Events",
+   "ticket_url": "https://www.meetup.com/city-events/events/317931998/",
    "registration": true
   },
   {
@@ -1318,6 +1369,23 @@
    "description": "**Welcome to Startup Oasis in collaboration with Founder Institute!** We've made it to the **Champions League Grand Final**! In this specific meeting, we are featuring the founders who were voted the winners from our Division Championships. Everything else will function the same as our regular virtual event. If you are a startup founder, developer, UX designer, marketer, or anyone else in the tech ecosystem looking to start, join, or help a tech startup, this event is for you! Startup founders pitch their business or idea to the audience like on Shark Tank. The audience votes on a winner, then the founders get their own breakout room to continue building, workshopping, and/or onboarding the…",
    "organizer": "Bucharest Startup Founder 101",
    "ticket_url": "https://www.meetup.com/bucharest-startup-founder-101/events/317827902/",
+   "online": true,
+   "registration": true
+  },
+  {
+   "source": "meetup",
+   "key": "317858294",
+   "title": "How to Build Your Personal Brand with AI in 2027",
+   "url": "https://www.meetup.com/istanbul-startup-idea-to-ipo/events/317858294/",
+   "sessions": [
+    {
+     "start": "2027-01-07T02:00+03:00"
+    }
+   ],
+   "venue": "Online event",
+   "description": "This event is being promoted by many groups. Our meetup group is participating by promoting this event. This event is organized by Albert's List. Our meetup group is collaborating by promoting this event. This is an online event. Attendees can be located anywhere in the world! This event is FREE to attend! In order to attend, please register here: [https://www.eventbrite.com/e/how-to-build-your-personal-brand-with-ai-in-2027-tickets-2000801348694?aff=oddtdtcreator&keep_tld=true](https://www.eventbrite.com/e/how-to-build-your-personal-brand-with-ai-in-2027-tickets-2000801348694?aff=oddtdtcreator&keep_tld=true) Most professionals already have the raw material for a strong personal brand. It's…",
+   "organizer": "Istanbul Startup: Idea to IPO",
+   "ticket_url": "https://www.meetup.com/istanbul-startup-idea-to-ipo/events/317858294/",
    "online": true,
    "registration": true
   },
