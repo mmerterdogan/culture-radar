@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T13:20+03:00",
+ "fetched_at": "2026-12-28T23:48+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -379,7 +379,8 @@
     },
     {
      "start": "2026-12-30T20:00+03:00",
-     "venue": "Ümraniye Sahnesi"
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-02T15:00+03:00",
@@ -536,7 +537,8 @@
     },
     {
      "start": "2027-01-03T16:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi"
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-10T13:00+03:00",
@@ -560,8 +562,7 @@
     },
     {
      "start": "2027-01-24T13:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
-     "status": "tukendi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
     },
     {
      "start": "2027-01-24T16:00+03:00",
@@ -1181,15 +1182,18 @@
     },
     {
      "start": "2027-01-20T20:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi"
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-21T20:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi"
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-22T20:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi"
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-23T15:00+03:00",
@@ -1724,7 +1728,8 @@
     },
     {
      "start": "2026-12-30T15:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-30T20:00+03:00",
@@ -1862,7 +1867,8 @@
     },
     {
      "start": "2026-12-30T15:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2026-12-30T20:00+03:00",
@@ -1871,11 +1877,13 @@
     },
     {
      "start": "2027-01-02T15:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-02T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-13T20:00+03:00",
