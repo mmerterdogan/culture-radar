@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T03:39+03:00",
+ "fetched_at": "2026-12-29T12:59+03:00",
  "items": [
   {
    "source": "salt",
@@ -33,6 +33,21 @@
    "category_hint": "Yorumlama",
    "organizer": "Salt",
    "image": "https://saltonline.org/assets/d1de5a5b-5c36-4e16-9db9-613d5e2c8802?fit=contain&width=3840&quality=75&format=webp"
+  },
+  {
+   "source": "salt",
+   "key": "grafik-tasarim-arsivleri-dunyada-neler-oluyor-karin-van-der-heiden-victor-yves-m-3138",
+   "title": "Grafik Tasarım Arşivleri: Dünyada Neler Oluyor?",
+   "url": "https://saltonline.org/tr/grafik-tasarim-arsivleri-dunyada-neler-oluyor-karin-van-der-heiden-victor-yves-m-3138",
+   "sessions": [
+    {
+     "start": "2027-01-09T17:30+03:00"
+    }
+   ],
+   "venue": "Salt Beyoğlu",
+   "category_hint": "Açık Sinema Konuşma",
+   "organizer": "Salt",
+   "image": "https://saltonline.org/assets/964c8b0a-a909-411b-bbb1-b7a9dc6f2672?fit=contain&width=3840&quality=75&format=webp"
   },
   {
    "source": "salt",
