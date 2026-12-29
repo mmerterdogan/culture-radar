@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T12:59+03:00",
+ "fetched_at": "2026-12-29T20:58+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -257,72 +257,6 @@
   },
   {
    "source": "sehirtiyatrolari",
-   "key": "",
-   "title": "Öksüzler-ibb",
-   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/",
-   "sessions": [
-    {
-     "start": "2026-12-02T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2026-12-03T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2026-12-04T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2026-12-05T15:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2026-12-05T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-13T15:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-13T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-14T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-15T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-16T15:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-16T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    }
-   ],
-   "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-   "category_hint": "Tiyatro",
-   "organizer": "İBB Şehir Tiyatroları"
-  },
-  {
-   "source": "sehirtiyatrolari",
    "key": "bir-ziyaret",
    "title": "Bir Ziyaret",
    "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/bir-ziyaret",
@@ -389,7 +323,8 @@
     },
     {
      "start": "2027-01-02T20:00+03:00",
-     "venue": "Ümraniye Sahnesi"
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-27T15:00+03:00",
@@ -417,6 +352,72 @@
     }
    ],
    "venue": "Ümraniye Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "",
+   "title": "Öksüzler-ibb",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/",
+   "sessions": [
+    {
+     "start": "2026-12-02T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-03T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-04T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-05T15:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-05T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-13T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-13T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-14T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-15T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-16T15:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-16T20:00+03:00",
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Üsküdar Kerem Yılmazer Sahnesi",
    "category_hint": "Tiyatro",
    "organizer": "İBB Şehir Tiyatroları"
   },
@@ -562,7 +563,8 @@
     },
     {
      "start": "2027-01-24T13:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-24T16:00+03:00",
@@ -1014,8 +1016,7 @@
     },
     {
      "start": "2027-01-21T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
     },
     {
      "start": "2027-01-22T20:00+03:00",
@@ -1090,6 +1091,67 @@
   },
   {
    "source": "sehirtiyatrolari",
+   "key": "tartuffe",
+   "title": "Tartuffe",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/tartuffe",
+   "sessions": [
+    {
+     "start": "2026-12-09T20:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-10T20:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-11T20:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T15:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2026-12-12T20:00+03:00",
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-20T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-21T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-22T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-23T15:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-23T20:00+03:00",
+     "venue": "Kağıthane Sadabad Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Ümraniye Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
    "key": "sevgili-yelena-sergeyevna",
    "title": "Sevgili Yelena Sergeyevna",
    "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sevgili-yelena-sergeyevna",
@@ -1145,66 +1207,6 @@
     }
    ],
    "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-   "category_hint": "Tiyatro",
-   "organizer": "İBB Şehir Tiyatroları"
-  },
-  {
-   "source": "sehirtiyatrolari",
-   "key": "tartuffe",
-   "title": "Tartuffe",
-   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/tartuffe",
-   "sessions": [
-    {
-     "start": "2026-12-09T20:00+03:00",
-     "venue": "Ümraniye Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2026-12-10T20:00+03:00",
-     "venue": "Ümraniye Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2026-12-11T20:00+03:00",
-     "venue": "Ümraniye Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2026-12-12T15:00+03:00",
-     "venue": "Ümraniye Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2026-12-12T20:00+03:00",
-     "venue": "Ümraniye Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-20T20:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-21T20:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-22T20:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-23T15:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-23T20:00+03:00",
-     "venue": "Kağıthane Sadabad Sahnesi"
-    }
-   ],
-   "venue": "Ümraniye Sahnesi",
    "category_hint": "Tiyatro",
    "organizer": "İBB Şehir Tiyatroları"
   },
@@ -1584,8 +1586,7 @@
     },
     {
      "start": "2027-01-03T13:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-     "status": "tukendi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
     },
     {
      "start": "2027-01-03T16:00+03:00",
@@ -1794,12 +1795,12 @@
     },
     {
      "start": "2026-12-30T20:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-02T15:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-     "status": "tukendi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
     },
     {
      "start": "2027-01-02T20:00+03:00",
@@ -1863,26 +1864,6 @@
     },
     {
      "start": "2026-12-26T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2026-12-30T15:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2026-12-30T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-02T15:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-02T20:00+03:00",
      "venue": "Üsküdar Musahipzade Celal Sahnesi",
      "status": "tukendi"
     },

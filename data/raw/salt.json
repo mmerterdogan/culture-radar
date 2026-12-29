@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T12:59+03:00",
+ "fetched_at": "2026-12-29T20:58+03:00",
  "items": [
   {
    "source": "salt",
@@ -48,6 +48,21 @@
    "category_hint": "Açık Sinema Konuşma",
    "organizer": "Salt",
    "image": "https://saltonline.org/assets/964c8b0a-a909-411b-bbb1-b7a9dc6f2672?fit=contain&width=3840&quality=75&format=webp"
+  },
+  {
+   "source": "salt",
+   "key": "mutfak-bulusmalari-musterek-sesler-3140",
+   "title": "Mutfak Buluşmaları: Müşterek Sesler",
+   "url": "https://saltonline.org/tr/mutfak-bulusmalari-musterek-sesler-3140",
+   "sessions": [
+    {
+     "start": "2027-01-10T11:00+03:00"
+    }
+   ],
+   "venue": "Salt Beyoğlu",
+   "category_hint": "Konuşma Mutfak İş Birliği",
+   "organizer": "Salt",
+   "image": "https://saltonline.org/assets/7d34e6a8-4ff2-4f2b-9260-e6fb7345ab81?fit=contain&width=3840&quality=75&format=webp"
   },
   {
    "source": "salt",
