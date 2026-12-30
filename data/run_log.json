@@ -843,5 +843,18 @@
   "free": 0,
   "new": 0,
   "archived": 2
+ },
+ {
+  "at": "2026-12-30T20:42+03:00",
+  "events": 161,
+  "raw_items": 150,
+  "merged_duplicates": 4,
+  "cross_source": 0,
+  "sources_ok": 4,
+  "sources_total": 21,
+  "categories": 24,
+  "free": 0,
+  "new": 3,
+  "archived": 2
  }
 ]
