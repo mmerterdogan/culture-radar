@@ -283,7 +283,7 @@
     }
    ],
    "verified": true,
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-30",
    "last_activity": "2026-12-12",
    "added_at": "2026-12-12",
    "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
@@ -338,7 +338,7 @@
     }
    ],
    "verified": true,
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-30",
    "last_activity": "2026-12-12",
    "added_at": "2026-12-12",
    "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
@@ -798,7 +798,7 @@
     }
    ],
    "verified": true,
-   "verified_at": "2026-12-12",
+   "verified_at": "2026-12-30",
    "last_activity": "2026-12-12",
    "added_at": "2026-12-12",
    "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
@@ -1249,6 +1249,94 @@
    "fee": "",
    "location": "Anadolu yakası, İstanbul",
    "frequency": "Her ay",
+   "language": "Türkçe"
+  },
+  {
+   "id": "felsefe-diyaloglari",
+   "name": "Felsefe Diyalogları",
+   "kind": "aktif",
+   "categories": [
+    "dusunce.felsefe"
+   ],
+   "purpose": "Antik dönemden günümüze felsefe yaklaşımlarını ve önermelerini konuşan, zihin egzersizleri yapılan buluşmalar.",
+   "social": 0.8,
+   "long_term": "",
+   "organizers": [
+    "Felsefe Diyalogları"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/felsefe-diyaloglari/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-30",
+   "last_activity": "2026-12-20",
+   "added_at": "2026-12-30",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "frequency": "Düzenli (Kasım–Aralık'ta birkaç buluşma)",
+   "language": "Türkçe"
+  },
+  {
+   "id": "soz-degirmeni",
+   "name": "Söz Değirmeni",
+   "kind": "aktif",
+   "categories": [
+    "dusunce.edebiyat",
+    "sinema"
+   ],
+   "purpose": "Okunan kitaplar ve izlenen filmler üzerine konuşup düşünülen buluşmalar.",
+   "social": 0.8,
+   "long_term": "",
+   "organizers": [
+    "Söz Değirmeni"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/sozdegirmeni/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-30",
+   "last_activity": "2026-12-18",
+   "added_at": "2026-12-30",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "frequency": "İki haftada bir",
+   "language": "Türkçe"
+  },
+  {
+   "id": "istanbul-patika",
+   "name": "İstanbul Patika Trekking Kulübü",
+   "kind": "aktif",
+   "categories": [
+    "doga.spor"
+   ],
+   "purpose": "Kâr amacı gütmeyen, gönüllülük esaslı, her seviyeye uygun trekking yürüyüşleri.",
+   "social": 0.8,
+   "long_term": "",
+   "organizers": [
+    "İstanbul Patika Trekking Kulübü"
+   ],
+   "links": [
+    {
+     "label": "Grup sayfası",
+     "url": "https://www.meetup.com/istanbul-trekking-meetup-group/"
+    }
+   ],
+   "verified": true,
+   "verified_at": "2026-12-30",
+   "last_activity": "2026-11-28",
+   "added_at": "2026-12-30",
+   "membership": "Meetup'ta gruba katılıp etkinliğe kayıt",
+   "fee": "",
+   "location": "İstanbul",
+   "frequency": "Düzenli",
    "language": "Türkçe"
   }
  ]
