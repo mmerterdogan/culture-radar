@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T13:11+03:00",
+ "fetched_at": "2027-01-01T21:10+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -19,46 +19,6 @@
     }
    ],
    "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
-   "category_hint": "Tiyatro",
-   "organizer": "İBB Şehir Tiyatroları"
-  },
-  {
-   "source": "sehirtiyatrolari",
-   "key": "kahvaltiya-kalsana",
-   "title": "Kahvaltıya Kalsana",
-   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/kahvaltiya-kalsana",
-   "sessions": [
-    {
-     "start": "2027-01-02T15:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    },
-    {
-     "start": "2027-01-02T20:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    },
-    {
-     "start": "2027-01-13T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    },
-    {
-     "start": "2027-01-14T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    },
-    {
-     "start": "2027-01-15T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    },
-    {
-     "start": "2027-01-16T15:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    },
-    {
-     "start": "2027-01-16T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-     "status": "tukendi"
-    }
-   ],
-   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
    "category_hint": "Tiyatro",
    "organizer": "İBB Şehir Tiyatroları"
   },
@@ -105,6 +65,48 @@
     }
    ],
    "venue": "Müze Gazhane Meydan Sahne",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "kahvaltiya-kalsana",
+   "title": "Kahvaltıya Kalsana",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/kahvaltiya-kalsana",
+   "sessions": [
+    {
+     "start": "2027-01-02T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-02T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-13T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-14T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-15T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-16T15:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-16T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
    "category_hint": "Tiyatro",
    "organizer": "İBB Şehir Tiyatroları"
   },
@@ -186,8 +188,7 @@
     },
     {
      "start": "2027-01-03T16:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-     "status": "tukendi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
     },
     {
      "start": "2027-01-24T13:00+03:00",
@@ -227,8 +228,7 @@
    "sessions": [
     {
      "start": "2027-01-03T13:00+03:00",
-     "venue": "Ümraniye Sahnesi",
-     "status": "tukendi"
+     "venue": "Ümraniye Sahnesi"
     },
     {
      "start": "2027-01-03T16:00+03:00",
@@ -355,7 +355,8 @@
    "sessions": [
     {
      "start": "2027-01-03T15:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-10T15:00+03:00",
@@ -404,41 +405,6 @@
   },
   {
    "source": "sehirtiyatrolari",
-   "key": "yenilmez",
-   "title": "Yenilmez",
-   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yenilmez",
-   "sessions": [
-    {
-     "start": "2027-01-06T15:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    },
-    {
-     "start": "2027-01-06T20:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    },
-    {
-     "start": "2027-01-07T20:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    },
-    {
-     "start": "2027-01-08T20:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    },
-    {
-     "start": "2027-01-09T15:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    },
-    {
-     "start": "2027-01-09T20:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    }
-   ],
-   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-   "category_hint": "Tiyatro",
-   "organizer": "İBB Şehir Tiyatroları"
-  },
-  {
-   "source": "sehirtiyatrolari",
    "key": "gidionun-dugumu",
    "title": "Gidion'un Düğümü",
    "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/gidionun-dugumu",
@@ -475,6 +441,41 @@
     }
    ],
    "venue": "Müze Gazhane Meydan Sahne",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "yenilmez",
+   "title": "Yenilmez",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yenilmez",
+   "sessions": [
+    {
+     "start": "2027-01-06T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-06T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-07T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-08T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-09T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-09T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    }
+   ],
+   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
    "category_hint": "Tiyatro",
    "organizer": "İBB Şehir Tiyatroları"
   },
@@ -625,7 +626,8 @@
     },
     {
      "start": "2027-01-10T16:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-17T13:00+03:00",
@@ -1272,41 +1274,6 @@
   },
   {
    "source": "sehirtiyatrolari",
-   "key": "kopek-kalbi",
-   "title": "KÖPEK KALBİ",
-   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/kopek-kalbi",
-   "sessions": [
-    {
-     "start": "2027-01-27T15:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    },
-    {
-     "start": "2027-01-27T20:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    },
-    {
-     "start": "2027-01-28T20:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    },
-    {
-     "start": "2027-01-29T20:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    },
-    {
-     "start": "2027-01-30T15:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    },
-    {
-     "start": "2027-01-30T20:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
-    }
-   ],
-   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
-   "category_hint": "Tiyatro",
-   "organizer": "İBB Şehir Tiyatroları"
-  },
-  {
-   "source": "sehirtiyatrolari",
    "key": "sivrisinekler-",
    "title": "Sivrisinekler",
    "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sivrisinekler-",
@@ -1343,6 +1310,41 @@
     }
    ],
    "venue": "Müze Gazhane Meydan Sahne",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "kopek-kalbi",
+   "title": "KÖPEK KALBİ",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/kopek-kalbi",
+   "sessions": [
+    {
+     "start": "2027-01-27T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-27T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-28T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-29T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-30T15:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    },
+    {
+     "start": "2027-01-30T20:00+03:00",
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+    }
+   ],
+   "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
    "category_hint": "Tiyatro",
    "organizer": "İBB Şehir Tiyatroları"
   },
