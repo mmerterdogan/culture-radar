@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T21:10+03:00",
+ "fetched_at": "2027-01-02T01:20+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -112,27 +112,6 @@
   },
   {
    "source": "sehirtiyatrolari",
-   "key": "golge",
-   "title": "Gölge",
-   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/golge",
-   "sessions": [
-    {
-     "start": "2027-01-02T15:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-     "status": "tukendi"
-    },
-    {
-     "start": "2027-01-02T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-     "status": "tukendi"
-    }
-   ],
-   "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-   "category_hint": "Tiyatro",
-   "organizer": "İBB Şehir Tiyatroları"
-  },
-  {
-   "source": "sehirtiyatrolari",
    "key": "bir-ziyaret",
    "title": "Bir Ziyaret",
    "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/bir-ziyaret",
@@ -178,13 +157,35 @@
   },
   {
    "source": "sehirtiyatrolari",
+   "key": "golge",
+   "title": "Gölge",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/golge",
+   "sessions": [
+    {
+     "start": "2027-01-02T15:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    },
+    {
+     "start": "2027-01-02T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+     "status": "tukendi"
+    }
+   ],
+   "venue": "Üsküdar Kerem Yılmazer Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
    "key": "sevdali-bulut",
    "title": "Sevdalı Bulut",
    "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/sevdali-bulut",
    "sessions": [
     {
      "start": "2027-01-03T13:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-03T16:00+03:00",
@@ -522,37 +523,6 @@
   },
   {
    "source": "sehirtiyatrolari",
-   "key": "yaftali-tabut",
-   "title": "Yaftalı Tabut",
-   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yaftali-tabut",
-   "sessions": [
-    {
-     "start": "2027-01-06T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    },
-    {
-     "start": "2027-01-07T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    },
-    {
-     "start": "2027-01-08T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    },
-    {
-     "start": "2027-01-09T15:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    },
-    {
-     "start": "2027-01-09T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    }
-   ],
-   "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-   "category_hint": "Tiyatro",
-   "organizer": "İBB Şehir Tiyatroları"
-  },
-  {
-   "source": "sehirtiyatrolari",
    "key": "savas-ve-baris",
    "title": "Savaş ve Barış",
    "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/savas-ve-baris",
@@ -579,6 +549,37 @@
     }
    ],
    "venue": "Ümraniye Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "yaftali-tabut",
+   "title": "Yaftalı Tabut",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/yaftali-tabut",
+   "sessions": [
+    {
+     "start": "2027-01-06T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-07T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-08T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-09T15:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-09T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    }
+   ],
+   "venue": "Üsküdar Kerem Yılmazer Sahnesi",
    "category_hint": "Tiyatro",
    "organizer": "İBB Şehir Tiyatroları"
   },
@@ -1048,8 +1049,7 @@
     },
     {
      "start": "2027-01-22T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi",
-     "status": "tukendi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi"
     },
     {
      "start": "2027-01-23T15:00+03:00",
@@ -1063,37 +1063,6 @@
     }
    ],
    "venue": "Üsküdar Musahipzade Celal Sahnesi",
-   "category_hint": "Tiyatro",
-   "organizer": "İBB Şehir Tiyatroları"
-  },
-  {
-   "source": "sehirtiyatrolari",
-   "key": "ikinci-perdenin-basi",
-   "title": "İKİNCİ PERDENİN BAŞI",
-   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/ikinci-perdenin-basi",
-   "sessions": [
-    {
-     "start": "2027-01-20T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    },
-    {
-     "start": "2027-01-21T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    },
-    {
-     "start": "2027-01-22T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    },
-    {
-     "start": "2027-01-23T15:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    },
-    {
-     "start": "2027-01-23T20:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
-    }
-   ],
-   "venue": "Üsküdar Kerem Yılmazer Sahnesi",
    "category_hint": "Tiyatro",
    "organizer": "İBB Şehir Tiyatroları"
   },
@@ -1125,6 +1094,37 @@
     }
    ],
    "venue": "Ümraniye Sahnesi",
+   "category_hint": "Tiyatro",
+   "organizer": "İBB Şehir Tiyatroları"
+  },
+  {
+   "source": "sehirtiyatrolari",
+   "key": "ikinci-perdenin-basi",
+   "title": "İKİNCİ PERDENİN BAŞI",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/ikinci-perdenin-basi",
+   "sessions": [
+    {
+     "start": "2027-01-20T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-21T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-22T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-23T15:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    },
+    {
+     "start": "2027-01-23T20:00+03:00",
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
+    }
+   ],
+   "venue": "Üsküdar Kerem Yılmazer Sahnesi",
    "category_hint": "Tiyatro",
    "organizer": "İBB Şehir Tiyatroları"
   },
