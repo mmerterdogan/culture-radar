@@ -78,5 +78,45 @@
   "date": "2027-01-01",
   "venue": "Online event",
   "url": "https://www.meetup.com/istanbul-english/events/317969864/"
+ },
+ {
+  "id": "e5200328c186",
+  "title": "İSTANBUL - KUTU OYUNLARI BULUŞMASI",
+  "category": "sahne.tiyatro",
+  "date": "2027-01-02",
+  "venue": "Bakırköy Özgürlük Meydanı",
+  "url": "https://www.meetup.com/masaba%C5%9F%C4%B1-oyun-kulubu/events/316644884/"
+ },
+ {
+  "id": "f27c83f83ca8",
+  "title": "🌍 English Speaking Practice (Professional Host)",
+  "category": "sosyal.dil",
+  "date": "2027-01-02",
+  "venue": "Online event",
+  "url": "https://www.meetup.com/istanbul-english/events/317975515/"
+ },
+ {
+  "id": "d74990969576",
+  "title": "Coffee in Asian Side",
+  "category": "sosyal.bulusma",
+  "date": "2027-01-02",
+  "venue": "InterNations Istanbul",
+  "url": "https://www.meetup.com/internations-istanbul-expat-community/events/318016721/"
+ },
+ {
+  "id": "57f252358b64",
+  "title": "Istanbul Social & Networking Meetup 🌎",
+  "category": "bilim.girisim",
+  "date": "2027-01-02",
+  "venue": "Cafe noon",
+  "url": "https://www.meetup.com/istanbul-friendly-social-club/events/317976351/"
+ },
+ {
+  "id": "78dbf882bacf",
+  "title": "Practice English Socially in Üsküdar",
+  "category": "sosyal.bulusma",
+  "date": "2027-01-02",
+  "venue": "Hemhal Cafe",
+  "url": "https://www.meetup.com/socialenglish1/events/317974264/"
  }
 ]

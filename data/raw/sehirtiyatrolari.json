@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T12:34+03:00",
+ "fetched_at": "2027-01-02T19:53+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -163,8 +163,7 @@
    "sessions": [
     {
      "start": "2027-01-02T15:00+03:00",
-     "venue": "Üsküdar Kerem Yılmazer Sahnesi",
-     "status": "tukendi"
+     "venue": "Üsküdar Kerem Yılmazer Sahnesi"
     },
     {
      "start": "2027-01-02T20:00+03:00",
@@ -395,7 +394,8 @@
     },
     {
      "start": "2027-01-09T15:00+03:00",
-     "venue": "Harbiye Muhsin Ertuğrul Sahnesi"
+     "venue": "Harbiye Muhsin Ertuğrul Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-09T20:00+03:00",
