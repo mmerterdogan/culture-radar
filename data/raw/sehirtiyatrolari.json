@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T01:20+03:00",
+ "fetched_at": "2027-01-02T12:34+03:00",
  "items": [
   {
    "source": "sehirtiyatrolari",
@@ -189,7 +189,8 @@
     },
     {
      "start": "2027-01-03T16:00+03:00",
-     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi"
+     "venue": "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-24T13:00+03:00",
@@ -229,7 +230,8 @@
    "sessions": [
     {
      "start": "2027-01-03T13:00+03:00",
-     "venue": "Ümraniye Sahnesi"
+     "venue": "Ümraniye Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-03T16:00+03:00",
@@ -1049,7 +1051,8 @@
     },
     {
      "start": "2027-01-22T20:00+03:00",
-     "venue": "Üsküdar Musahipzade Celal Sahnesi"
+     "venue": "Üsküdar Musahipzade Celal Sahnesi",
+     "status": "tukendi"
     },
     {
      "start": "2027-01-23T15:00+03:00",

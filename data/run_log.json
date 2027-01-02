@@ -947,5 +947,18 @@
   "free": 0,
   "new": 8,
   "archived": 8
+ },
+ {
+  "at": "2027-01-02T12:35+03:00",
+  "events": 158,
+  "raw_items": 149,
+  "merged_duplicates": 1,
+  "cross_source": 0,
+  "sources_ok": 5,
+  "sources_total": 21,
+  "categories": 24,
+  "free": 0,
+  "new": 6,
+  "archived": 0
  }
 ]
