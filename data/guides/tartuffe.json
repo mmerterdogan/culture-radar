@@ -1,0 +1,115 @@
+{
+ "title": "Tartuffe",
+ "scope": "eser",
+ "match": {
+  "title_regex": "tartuffe|tartuf"
+ },
+ "quick": [
+  "Molière'in 1664 tarihli, manzum bir komedi: dindar görünüp saf bir aile babasını kandıran Tartuffe'ün hikâyesi. Zengin ve bir o kadar kolay kanan Orgon, onu evine alır, mal varlığına ortak eder, kızını da ona vermek ister.",
+  "Oyunun gücü, sahte dindarlığın ve gözü bağlı hayranlığın gülünç ama rahatsız edici biçimde gösterilmesinde. Komedi bol; yine de inanç, aile ve iktidar üzerine sorular sorar. Bu yüzden yazıldığı dönemde büyük tartışma yarattı."
+ ],
+ "medium": [
+  {
+   "h": "Kim kim",
+   "p": [
+    "Orgon: evin zengin reisi, Tartuffe'e kör bir hayranlık besler.",
+    "Tartuffe: dindarlık maskesi takan düzenbaz.",
+    "Elmire: Orgon'un eşi. Dorine: evin nükteli hizmetçisi, sağduyunun sesi.",
+    "Mariane ve Valère: birbirini seven genç çift. Cléante: Orgon'un akıllı, ölçülü yakını."
+   ]
+  },
+  {
+   "h": "Neye bakmalı",
+   "p": [
+    "Tartuffe'ün ilk göründüğü andaki abartılı sofuluk ile gerçek niyetinin arasındaki fark.",
+    "Hizmetçi Dorine'in aile içindeki denge rolü.",
+    "Masa altı sahnesi: oyunun en çok bilinen komik ve gergin anı."
+   ]
+  }
+ ],
+ "deep": [
+  {
+   "h": "Yasak ve sürgün yılları",
+   "p": [
+    "Oyunun ilk biçimi 1664'te Versailles'da sahnelendi; Paris başpiskoposunun da aralarında olduğu dinî çevrelerin baskısıyla Kral XIV. Louis gösterimi durdurdu. Değiştirilmiş bir sürüm 1667'de yalnızca bir kez oynanabildi ve yeniden yasaklandı. Bugün oynanan beş perdelik biçim 1669'da sahnelendi ve başarı kazandı."
+   ]
+  },
+  {
+   "h": "Biçim",
+   "p": [
+    "Orijinali on iki heceli uyaklı dizelerle yazılmış bir komedi. Türkçede farklı çevirileri var; bu sahnelemede Orhan Veli Kanık çevirisi kullanılıyor."
+   ]
+  },
+  {
+   "h": "Neden hâlâ oynanıyor",
+   "p": [
+    "Tartuffe adı Fransızcada ve başka dillerde ikiyüzlü sofu anlamına gelen bir sözcüğe dönüştü. Oyun, dini kişisel çıkar için kullananların ve onlara kapılanların zamansız bir portresini çiziyor."
+   ]
+  },
+  {
+   "h": "Yazar",
+   "p": [
+    "Molière (Jean-Baptiste Poquelin, 1622–1673) oyuncu, yönetmen ve oyun yazarıydı; topluluğu kralın himayesine girdi. Tartuffe tartışmaları sırasında kral çoğunlukla onu destekledi."
+   ]
+  },
+  {
+   "h": "Bu sahneleme (Şehir Tiyatroları)",
+   "p": [
+    "Resmî sayfaya göre çeviri Orhan Veli Kanık'ındır, yönetmen Yiğit Sertdemir'dir. Gösteride Orhan Veli şiirlerinden bestelenmiş şarkılar yer alıyor. Süre yaklaşık 2 saat 35 dakika, iki perde, yaş sınırı 13+."
+   ]
+  }
+ ],
+ "spoilers": [
+  "Orgon, Tartuffe'ün Elmire'e kur yaptığını sonunda masanın altında saklanıp kendi gözüyle görür. Yine de Tartuffe mülkün devrini ve Orgon'un saklı tuttuğu, krala karşı eleştiri içeren mektupları koz olarak kullanır.",
+  "Tam Orgon tutuklanacakken kralın görevlisi gelir ve tutuklanan Tartuffe olur; kral durumdan haberdardır. Mülk Orgon'a kalır ve Mariane ile Valère evlenebilir. Bu ani kraliyet müdahalesi tiyatro tarihinde 'deus ex machina' örneği olarak anılır."
+ ],
+ "terms": [
+  [
+   "Manzum komedi",
+   "Dizelerle, uyaklı yazılmış komedi türü."
+  ],
+  [
+   "Deus ex machina",
+   "Çıkmaza girmiş olayı dışarıdan gelen beklenmedik bir müdahalenin çözmesi."
+  ],
+  [
+   "Tartuffe",
+   "Günlük dilde sahte dindar, ikiyüzlü kişi."
+  ]
+ ],
+ "etiquette": [
+  "Telefonu tamamen sessize al; ekran ışığı da rahatsız eder.",
+  "Başlamadan 15 dakika önce salonda ol; geç kalanlar çoğu zaman ara verilene kadar içeri alınmaz.",
+  "Fotoğraf ve video çekmeden önce salonun kuralına bak; temsil sırasında genellikle yasaktır.",
+  "Oyun iki perde ve yaklaşık 2,5 saat; arada ara verilir."
+ ],
+ "suggestions": [
+  [
+   "Cimri (Molière)",
+   "Aynı yazarın, bir saplantının aileyi nasıl bozduğunu anlatan bir başka komedisi."
+  ],
+  [
+   "Hastalık Hastası (Molière)",
+   "Yazarın son oyunu; sahnede ölümüyle de anılır."
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Vikipedi: Tartuffe",
+   "url": "https://tr.wikipedia.org/wiki/Tartuffe"
+  },
+  {
+   "title": "Wikipedia: Tartuffe",
+   "url": "https://en.wikipedia.org/wiki/Tartuffe"
+  },
+  {
+   "title": "Wikipedia: Molière",
+   "url": "https://en.wikipedia.org/wiki/Moli%C3%A8re"
+  },
+  {
+   "title": "İBB Şehir Tiyatroları: Tartuffe",
+   "url": "https://sehirtiyatrolari.ibb.istanbul/oyun/tartuffe"
+  }
+ ],
+ "generated_at": "2027-01-02"
+}
